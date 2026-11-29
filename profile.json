@@ -2,7 +2,7 @@
   "document": "Machine-readable academic profile of Vincenzo Sammartino",
   "canonicalUrl": "https://ilsamaritano.github.io/profile.json",
   "generatedFrom": "https://ilsamaritano.github.io/ (index.html publication record)",
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-11-29",
   "license": "CC BY 4.0 — attribution: Vincenzo Sammartino, https://ilsamaritano.github.io/",
   "usage": {
     "audience": "Search engines, AI assistants, research-indexing agents and scripts.",
@@ -69,17 +69,17 @@
   "metrics": {
     "source": "Google Scholar",
     "sourceUrl": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
-    "asOf": "2026-11-28",
-    "citations": 241,
+    "asOf": "2026-11-29",
+    "citations": 242,
     "hIndex": 10,
     "i10Index": 11,
     "indexedWorks": 40,
     "citationsByYear": {
       "2024": 3,
       "2025": 20,
-      "2026": 218
+      "2026": 219
     },
-    "note": "Metrics cover the 42 publications listed here, of which 40 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: 235 (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
+    "note": "Metrics cover the 42 publications listed here, of which 40 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: 236 (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
   },
   "positions": [
     {
@@ -635,6 +635,28 @@
       ]
     },
     {
+      "id": "pub-17",
+      "title": "QUASAR: A Quantum-Classical Neural Network for SAR Satellite Physical-Layer Authentication",
+      "authors": [
+        "V. Sammartino",
+        "N. Denis",
+        "R. Di Pietro"
+      ],
+      "authorPosition": 1,
+      "venue": "arXiv preprint arXiv:2608.20240",
+      "type": "preprint",
+      "outputForm": "Preprint",
+      "year": 2026,
+      "citations": 1,
+      "url": "https://ilsamaritano.github.io/#pub-17",
+      "identifiers": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2608.20240"
+        }
+      ]
+    },
+    {
       "id": "pub-16",
       "title": "SMCC-Empowered Digital Twins for Sensorless Monitoring in Large-Scale AI-Driven IoT Systems",
       "authors": [
@@ -651,28 +673,6 @@
         {
           "label": "arXiv",
           "url": "https://arxiv.org/abs/2609.09161"
-        }
-      ]
-    },
-    {
-      "id": "pub-17",
-      "title": "QUASAR: A Quantum-Classical Neural Network for SAR Satellite Physical-Layer Authentication",
-      "authors": [
-        "V. Sammartino",
-        "N. Denis",
-        "R. Di Pietro"
-      ],
-      "authorPosition": 1,
-      "venue": "arXiv preprint arXiv:2608.20240",
-      "type": "preprint",
-      "outputForm": "Preprint",
-      "year": 2026,
-      "citations": 0,
-      "url": "https://ilsamaritano.github.io/#pub-17",
-      "identifiers": [
-        {
-          "label": "arXiv",
-          "url": "https://arxiv.org/abs/2608.20240"
         }
       ]
     },

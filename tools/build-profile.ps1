@@ -12,7 +12,7 @@
 
 param(
   [string]$Root = (Split-Path -Parent $PSScriptRoot),
-  [string]$AsOf = "2026-11-28"
+  [string]$AsOf = "2026-11-29"
 )
 
 $src = Join-Path $Root "index.html"
@@ -116,11 +116,11 @@ $profile = [ordered]@{
     source           = "Google Scholar"
     sourceUrl        = "https://scholar.google.com/citations?user=lQig7SEAAAAJ"
     asOf             = $asOf
-    citations        = 241
+    citations        = 242
     hIndex           = 10
     i10Index         = 11
     indexedWorks     = 40
-    citationsByYear  = [ordered]@{ '2024' = 3; '2025' = 20; '2026' = 218 }
+    citationsByYear  = [ordered]@{ '2024' = 3; '2025' = 20; '2026' = 219 }
     note             = "Metrics cover the $($pubs.Count) publications listed here, of which 40 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: $total (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
   }
   positions      = @(

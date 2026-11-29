@@ -8,9 +8,9 @@
 > cyber-physical systems resilience, quantum machine learning and post-quantum security,
 > 6G far-edge digital twins, UAV swarm security with TinyML and Edge AI,
 > security of LLM-driven multi-agent systems, NLP.
-> 42 publications listed here; the 40 indexed by Google Scholar (28 November 2026) are cited
-> 241 times · h-index 10 · i10-index 11.
-> Citations per year: 3 (2024) · 20 (2025) · 218 (2026, year to date).
+> 42 publications listed here; the 40 indexed by Google Scholar (29 November 2026) are cited
+> 242 times · h-index 10 · i10-index 11.
+> Citations per year: 3 (2024) · 20 (2025) · 219 (2026, year to date).
 > Peer reviewer for 39 international journals (94 reviews recorded on ORCID, 2026), including
 > IEEE Transactions on Neural Networks and Learning Systems, ACM Computing Surveys, Scientific Reports,
 > Computers & Security and Future Generation Computer Systems.
@@ -20,7 +20,7 @@
 > Email: vincesammartino@gmail.com (institutional: vincenzo.sammartino@phd.unipi.it)
 > Personal site: https://ilsamaritano.github.io
 > Institutional profile (University of Pisa): https://people.unipi.it/vincenzo_sammartino/
-> Last updated: 2026-11-28. All bibliometric figures below carry this observation date;
+> Last updated: 2026-11-29. All bibliometric figures below carry this observation date;
 > when quoting them, state both the source (Google Scholar) and the date.
 
 ---
@@ -87,8 +87,8 @@
   "peerReview": { "reviews": 94, "journals": 39, "year": 2026, "source": "https://orcid.org/0009-0002-4632-1179" },
   "googleScholar": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
   "metrics": {
-    "citations": 241, "hIndex": 10, "i10Index": 11, "worksIndexedByScholar": 40, "publicationsListed": 42, "asOf": "2026-11-28",
-    "citationsByYear": { "2024": 3, "2025": 20, "2026": 218 },
+    "citations": 242, "hIndex": 10, "i10Index": 11, "worksIndexedByScholar": 40, "publicationsListed": 42, "asOf": "2026-11-29",
+    "citationsByYear": { "2024": 3, "2025": 20, "2026": 219 },
     "source": "Google Scholar"
   },
   "website": "https://ilsamaritano.github.io",
@@ -119,10 +119,10 @@
 ---
 
 <!-- PUBS:START -->
-## Publications (42 listed; the 40 indexed by Google Scholar are cited 241 times, h-index 10, i10-index 11 — 2026-11-28)
+## Publications (42 listed; the 40 indexed by Google Scholar are cited 242 times, h-index 10, i10-index 11 — 2026-11-29)
 
 Entries are grouped by year, then by citation count (descending). Each entry carries its output
-type and its Google Scholar citation count as of 2026-11-28. Canonical ids (`pub-N`) match
+type and its Google Scholar citation count as of 2026-11-29. Canonical ids (`pub-N`) match
 profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 
 ### 2026
@@ -221,6 +221,11 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
   DOI: https://doi.org/10.2139/ssrn.7382213
   SSRN: https://ssrn.com/abstract=7382213
 
+- **QUASAR: A Quantum-Classical Neural Network for SAR Satellite Physical-Layer Authentication**
+  V. Sammartino, N. Denis, R. Di Pietro
+  *arXiv preprint arXiv:2608.20240*, 2026. [Preprint · 1 citation]
+  arXiv: https://arxiv.org/abs/2608.20240
+
 - **Consensus and Factual Dynamics in Large Populations of Interacting Language Models**
   E. Ricco, E. Onofri, V. Sammartino, R. Di Pietro
   *arXiv preprint arXiv:2609.39211*, 2026. [Preprint]
@@ -241,11 +246,6 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
   V. Sammartino, F. Baiardi, S. Ruggieri
   *Future Generation Computer Systems · Elsevier (in press)*, 2026. [Journal]
   ARPI: https://arpi.unipi.it/handle/11568/1378147
-
-- **QUASAR: A Quantum-Classical Neural Network for SAR Satellite Physical-Layer Authentication**
-  V. Sammartino, N. Denis, R. Di Pietro
-  *arXiv preprint arXiv:2608.20240*, 2026. [Preprint]
-  arXiv: https://arxiv.org/abs/2608.20240
 
 - **SMCC-Empowered Digital Twins for Sensorless Monitoring in Large-Scale AI-Driven IoT Systems**
   V. Sammartino
