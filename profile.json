@@ -2,7 +2,7 @@
   "document": "Machine-readable academic profile of Vincenzo Sammartino",
   "canonicalUrl": "https://ilsamaritano.github.io/profile.json",
   "generatedFrom": "https://ilsamaritano.github.io/ (index.html publication record)",
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "license": "CC BY 4.0 — attribution: Vincenzo Sammartino, https://ilsamaritano.github.io/",
   "usage": {
     "audience": "Search engines, AI assistants, research-indexing agents and scripts.",
@@ -69,17 +69,17 @@
   "metrics": {
     "source": "Google Scholar",
     "sourceUrl": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
-    "asOf": "2026-11-29",
-    "citations": 242,
+    "asOf": "2026-11-30",
+    "citations": 243,
     "hIndex": 10,
     "i10Index": 11,
-    "indexedWorks": 40,
+    "indexedWorks": 39,
     "citationsByYear": {
       "2024": 3,
       "2025": 20,
       "2026": 219
     },
-    "note": "Metrics cover the 42 publications listed here, of which 40 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: 236 (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
+    "note": "Metrics cover the 42 publications listed here, of which 39 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: 237 (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
   },
   "positions": [
     {
@@ -456,6 +456,26 @@
       ]
     },
     {
+      "id": "pub-12",
+      "title": "Hybrid Quantum Graph Neural Networks for Robust Botnet Detection in Modern IoT Ecosystems",
+      "authors": [
+        "V. Sammartino"
+      ],
+      "authorPosition": 1,
+      "venue": "Future Generation Computer Systems · Elsevier",
+      "type": "journal",
+      "outputForm": "Journal",
+      "year": 2026,
+      "citations": 4,
+      "url": "https://ilsamaritano.github.io/#pub-12",
+      "identifiers": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1016/j.future.2026.108650"
+        }
+      ]
+    },
+    {
       "id": "pub-8",
       "title": "DOS Classification, and Virtual Machine Detection via Passive Monitoring through Security Twins",
       "authors": [
@@ -494,26 +514,6 @@
         {
           "label": "arXiv",
           "url": "https://arxiv.org/abs/2606.03617"
-        }
-      ]
-    },
-    {
-      "id": "pub-12",
-      "title": "Hybrid Quantum Graph Neural Networks for Robust Botnet Detection in Modern IoT Ecosystems",
-      "authors": [
-        "V. Sammartino"
-      ],
-      "authorPosition": 1,
-      "venue": "Future Generation Computer Systems · Elsevier",
-      "type": "journal",
-      "outputForm": "Journal",
-      "year": 2026,
-      "citations": 3,
-      "url": "https://ilsamaritano.github.io/#pub-12",
-      "identifiers": [
-        {
-          "label": "DOI",
-          "url": "https://doi.org/10.1016/j.future.2026.108650"
         }
       ]
     },
@@ -1160,14 +1160,14 @@
   "peerReview": {
     "source": "https://orcid.org/0009-0002-4632-1179",
     "year": 2026,
-    "reviews": 94,
+    "reviews": 96,
     "journals": 39,
     "detail": [
       {
         "journal": "Discover Artificial Intelligence",
         "publisher": "Springer Nature",
         "issn": "2731-0809",
-        "reviews": 13
+        "reviews": 15
       },
       {
         "journal": "Scientific Reports",
