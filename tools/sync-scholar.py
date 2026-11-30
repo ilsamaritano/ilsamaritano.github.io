@@ -65,6 +65,12 @@ ALIASES = {
     "vulnerabilitiesinautonomousexecutionasurveyofsecuritythreatsanddefensesinllmdrivenmultiagentsystems": "pub-36",
 }
 
+# Scholar records that are deliberately NOT on the publication list (normalised title).
+# They are skipped entirely: not reported as missing, not counted as indexed works.
+NOT_PUBLICATIONS = {
+    "protezionedeidatipersonalisuserviziweb",  # master's thesis
+}
+
 
 def norm(s):
     return re.sub(r"[^a-z0-9]", "", (s or "").lower())
@@ -471,6 +477,8 @@ def main():
     cite_changes, unmatched, alias_hits, matched = [], [], [], set()
     for a in d.get("articles", []):
         n = norm(a["title"])
+        if n in NOT_PUBLICATIONS:
+            continue
         if n in ALIASES:
             # a duplicate record of a listed work: never overwrite the main record's count
             alias_hits.append(ALIASES[n])
