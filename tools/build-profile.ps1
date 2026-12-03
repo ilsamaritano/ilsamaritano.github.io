@@ -12,7 +12,7 @@
 
 param(
   [string]$Root = (Split-Path -Parent $PSScriptRoot),
-  [string]$AsOf = "2026-12-01"
+  [string]$AsOf = "2026-12-03"
 )
 
 $src = Join-Path $Root "index.html"
@@ -116,7 +116,7 @@ $profile = [ordered]@{
     source           = "Google Scholar"
     sourceUrl        = "https://scholar.google.com/citations?user=lQig7SEAAAAJ"
     asOf             = $asOf
-    citations        = 243
+    citations        = 242
     hIndex           = 10
     i10Index         = 11
     indexedWorks     = 39

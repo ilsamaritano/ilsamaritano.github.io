@@ -1,13 +1,11 @@
-new ISSN 2352-9148 → Informatics in Medicine Unlocked (Elsevier), listed as 2352-9148
 ORCID 0009-0002-4632-1179 — 43 work groups, 40 review journals, 98 reviews
 
-Peer review: site total 96 → ORCID total 98
-  0950-7051  1 → 2   Knowledge-Based Systems
-  2352-9148  None → 1   Informatics in Medicine Unlocked
+Peer review: site total 98 → ORCID total 98
+  (in sync)
 
 Identifier links to add: 0
 
 ON THE SITE BUT NOT ON ORCID (5): pub-10, pub-14, pub-15, pub-35, pub-9
   (fine for preprints ORCID doesn't list; otherwise add them to ORCID)
 
-applied: new review journal: Informatics in Medicine Unlocked (2352-9148); llms.txt peer-review figures; readme.md peer-review figures; build-profile.ps1 peer-review table; index.html peer review → 98 reviews / 40 journals; sync date → 2026-12-01
+applied: nothing to do
