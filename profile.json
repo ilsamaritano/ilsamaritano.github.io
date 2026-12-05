@@ -2,7 +2,7 @@
   "document": "Machine-readable academic profile of Vincenzo Sammartino",
   "canonicalUrl": "https://ilsamaritano.github.io/profile.json",
   "generatedFrom": "https://ilsamaritano.github.io/ (index.html publication record)",
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-05",
   "license": "CC BY 4.0 — attribution: Vincenzo Sammartino, https://ilsamaritano.github.io/",
   "usage": {
     "audience": "Search engines, AI assistants, research-indexing agents and scripts.",
@@ -69,17 +69,17 @@
   "metrics": {
     "source": "Google Scholar",
     "sourceUrl": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
-    "asOf": "2026-12-04",
-    "citations": 242,
+    "asOf": "2026-12-05",
+    "citations": 246,
     "hIndex": 10,
-    "i10Index": 11,
+    "i10Index": 12,
     "indexedWorks": 39,
     "citationsByYear": {
       "2024": 3,
       "2025": 20,
-      "2026": 219
+      "2026": 223
     },
-    "note": "Metrics cover the 42 publications listed here, of which 39 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: 236 (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
+    "note": "Metrics cover the 42 publications listed here, of which 39 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: 240 (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
   },
   "positions": [
     {
@@ -466,7 +466,7 @@
       "type": "journal",
       "outputForm": "Journal",
       "year": 2026,
-      "citations": 3,
+      "citations": 4,
       "url": "https://ilsamaritano.github.io/#pub-12",
       "identifiers": [
         {
@@ -1012,7 +1012,7 @@
       "type": "journal",
       "outputForm": "Journal",
       "year": 2024,
-      "citations": 8,
+      "citations": 10,
       "url": "https://ilsamaritano.github.io/#pub-29",
       "identifiers": [
         {
@@ -1091,6 +1091,30 @@
       ]
     },
     {
+      "id": "pub-33",
+      "title": "Feature Engineering and Semantic Enrichment for Enhanced Text Classification: A Case Study on Figurative Language in Tweets",
+      "authors": [
+        "V. Sammartino",
+        "C. Baccheschi",
+        "J. Gneri",
+        "V. Picchianti",
+        "A. Frasson"
+      ],
+      "authorPosition": 1,
+      "venue": "Preprints",
+      "type": "preprint",
+      "outputForm": "Preprint",
+      "year": 2024,
+      "citations": 2,
+      "url": "https://ilsamaritano.github.io/#pub-33",
+      "identifiers": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.20944/preprints202407.1179.v1"
+        }
+      ]
+    },
+    {
       "id": "pub-34",
       "title": "D3F: A Framework to Minimize the Impact of Intrusions",
       "authors": [
@@ -1108,30 +1132,6 @@
         {
           "label": "DOI",
           "url": "https://doi.org/10.20944/preprints202407.0627.v1"
-        }
-      ]
-    },
-    {
-      "id": "pub-33",
-      "title": "Feature Engineering and Semantic Enrichment for Enhanced Text Classification: A Case Study on Figurative Language in Tweets",
-      "authors": [
-        "V. Sammartino",
-        "C. Baccheschi",
-        "J. Gneri",
-        "V. Picchianti",
-        "A. Frasson"
-      ],
-      "authorPosition": 1,
-      "venue": "Preprints",
-      "type": "preprint",
-      "outputForm": "Preprint",
-      "year": 2024,
-      "citations": 1,
-      "url": "https://ilsamaritano.github.io/#pub-33",
-      "identifiers": [
-        {
-          "label": "DOI",
-          "url": "https://doi.org/10.20944/preprints202407.1179.v1"
         }
       ]
     },

@@ -8,9 +8,9 @@
 > cyber-physical systems resilience, quantum machine learning and post-quantum security,
 > 6G far-edge digital twins, UAV swarm security with TinyML and Edge AI,
 > security of LLM-driven multi-agent systems, NLP.
-> 42 publications listed here; the 39 indexed by Google Scholar (4 December 2026) are cited
-> 242 times · h-index 10 · i10-index 11.
-> Citations per year: 3 (2024) · 20 (2025) · 219 (2026, year to date).
+> 42 publications listed here; the 39 indexed by Google Scholar (5 December 2026) are cited
+> 246 times · h-index 10 · i10-index 12.
+> Citations per year: 3 (2024) · 20 (2025) · 223 (2026, year to date).
 > Peer reviewer for 40 international journals (98 reviews recorded on ORCID, 2026), including
 > IEEE Transactions on Neural Networks and Learning Systems, ACM Computing Surveys, Scientific Reports,
 > Computers & Security and Future Generation Computer Systems.
@@ -20,7 +20,7 @@
 > Email: vincesammartino@gmail.com (institutional: vincenzo.sammartino@phd.unipi.it)
 > Personal site: https://ilsamaritano.github.io
 > Institutional profile (University of Pisa): https://people.unipi.it/vincenzo_sammartino/
-> Last updated: 2026-12-04. All bibliometric figures below carry this observation date;
+> Last updated: 2026-12-05. All bibliometric figures below carry this observation date;
 > when quoting them, state both the source (Google Scholar) and the date.
 
 ---
@@ -87,8 +87,8 @@
   "peerReview": { "reviews": 98, "journals": 40, "year": 2026, "source": "https://orcid.org/0009-0002-4632-1179" },
   "googleScholar": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
   "metrics": {
-    "citations": 242, "hIndex": 10, "i10Index": 11, "worksIndexedByScholar": 39, "publicationsListed": 42, "asOf": "2026-12-04",
-    "citationsByYear": { "2024": 3, "2025": 20, "2026": 219 },
+    "citations": 246, "hIndex": 10, "i10Index": 12, "worksIndexedByScholar": 39, "publicationsListed": 42, "asOf": "2026-12-05",
+    "citationsByYear": { "2024": 3, "2025": 20, "2026": 223 },
     "source": "Google Scholar"
   },
   "website": "https://ilsamaritano.github.io",
@@ -119,10 +119,10 @@
 ---
 
 <!-- PUBS:START -->
-## Publications (42 listed; the 39 indexed by Google Scholar are cited 242 times, h-index 10, i10-index 11 — 2026-12-04)
+## Publications (42 listed; the 39 indexed by Google Scholar are cited 246 times, h-index 10, i10-index 12 — 2026-12-05)
 
 Entries are grouped by year, then by citation count (descending). Each entry carries its output
-type and its Google Scholar citation count as of 2026-12-04. Canonical ids (`pub-N`) match
+type and its Google Scholar citation count as of 2026-12-05. Canonical ids (`pub-N`) match
 profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 
 ### 2026
@@ -173,6 +173,11 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
   *arXiv preprint arXiv:2606.06968*, 2026. [Preprint · 4 citations]
   arXiv: https://arxiv.org/abs/2606.06968
 
+- **Hybrid Quantum Graph Neural Networks for Robust Botnet Detection in Modern IoT Ecosystems**
+  V. Sammartino
+  *Future Generation Computer Systems · Elsevier*, 2026. [Journal · 4 citations]
+  DOI: https://doi.org/10.1016/j.future.2026.108650
+
 - **Quantifying Cyber Robustness and Financial Risk via Security Twins**
   F. Baiardi, V. Sammartino
   *SSRN preprint 6890389*, 2026. [Preprint · 4 citations]
@@ -182,11 +187,6 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
   V. Sammartino, F. Baiardi, S. Ruggieri
   *IEEE Xplore*, 2026. [Conference · 3 citations]
   ARPI: https://arpi.unipi.it/handle/11568/1361887
-
-- **Hybrid Quantum Graph Neural Networks for Robust Botnet Detection in Modern IoT Ecosystems**
-  V. Sammartino
-  *Future Generation Computer Systems · Elsevier*, 2026. [Journal · 3 citations]
-  DOI: https://doi.org/10.1016/j.future.2026.108650
 
 - **Model-Driven Security Analysis of SD-Access Fabrics Using Digital Twins: A Probabilistic Framework in Software-Defined Campus and Cyber-Physical Networks**
   V. Sammartino, M. Schneider
@@ -313,7 +313,7 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 
 - **A Comparative Study of Machine Learning Models for Hate Speech and Stereotype Detection in Italian Texts**
   V. Sammartino
-  *International Journal of Complexity in Applied Science and Technology, vol. 1, no. 2, pp. 155–176*, 2024. [Journal · 8 citations]
+  *International Journal of Complexity in Applied Science and Technology, vol. 1, no. 2, pp. 155–176*, 2024. [Journal · 10 citations]
   DOI: https://doi.org/10.1504/ijcast.2024.143880
   Zenodo: https://zenodo.org/records/19061497
 
@@ -327,6 +327,11 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
   *20th International Conference on the Design of Reliable Communication Networks (DRCN 2024), Montréal, Canada · IEEE*, 2024. [Conference · 3 citations]
   DOI: https://doi.org/10.1109/DRCN60692.2024.10539148
 
+- **Feature Engineering and Semantic Enrichment for Enhanced Text Classification: A Case Study on Figurative Language in Tweets**
+  V. Sammartino, C. Baccheschi, J. Gneri, V. Picchianti, A. Frasson
+  *Preprints*, 2024. [Preprint · 2 citations]
+  DOI: https://doi.org/10.20944/preprints202407.1179.v1
+
 - **Multilevel Database Decomposition Framework**
   F. Baiardi, C. Comella, V. Sammartino
   *ITASEC 2024 — Italian Conference on Cybersecurity, Salerno · CEUR Workshop Proceedings, vol. 3731*, 2024. [Conference · 2 citations]
@@ -336,11 +341,6 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
   F. Baiardi, V. Sammartino
   *Preprints*, 2024. [Preprint · 1 citation]
   DOI: https://doi.org/10.20944/preprints202407.0627.v1
-
-- **Feature Engineering and Semantic Enrichment for Enhanced Text Classification: A Case Study on Figurative Language in Tweets**
-  V. Sammartino, C. Baccheschi, J. Gneri, V. Picchianti, A. Frasson
-  *Preprints*, 2024. [Preprint · 1 citation]
-  DOI: https://doi.org/10.20944/preprints202407.1179.v1
 
 ### Undated preprints
 

@@ -1,7 +1,10 @@
-Scholar 2026-12-04 — 242 citations · h-index 10 · i10-index 11 · 41 indexed works
+Scholar 2026-12-05 — 246 citations · h-index 10 · i10-index 12 · 41 indexed works
 indexed works: 41 Scholar records → 39 distinct works
 
-Per-publication citation changes: 0
+Per-publication citation changes: 3
+  pub-29     8 → 10  A Comparative Study of Machine Learning Models for Hate Spee
+  pub-12     3 → 4   Hybrid Quantum Graph Neural Networks for Robust Botnet Detec
+  pub-33     1 → 2   Feature Engineering and Semantic Enrichment for Enhanced Tex
 
 updated: index.html, llms.txt, readme.md, sitemap.xml, tools/build-profile.ps1
-now run:  pwsh tools/build-profile.ps1 -AsOf 2026-12-04 && python tools/build-llms-pubs.py && python tools/validate.py
+now run:  pwsh tools/build-profile.ps1 -AsOf 2026-12-05 && python tools/build-llms-pubs.py && python tools/validate.py
