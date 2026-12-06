@@ -12,7 +12,7 @@
 
 param(
   [string]$Root = (Split-Path -Parent $PSScriptRoot),
-  [string]$AsOf = "2026-12-05"
+  [string]$AsOf = "2026-12-06"
 )
 
 $src = Join-Path $Root "index.html"
