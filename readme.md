@@ -42,8 +42,11 @@ The implementation is intentionally dependency-free at the deployment level — 
 ilsamaritano.github.io/
 │
 ├── index.html          # Single-page application — complete site source
+├── 404.html            # Styled not-found page (served by GitHub Pages, noindex)
 ├── assets/
-│   ├── photo.jpg       # 800×800 optimised portrait (hero + JSON-LD image)
+│   ├── photo.jpg       # 800×800 optimised portrait (JSON-LD image, fallback)
+│   ├── photo-800.webp  # hero portrait, desktop (served via <picture>)
+│   ├── photo-400.webp  # hero portrait, mobile
 │   └── og-cover.jpg    # 1200×630 social preview card (Open Graph / X)
 ├── foto_forum_ict.jpg  # Original full-resolution portrait (fallback)
 ├── robots.txt          # Crawler directives (search engines + AI agents)
@@ -71,7 +74,7 @@ ilsamaritano.github.io/
 
 The site is a **static HTML5 document** with no external JavaScript dependencies.
 
-**CSS Custom Properties** provide a centralised design-token system (`--lime`, `--violet`, `--bg`, `--surface`, `--line`, etc.). Motion effects — scroll reveals, keyword marquee, scroll progress bar, pointer spotlight on cards — are implemented via CSS transitions and `@keyframes` and are disabled under `prefers-reduced-motion`.
+**CSS Custom Properties** provide a centralised design-token system (`--accent`, `--violet`, `--bg`, `--surface`, `--line`, etc.). Motion effects — scroll reveals, keyword marquee, scroll progress bar, pointer spotlight on cards — are implemented via CSS transitions and `@keyframes` and are disabled under `prefers-reduced-motion`.
 
 **Vanilla JavaScript** governs behaviours requiring dynamic state: the hero node-graph canvas that reacts to the pointer (paused off-screen and in background tabs), typed-text hero, the research statement whose words light up on scroll, `IntersectionObserver` scroll reveals, animated Scholar metrics and chart, active-section navigation, collapsible long lists, and the publications explorer (type filter, full-text search, sort by year or citations, first 10 shown with "Show all").
 
@@ -88,13 +91,14 @@ The site is a **static HTML5 document** with no external JavaScript dependencies
 | Publications explorer | Type filter with counts, multi-term search over title/venue/authors, sort by newest or most cited, first 10 results with "Show all", live result count (`aria-live`) |
 | Collapsible lists | Timeline, reviewed journals and theses show their first entries with a "Show more" button; all content stays in the static HTML |
 | Theses | Supervised theses with EN/IT language toggle (persisted in `localStorage`) |
+| FAQ | Six short, quotable answers in native `<details>` elements (fully in the HTML), mirrored by a `FAQPage` JSON-LD block; no volatile figures, so the daily sync never has to touch it |
 | Accessibility | Skip link, `:focus-visible` outlines, semantic `<main>`/`<nav>`, accessible mobile menu (Escape to close, `aria-expanded`) |
 
 ---
 
 ## SEO and AI Discoverability
 
-**Structured Data (JSON-LD).** Schema.org `Person`, `ProfilePage`, `ResearchProject`, a peer-review `ItemList`, and an `ItemList` of `ScholarlyArticle` entries — one per publication, with arXiv / SSRN / DOI / Zenodo identifiers where available and an `interactionStatistic` (`CiteAction`) citation counter carrying its `observationDate`. The `Person` node additionally exposes citations, h-index, i10-index, work count and review counts as dated `PropertyValue` entries, so an agent can read the bibliometrics without scraping the rendered page.
+**Structured Data (JSON-LD).** Schema.org `Person` (with `worksFor`, `affiliation`, `sameAs`), `ProfilePage`, `ResearchProject`, a `DefinedTerm` for "Security Twin", a `FAQPage` matching the visible FAQ, a peer-review `ItemList`, and an `ItemList` of `ScholarlyArticle` entries — one per publication, with arXiv / SSRN / DOI / Zenodo identifiers where available and an `interactionStatistic` (`CiteAction`) citation counter carrying its `observationDate`. The `Person` node additionally exposes citations, h-index, i10-index, work count and review counts as dated `PropertyValue` entries, so an agent can read the bibliometrics without scraping the rendered page.
 
 **Machine-readable Profile.** `profile.json` is the canonical structured record: identity, persistent identifiers, metrics with observation date and citations-per-year, all 42 publications (id, title, authors, author position, venue, type, year, citation count, persistent links), research themes cross-referenced to publication ids, the peer-review breakdown, positions, grants and projects. It is *generated from* `index.html` (see **Staying in sync** below), so the page and the JSON cannot drift apart. Advertised via `<link rel="alternate" type="application/json">`, `sitemap.xml`, `robots.txt` and `llms.txt`.
 
@@ -194,13 +198,13 @@ The canonical live endpoint is: **[https://ilsamaritano.github.io](https://ilsam
 
 Most-cited works (Google Scholar, 6 December 2026). The complete record is on the website, in [`profile.json`](profile.json) and [`llms.txt`](llms.txt), on [Google Scholar](https://scholar.google.com/citations?user=lQig7SEAAAAJ) and [ORCID](https://orcid.org/0009-0002-4632-1179).
 
-- *AI-Enabled Cybersecurity Using Synthetic Data* — **IEEE PerCom 2025** · 17 citations
-- *Anticipating Disasters through a Security Twin* — Dynamics of Disasters: Hybrid Threats, Springer, 2026 · 14 citations
-- *A Security Twin to Defeat Intrusions in Cyber Physical Systems* — ESREL SRA-E 2025 · 14 citations
-- *A Framework for Proactive Cyber-Resilience: Non-Intrusive Modeling for Autonomous Defense* — DS-RT 2025 · 13 citations
-- *NotLine: A Non-Intrusive Automated Platform to Build a Digital Twin* — DS-RT 2025 · 11 citations
-- *A Quantitative Framework for the Validation of Twin-Based Cyber Defense* — Procedia Computer Science 274, 2025 · 11 citations
-- *Simulation-Powered Cybersecurity: Real-Time Risk Assessment via Non-Intrusive Security Twin* — The Journal of Supercomputing, 2026 · 10 citations
+- *AI-Enabled Cybersecurity Using Synthetic Data* — **IEEE PerCom 2025** · 20 citations
+- *Anticipating Disasters through a Security Twin* — Dynamics of Disasters: Hybrid Threats, Springer, 2026 · 18 citations
+- *A Security Twin to Defeat Intrusions in Cyber Physical Systems* — ESREL SRA-E 2025 · 17 citations
+- *A Framework for Proactive Cyber-Resilience: Non-Intrusive Modeling for Autonomous Defense* — DS-RT 2025 · 17 citations
+- *A Quantitative Framework for the Validation of Twin-Based Cyber Defense* — Procedia Computer Science 274, 2025 · 16 citations
+- *Simulation-Powered Cybersecurity: Real-Time Risk Assessment via Non-Intrusive Security Twin* — The Journal of Supercomputing, 2026 · 15 citations
+- *NotLine: A Non-Intrusive Automated Platform to Build a Digital Twin* — DS-RT 2025 · 14 citations
 
 **Recent (2026)**
 - *Model-Driven Security Analysis of SD-Access Fabrics Using Digital Twins* — Future Generation Computer Systems

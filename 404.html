@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Page not found — Vincenzo Sammartino</title>
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#05070b">
+  <meta name="color-scheme" content="dark">
+  <!-- GitHub Pages serves this file at any missing path, so every URL here is absolute -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #05070b; --text: #eef0f4; --muted: #8e95a5; --dim: #5b6274; --line: rgba(255, 255, 255, .075);
+      --line-2: rgba(255, 255, 255, .14); --accent: #2997ff; --violet: #8b6cff;
+      --grad: linear-gradient(100deg, #5ee7ff 0%, var(--accent) 45%, var(--violet) 100%);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0 }
+    html, body { height: 100% }
+    body {
+      background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      -webkit-font-smoothing: antialiased; display: grid; place-items: center; padding: 32px; overflow: hidden; position: relative
+    }
+    body::before {
+      content: ""; position: fixed; inset: 0; z-index: -1;
+      background-image: linear-gradient(rgba(255, 255, 255, .022) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .022) 1px, transparent 1px);
+      background-size: 72px 72px;
+      mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 30%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 30%, transparent 100%)
+    }
+    body::after {
+      content: ""; position: fixed; z-index: -1; width: 720px; height: 720px; right: -260px; top: 20vh; border-radius: 50%;
+      background: rgba(139, 108, 255, .16); filter: blur(120px)
+    }
+    main { max-width: 760px; width: 100% }
+    .kicker {
+      font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;
+      color: var(--accent); display: inline-flex; align-items: center; gap: 12px
+    }
+    .kicker::before { content: ""; width: 22px; height: 1px; background: currentColor }
+    h1 {
+      font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: clamp(3.2rem, 11vw, 7.5rem);
+      line-height: .92; letter-spacing: -.06em; margin-top: 22px
+    }
+    .grad {
+      display: block; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent;
+      font-family: 'Instrument Serif', 'Times New Roman', serif; font-style: italic; font-weight: 400; letter-spacing: -.02em; padding-right: .1em
+    }
+    p { color: var(--muted); font-size: clamp(1.02rem, 1.6vw, 1.2rem); line-height: 1.6; margin-top: 26px; max-width: 540px }
+    code { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .85em; color: var(--text); word-break: break-all }
+    .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px; padding: 14px 26px; border-radius: 999px; font-size: .92rem; font-weight: 500;
+      text-decoration: none; color: var(--text); border: 1px solid var(--line-2); background: rgba(255, 255, 255, .03);
+      transition: transform .25s cubic-bezier(.2, .7, .1, 1), box-shadow .25s, border-color .25s
+    }
+    .btn:hover { transform: translateY(-2px); border-color: var(--text) }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #05070b; font-weight: 600 }
+    .btn-primary:hover { border-color: var(--accent); box-shadow: 0 12px 40px -6px rgba(41, 151, 255, .4) }
+    .links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 46px; padding-top: 22px; border-top: 1px solid var(--line) }
+    .links a { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .78rem; color: var(--muted); text-decoration: none }
+    .links a:hover { color: var(--text) }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px }
+    @media (prefers-reduced-motion: reduce) { .btn { transition: none } .btn:hover { transform: none } }
+  </style>
+</head>
+
+<body>
+  <main>
+    <div class="kicker">Error 404</div>
+    <h1>This node is <span class="grad">not on the map.</span></h1>
+    <p>The page <code id="path"></code> does not exist — it may have moved when the site became a single page.
+      Everything (research, publications, contacts) now lives on the homepage.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="/">Back to the homepage →</a>
+      <a class="btn" href="/#publications">Publications</a>
+      <a class="btn" href="/#contact">Contact</a>
+    </div>
+    <nav class="links" aria-label="Profiles">
+      <a href="https://scholar.google.com/citations?user=lQig7SEAAAAJ">Google Scholar ↗</a>
+      <a href="https://orcid.org/0009-0002-4632-1179">ORCID ↗</a>
+      <a href="https://github.com/ilsamaritano">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/vincenzo-sammartino-0339191a1">LinkedIn ↗</a>
+    </nav>
+  </main>
+  <script>
+    // Show the missing path; textContent keeps whatever is in the URL inert
+    document.getElementById('path').textContent = location.pathname;
+  </script>
+</body>
+
+</html>
