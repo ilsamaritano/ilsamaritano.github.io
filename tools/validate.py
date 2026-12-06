@@ -188,6 +188,11 @@ def main():
         if found and int(found.group(1)) != want:
             bad("%s: page says %s, profile.json says %d" % (label, found.group(1), want))
 
+    pubs_card = re.search(r'data-count="(\d+)">(\d+)</span>\s*<span class="metric-label">Publications', html)
+    if pubs_card and {int(pubs_card.group(1)), int(pubs_card.group(2))} != {len(cards)}:
+        bad("Publications metric card says %s/%s, the page lists %d"
+            % (pubs_card.group(1), pubs_card.group(2), len(cards)))
+
     # any prose mention of the indices must quote the current value
     for name, text in (("index.html", html), ("llms.txt", llms), ("readme.md", readme)):
         for label, key in (("h-index", "hIndex"), ("i10-index", "i10Index")):

@@ -318,7 +318,9 @@ def set_numbers(html, d, cards):
     html = re.sub(r'<span class="metric-num" data-count="\d+">\d+</span>\s*(<span class="metric-label">Citations)',
                   lambda m: '<span class="metric-num" data-count="%d">%d</span>\n          %s'
                             % (cit, cit, m.group(1)), html)
-    for label, val in (("h-index", h), ("i10-index", i10), ("Publications", works)):
+    # the Publications card shows every work listed on the page, like the "All n" filter button;
+    # the Scholar-indexed subset is stated in the prose and the JSON-LD workCount
+    for label, val in (("h-index", h), ("i10-index", i10), ("Publications", listed)):
         html = re.sub(r'(<span class="metric-num[^"]*" data-count=")\d+(">)\d+(</span>\s*'
                       r'<span class="metric-label">%s)' % re.escape(label),
                       lambda m, v=val: "%s%d%s%d%s" % (m.group(1), v, m.group(2), v, m.group(3)), html)
