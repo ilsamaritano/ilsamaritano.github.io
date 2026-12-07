@@ -37,6 +37,11 @@
   visible FAQ section, a peer-review `ItemList`
   and an `ItemList` of 42
   `ScholarlyArticle` entries, each with an `interactionStatistic` citation counter.
+- [Publication pages](https://ilsamaritano.github.io/publications/): one page per paper with its
+  abstract, keywords, persistent links, a BibTeX entry, Highwire `citation_*` tags and a
+  `ScholarlyArticle` JSON-LD block; the index lists every publication by year.
+- [Profilo in italiano](https://ilsamaritano.github.io/it/): Italian version of the profile
+  (biography, research areas, FAQ), linked with `hreflang`.
 - [sitemap.xml](https://ilsamaritano.github.io/sitemap.xml) ·
   [robots.txt](https://ilsamaritano.github.io/robots.txt) (major AI crawlers explicitly allowed) ·
   [security.txt](https://ilsamaritano.github.io/.well-known/security.txt)

@@ -18,6 +18,9 @@
       rel="stylesheet">
   </noscript>
   <link rel="canonical" href="https://ilsamaritano.github.io/">
+  <link rel="alternate" hreflang="en" href="https://ilsamaritano.github.io/">
+  <link rel="alternate" hreflang="it" href="https://ilsamaritano.github.io/it/">
+  <link rel="alternate" hreflang="x-default" href="https://ilsamaritano.github.io/">
   <!-- Machine-readable representations of this profile (for AI agents, crawlers and scripts) -->
   <link rel="alternate" type="application/json" href="https://ilsamaritano.github.io/profile.json"
     title="Vincenzo Sammartino — machine-readable academic profile (JSON)">
@@ -228,6 +231,11 @@
       font-weight: 600; text-decoration: none; transition: transform .2s var(--ease), box-shadow .2s
     }
     .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 8px 28px rgba(41, 151, 255, .3) }
+    .nav-lang {
+      font-family: var(--mono); font-size: .7rem; letter-spacing: .08em; padding: 8px 12px; border-radius: 999px;
+      border: 1px solid var(--line-2); color: var(--muted); text-decoration: none; transition: color .2s, border-color .2s
+    }
+    .nav-lang:hover { color: var(--text); border-color: var(--text) }
     .hamburger {
       display: none; margin-left: auto; width: 44px; height: 44px; border: 0; background: none;
       cursor: pointer; flex-direction: column; justify-content: center; align-items: center; gap: 5px
@@ -628,6 +636,14 @@
       border: 1px solid var(--line); color: var(--muted); transition: .2s
     }
     .pub-links a:hover { color: var(--ink); background: var(--accent); border-color: var(--accent) }
+    /* link to the publication's own page (abstract, BibTeX) — added by tools/build-pub-pages.py */
+    .pub-more {
+      align-self: flex-start; margin-top: auto; padding-top: 12px; font-size: .84rem; font-weight: 500; color: var(--accent);
+      text-decoration: none; transition: color .2s
+    }
+    .pub-links + .pub-more { margin-top: 0 }
+    .pub-index-link { text-align: center; margin-top: 22px; font-size: .92rem }
+    .pub-more:hover { color: var(--text); text-decoration: underline; text-underline-offset: 4px }
     .pub-empty { color: var(--muted); padding: 40px 0; text-align: center }
     .more-wrap { display: flex; justify-content: center; margin-top: 32px }
     .more-btn { min-width: 220px; justify-content: center }
@@ -810,7 +826,7 @@
     @media (max-width: 1080px) {
       .nav-links { display: none }
       .hamburger { display: flex; margin-left: 0 }
-      .nav-cta { margin-left: auto }
+      .nav-lang { margin-left: auto }
       .review-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
     }
     @media (max-width: 900px) {
@@ -834,7 +850,7 @@
       nav { inset: 10px 0 auto 0; height: 56px }
       nav .wrap { margin: 0 10px; padding: 0 6px 0 18px }
       .nav-cta { display: none }
-      .hamburger { margin-left: auto }
+      .hamburger { margin-left: 0 }
       .hero-visual { max-width: 170px }
       .photo-tag { left: 12px; right: 12px; bottom: 12px; font-size: .58rem; letter-spacing: .04em; white-space: nowrap }
       .metric-card { padding: 22px 18px }
@@ -1472,6 +1488,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-2",
         "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "url": "https://doi.org/10.1007/s11227-026-08454-0" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 15, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/simulation-powered-cybersecurity-real-time-risk-assessment/",
         "headline": "Simulation-Powered Cybersecurity: Real-Time Risk Assessment via Non-Intrusive Security Twin",
         "name": "Simulation-Powered Cybersecurity: Real-Time Risk Assessment via Non-Intrusive Security Twin",
         "author": [
@@ -1550,6 +1567,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-4",
         "identifier": { "@type": "PropertyValue", "propertyID": "ARPI", "url": "https://arpi.unipi.it/handle/11568/1349767" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 12, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/quantifying-the-impact-of-cvss-score-ordering-on-attack-paths/",
         "headline": "Quantifying the Impact of CVSS Score Ordering on Attack Paths",
         "name": "Quantifying the Impact of CVSS Score Ordering on Attack Paths",
         "author": [
@@ -1589,6 +1607,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-5",
         "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "url": "https://doi.org/10.1109/PerComWorkshops68308.2026.11585207" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 10, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/evaluating-adversary-strategies-through-a-security-twin/",
         "headline": "Evaluating Adversary Strategies Through a Security Twin",
         "name": "Evaluating Adversary Strategies Through a Security Twin",
         "author": [
@@ -1632,6 +1651,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-6",
         "identifier": { "@type": "PropertyValue", "propertyID": "ARPI", "url": "https://arpi.unipi.it/handle/11568/1345228" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 5, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/quantifying-resilience-of-cyber-physical-systems-to-zero-day/",
         "headline": "Quantifying Resilience of Cyber-Physical Systems to Zero-Day Threats: A Security Twin-Based What-If Analysis Framework",
         "name": "Quantifying Resilience of Cyber-Physical Systems to Zero-Day Threats: A Security Twin-Based What-If Analysis Framework",
         "author": [
@@ -1665,6 +1685,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-7",
         "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "url": "https://doi.org/10.1109/MCOMSTD.2026.3665935" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 6, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/blockchain-enabled-quantum-resistant-hybrid-isogeny-based/",
         "headline": "Blockchain-Enabled Quantum-Resistant Hybrid Isogeny-Based Signcryption Framework for Digital Twin-Assisted Healthcare System",
         "name": "Blockchain-Enabled Quantum-Resistant Hybrid Isogeny-Based Signcryption Framework for Digital Twin-Assisted Healthcare System",
         "author": [
@@ -1712,6 +1733,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-8",
         "identifier": { "@type": "PropertyValue", "propertyID": "ARPI", "url": "https://arpi.unipi.it/handle/11568/1361887" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 3, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/dos-classification-and-virtual-machine-detection-via-passive/",
         "headline": "DOS Classification, and Virtual Machine Detection via Passive Monitoring through Security Twins",
         "name": "DOS Classification, and Virtual Machine Detection via Passive Monitoring through Security Twins",
         "author": [
@@ -1752,6 +1774,7 @@
         "@type": "ScholarlyArticle",
         "@id": "https://ilsamaritano.github.io/#pub-9",
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 4, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/have-host-active-verification-engine-for-closing-the-contextual/",
         "headline": "HAVE: Host Active Verification Engine for Closing the Contextual Reality Gap in Security Digital Twins",
         "name": "HAVE: Host Active Verification Engine for Closing the Contextual Reality Gap in Security Digital Twins",
         "author": [
@@ -1785,6 +1808,7 @@
         "@type": "ScholarlyArticle",
         "@id": "https://ilsamaritano.github.io/#pub-10",
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 3, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/sa-dts-semantic-aware-digital-twin-synchronization-over-6g/",
         "headline": "SA-DTS: Semantic-Aware Digital Twin Synchronization over 6G Networks",
         "name": "SA-DTS: Semantic-Aware Digital Twin Synchronization over 6G Networks",
         "author": [
@@ -1886,6 +1910,7 @@
         "@type": "ScholarlyArticle",
         "@id": "https://ilsamaritano.github.io/#pub-13",
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 4, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/feature-encoding-in-quantum-machine-learning-a-survey/",
         "headline": "Feature Encoding in Quantum Machine Learning: A Survey and Practical Guidelines",
         "name": "Feature Encoding in Quantum Machine Learning: A Survey and Practical Guidelines",
         "author": [
@@ -1915,6 +1940,7 @@
         "@type": "ScholarlyArticle",
         "@id": "https://ilsamaritano.github.io/#pub-14",
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 3, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/q-fe-a-quantum-native-6g-far-edge-architecture-securing/",
         "headline": "Q-FE: A Quantum-Native 6G Far-Edge Architecture Securing Industrial IoT Digital Twins via CSIDH-PQC and Asynchronous Federated Learning",
         "name": "Q-FE: A Quantum-Native 6G Far-Edge Architecture Securing Industrial IoT Digital Twins via CSIDH-PQC and Asynchronous Federated Learning",
         "author": [
@@ -1944,6 +1970,7 @@
         "@type": "ScholarlyArticle",
         "@id": "https://ilsamaritano.github.io/#pub-15",
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 4, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/quantifying-cyber-robustness-and-financial-risk-via-security/",
         "headline": "Quantifying Cyber Robustness and Financial Risk via Security Twins",
         "name": "Quantifying Cyber Robustness and Financial Risk via Security Twins",
         "author": [
@@ -1977,6 +2004,7 @@
         "@type": "ScholarlyArticle",
         "@id": "https://ilsamaritano.github.io/#pub-16",
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 0, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/smcc-empowered-digital-twins-for-sensorless-monitoring-in-large/",
         "headline": "SMCC-Empowered Digital Twins for Sensorless Monitoring in Large-Scale AI-Driven IoT Systems",
         "name": "SMCC-Empowered Digital Twins for Sensorless Monitoring in Large-Scale AI-Driven IoT Systems",
         "author": [
@@ -2006,6 +2034,7 @@
         "@type": "ScholarlyArticle",
         "@id": "https://ilsamaritano.github.io/#pub-17",
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 1, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/quasar-a-quantum-classical-neural-network-for-sar-satellite/",
         "headline": "QUASAR: A Quantum-Classical Neural Network for SAR Satellite Physical-Layer Authentication",
         "name": "QUASAR: A Quantum-Classical Neural Network for SAR Satellite Physical-Layer Authentication",
         "author": [
@@ -2044,6 +2073,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-18",
         "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "url": "https://doi.org/10.2139/ssrn.7382213" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 1, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/adversarial-reliability-from-design-to-deployment-and-beyond/",
         "headline": "Adversarial Reliability: From Design to Deployment and Beyond Using Attack-Path Chokepoints",
         "name": "Adversarial Reliability: From Design to Deployment and Beyond Using Attack-Path Chokepoints",
         "author": [
@@ -2082,6 +2112,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-19",
         "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "url": "https://doi.org/10.1109/percomworkshops65533.2025.00055" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 20, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/ai-enabled-cybersecurity-using-synthetic-data/",
         "headline": "AI-Enabled Cybersecurity Using Synthetic Data",
         "name": "AI-Enabled Cybersecurity Using Synthetic Data",
         "author": [
@@ -2125,6 +2156,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-20",
         "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "url": "https://doi.org/10.1109/DS-RT68115.2025.11185079" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 17, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/a-framework-for-proactive-cyber-resilience-non-intrusive/",
         "headline": "A Framework for Proactive Cyber-Resilience: Non-Intrusive Modeling for Autonomous Defense",
         "name": "A Framework for Proactive Cyber-Resilience: Non-Intrusive Modeling for Autonomous Defense",
         "author": [
@@ -2160,6 +2192,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-21",
         "identifier": { "@type": "PropertyValue", "propertyID": "ARPI", "url": "https://arpi.unipi.it/handle/11568/1319647" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 17, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/a-security-twin-to-defeat-intrusions-in-cyber-physical-systems/",
         "headline": "A Security Twin to Defeat Intrusions in Cyber Physical Systems",
         "name": "A Security Twin to Defeat Intrusions in Cyber Physical Systems",
         "author": [
@@ -2199,6 +2232,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-22",
         "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "url": "https://doi.org/10.1109/DS-RT68115.2025.11185873" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 14, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/notline-a-non-intrusive-automated-platform-to-build-a-digital/",
         "headline": "NotLine: A Non-Intrusive Automated Platform to Build a Digital Twin",
         "name": "NotLine: A Non-Intrusive Automated Platform to Build a Digital Twin",
         "author": [
@@ -2242,6 +2276,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-23",
         "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "url": "https://doi.org/10.1016/j.procs.2025.12.070" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 16, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/a-quantitative-framework-for-the-validation-of-twin-based-cyber/",
         "headline": "A Quantitative Framework for the Validation of Twin-Based Cyber Defense",
         "name": "A Quantitative Framework for the Validation of Twin-Based Cyber Defense",
         "author": [
@@ -2324,6 +2359,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-25",
         "identifier": { "@type": "PropertyValue", "propertyID": "ARPI", "url": "https://arpi.unipi.it/handle/11568/1319807" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 6, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/security-twins-e-il-futuro-della-previsione-di-intrusioni-cyber/",
         "headline": "Security Twins e il Futuro della Previsione di Intrusioni Cyber",
         "name": "Security Twins e il Futuro della Previsione di Intrusioni Cyber",
         "author": [
@@ -2398,6 +2434,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-27",
         "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "url": "https://doi.org/10.1504/IJCAST.2026.10076620" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 0, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/a-comparative-study-of-nlp-systems-for-sentiment-polarity/",
         "headline": "A Comparative Study of NLP Systems for Sentiment Polarity Classification Across Different Domains and Genres",
         "name": "A Comparative Study of NLP Systems for Sentiment Polarity Classification Across Different Domains and Genres",
         "author": [
@@ -2429,6 +2466,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-28",
         "identifier": { "@type": "PropertyValue", "propertyID": "ARPI", "url": "https://arpi.unipi.it/handle/11568/1338870" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 2, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/notline-dynamic-network-topology-and-risk-assessment/",
         "headline": "NotLine: Dynamic Network Topology and Risk Assessment Through Passive Discovery",
         "name": "NotLine: Dynamic Network Topology and Risk Assessment Through Passive Discovery",
         "author": [
@@ -2458,6 +2496,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-29",
         "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "url": "https://doi.org/10.1504/ijcast.2024.143880" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 10, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/a-comparative-study-of-machine-learning-models-for-hate-speech/",
         "headline": "A Comparative Study of Machine Learning Models for Hate Speech and Stereotype Detection in Italian Texts",
         "name": "A Comparative Study of Machine Learning Models for Hate Speech and Stereotype Detection in Italian Texts",
         "author": [
@@ -2489,6 +2528,7 @@
         "@type": "ScholarlyArticle",
         "@id": "https://ilsamaritano.github.io/#pub-30",
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 4, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/database-decomposition-to-satisfy-the-least-privilege-principle/",
         "headline": "Database Decomposition to Satisfy the Least Privilege Principle in Healthcare",
         "name": "Database Decomposition to Satisfy the Least Privilege Principle in Healthcare",
         "author": [
@@ -2525,6 +2565,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-31",
         "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "url": "https://doi.org/10.1109/DRCN60692.2024.10539148" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 3, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/satisfying-least-privilege-through-database-decomposition/",
         "headline": "Satisfying Least Privilege Through Database Decomposition",
         "name": "Satisfying Least Privilege Through Database Decomposition",
         "author": [
@@ -2568,6 +2609,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-32",
         "identifier": { "@type": "PropertyValue", "propertyID": "ARPI", "url": "https://arpi.unipi.it/handle/11568/1319649" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 2, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/multilevel-database-decomposition-framework/",
         "headline": "Multilevel Database Decomposition Framework",
         "name": "Multilevel Database Decomposition Framework",
         "author": [
@@ -2607,6 +2649,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-33",
         "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "url": "https://doi.org/10.20944/preprints202407.1179.v1" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 2, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/feature-engineering-and-semantic-enrichment-for-enhanced-text/",
         "headline": "Feature Engineering and Semantic Enrichment for Enhanced Text Classification: A Case Study on Figurative Language in Tweets",
         "name": "Feature Engineering and Semantic Enrichment for Enhanced Text Classification: A Case Study on Figurative Language in Tweets",
         "author": [
@@ -2654,6 +2697,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-34",
         "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "url": "https://doi.org/10.20944/preprints202407.0627.v1" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 1, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/d3f-a-framework-to-minimize-the-impact-of-intrusions/",
         "headline": "D3F: A Framework to Minimize the Impact of Intrusions",
         "name": "D3F: A Framework to Minimize the Impact of Intrusions",
         "author": [
@@ -2721,6 +2765,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-36",
         "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "url": "https://doi.org/10.2139/ssrn.7218206" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 2, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/vulnerabilities-in-autonomous-execution-a-survey-of-security/",
         "headline": "Vulnerabilities in Autonomous Execution: A Survey of Security Threats and Defenses in LLM-Driven Agentic and Multi-Agent Systems",
         "name": "Vulnerabilities in Autonomous Execution: A Survey of Security Threats and Defenses in LLM-Driven Agentic and Multi-Agent Systems",
         "author": [
@@ -2757,6 +2802,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-37",
         "identifier": [{ "@type": "PropertyValue", "propertyID": "DOI", "url": "https://doi.org/10.1007/978-3-032-38702-8_31" }, { "@type": "PropertyValue", "propertyID": "ARPI", "url": "https://arpi.unipi.it/handle/11568/1362908" }],
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 0, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/fight-drones-with-drones-detecting-aerial-perimeter-intrusion/",
         "headline": "Fight Drones with Drones: Detecting Aerial Perimeter Intrusion using Drone-mounted Microphones",
         "name": "Fight Drones with Drones: Detecting Aerial Perimeter Intrusion using Drone-mounted Microphones",
         "author": [
@@ -2831,6 +2877,7 @@
         "@type": "ScholarlyArticle",
         "@id": "https://ilsamaritano.github.io/#pub-39",
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 0, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/consensus-and-factual-dynamics-in-large-populations/",
         "headline": "Consensus and Factual Dynamics in Large Populations of Interacting Language Models",
         "name": "Consensus and Factual Dynamics in Large Populations of Interacting Language Models",
         "author": [
@@ -2866,6 +2913,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-40",
         "identifier": { "@type": "PropertyValue", "propertyID": "ARPI", "url": "https://arpi.unipi.it/handle/11568/1377968" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 0, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/digital-hermeneutics-artificial-intelligence-as-a-methodological/",
         "headline": "Digital hermeneutics: artificial intelligence as a methodological problem for the humanities",
         "name": "Digital hermeneutics: artificial intelligence as a methodological problem for the humanities",
         "author": [
@@ -2898,6 +2946,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-41",
         "identifier": { "@type": "PropertyValue", "propertyID": "ARPI", "url": "https://arpi.unipi.it/handle/11568/1378147" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 0, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/integrated-security-twin-a-framework-for-intrusion-simulation/",
         "headline": "Integrated Security Twin: A Framework for Intrusion Simulation, Cascade Analysis, and Resilience",
         "name": "Integrated Security Twin: A Framework for Intrusion Simulation, Cascade Analysis, and Resilience",
         "author": [
@@ -2936,6 +2985,7 @@
         "@id": "https://ilsamaritano.github.io/#pub-42",
         "identifier": { "@type": "PropertyValue", "propertyID": "ARPI", "url": "https://arpi.unipi.it/handle/11568/1378988" },
         "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/CiteAction", "userInteractionCount": 0, "observationDate": "2026-12-06", "url": "https://scholar.google.com/citations?user=lQig7SEAAAAJ" },
+        "url": "https://ilsamaritano.github.io/publications/improving-adversarial-reliability-from-design-to-operation-using/",
         "headline": "Improving Adversarial Reliability: from Design to Operation using Security Twins",
         "name": "Improving Adversarial Reliability: from Design to Operation using Security Twins",
         "author": [
@@ -2988,6 +3038,7 @@
     <a href="#projects">Projects</a>
     <a href="#faq">FAQ</a>
     <a href="#contact">Contact</a>
+    <a href="it/" hreflang="it" lang="it">Italiano</a>
   </div>
 
   <!-- NAV -->
@@ -3005,6 +3056,7 @@
         <li><a href="#theses">Theses</a></li>
         <li><a href="#projects">Projects</a></li>
       </ul>
+      <a href="it/" class="nav-lang" hreflang="it" lang="it" aria-label="Versione in italiano">IT</a>
       <a href="#contact" class="nav-cta">Get in touch</a>
       <button class="hamburger" id="hamburger" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
         <span></span><span></span><span></span>
@@ -3554,6 +3606,7 @@
           <div class="pub-venue">The Journal of Supercomputing — Special Issue on Simulation-Powered Cybersecurity · Springer</div>
           <div class="pub-authors">F. Baiardi, <strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://doi.org/10.1007/s11227-026-08454-0" target="_blank" rel="noopener">DOI ↗</a></div>
+          <a class="pub-more" href="publications/simulation-powered-cybersecurity-real-time-risk-assessment/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="book" data-year="2026" data-cites="13" data-order="2" id="pub-3">
@@ -3572,6 +3625,7 @@
           <div class="pub-venue">12th EAI International Conference on Smart Objects and Technologies for Social Good (GOODTECHS 2026)</div>
           <div class="pub-authors">F. Baiardi, <strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://arpi.unipi.it/handle/11568/1349767" target="_blank" rel="noopener">ARPI ↗</a></div>
+          <a class="pub-more" href="publications/quantifying-the-impact-of-cvss-score-ordering-on-attack-paths/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="conference" data-year="2026" data-cites="10" data-order="4" id="pub-5">
@@ -3581,6 +3635,7 @@
           <div class="pub-venue">IEEE International Conference on Pervasive Computing and Communications (PerCom Workshops 2026)</div>
           <div class="pub-authors">F. Baiardi, <strong>V. Sammartino</strong>, S. Ruggieri</div>
           <div class="pub-links"><a href="https://doi.org/10.1109/PerComWorkshops68308.2026.11585207" target="_blank" rel="noopener">DOI ↗</a></div>
+          <a class="pub-more" href="publications/evaluating-adversary-strategies-through-a-security-twin/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="journal" data-year="2026" data-cites="6" data-order="5" id="pub-7">
@@ -3590,6 +3645,7 @@
           <div class="pub-venue">IEEE Communications Standards Magazine</div>
           <div class="pub-authors">A.K. Pandey, <strong>V. Sammartino</strong>, A. Vangala, A.K. Das</div>
           <div class="pub-links"><a href="https://doi.org/10.1109/MCOMSTD.2026.3665935" target="_blank" rel="noopener">DOI ↗</a></div>
+          <a class="pub-more" href="publications/blockchain-enabled-quantum-resistant-hybrid-isogeny-based/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="conference" data-year="2026" data-cites="5" data-order="6" id="pub-6">
@@ -3599,6 +3655,7 @@
           <div class="pub-venue">ESREL 2026 — European Safety and Reliability Conference, Book of Proceedings, pp. 3304–3311 · Research Publishing, Singapore</div>
           <div class="pub-authors">F. Baiardi, <strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://arpi.unipi.it/handle/11568/1345228" target="_blank" rel="noopener">ARPI ↗</a></div>
+          <a class="pub-more" href="publications/quantifying-resilience-of-cyber-physical-systems-to-zero-day/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="preprint" data-year="2026" data-cites="4" data-order="7" id="pub-9">
@@ -3608,6 +3665,7 @@
           <div class="pub-venue">arXiv preprint arXiv:2606.06968</div>
           <div class="pub-authors"><strong>V. Sammartino</strong>, M. Pasquini</div>
           <div class="pub-links"><a href="https://arxiv.org/abs/2606.06968" target="_blank" rel="noopener">arXiv ↗</a></div>
+          <a class="pub-more" href="publications/have-host-active-verification-engine-for-closing-the-contextual/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="preprint" data-year="2026" data-cites="4" data-order="8" id="pub-15">
@@ -3617,6 +3675,7 @@
           <div class="pub-venue">SSRN preprint 6890389</div>
           <div class="pub-authors">F. Baiardi, <strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://ssrn.com/abstract=6890389" target="_blank" rel="noopener">SSRN ↗</a></div>
+          <a class="pub-more" href="publications/quantifying-cyber-robustness-and-financial-risk-via-security/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="preprint" data-year="2026" data-cites="4" data-order="9" id="pub-13">
@@ -3626,6 +3685,7 @@
           <div class="pub-venue">arXiv preprint arXiv:2606.05387</div>
           <div class="pub-authors"><strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://arxiv.org/abs/2606.05387" target="_blank" rel="noopener">arXiv ↗</a></div>
+          <a class="pub-more" href="publications/feature-encoding-in-quantum-machine-learning-a-survey/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="journal" data-year="2026" data-cites="4" data-order="10" id="pub-12">
@@ -3644,6 +3704,7 @@
           <div class="pub-venue">IEEE Xplore</div>
           <div class="pub-authors"><strong>V. Sammartino</strong>, F. Baiardi, S. Ruggieri</div>
           <div class="pub-links"><a href="https://arpi.unipi.it/handle/11568/1361887" target="_blank" rel="noopener">ARPI ↗</a></div>
+          <a class="pub-more" href="publications/dos-classification-and-virtual-machine-detection-via-passive/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="preprint" data-year="2026" data-cites="3" data-order="12" id="pub-10">
@@ -3653,6 +3714,7 @@
           <div class="pub-venue">arXiv preprint arXiv:2606.03617</div>
           <div class="pub-authors"><strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://arxiv.org/abs/2606.03617" target="_blank" rel="noopener">arXiv ↗</a></div>
+          <a class="pub-more" href="publications/sa-dts-semantic-aware-digital-twin-synchronization-over-6g/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="journal" data-year="2026" data-cites="3" data-order="13" id="pub-11">
@@ -3671,6 +3733,7 @@
           <div class="pub-venue">arXiv preprint arXiv:2606.03611</div>
           <div class="pub-authors"><strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://arxiv.org/abs/2606.03611" target="_blank" rel="noopener">arXiv ↗</a></div>
+          <a class="pub-more" href="publications/q-fe-a-quantum-native-6g-far-edge-architecture-securing/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="conference" data-year="2026" data-cites="2" data-order="15" id="pub-38">
@@ -3689,6 +3752,7 @@
           <div class="pub-venue">Knowledge-Based Systems · Elsevier (preprint: SSRN 7218206)</div>
           <div class="pub-authors"><strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://arpi.unipi.it/handle/11568/1369147" target="_blank" rel="noopener">ARPI ↗</a><a href="https://doi.org/10.2139/ssrn.7218206" target="_blank" rel="noopener">DOI ↗</a><a href="https://ssrn.com/abstract=7218206" target="_blank" rel="noopener">SSRN ↗</a></div>
+          <a class="pub-more" href="publications/vulnerabilities-in-autonomous-execution-a-survey-of-security/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="preprint" data-year="2026" data-cites="1" data-order="17" id="pub-18">
@@ -3698,6 +3762,7 @@
           <div class="pub-venue">SSRN preprint 7382213</div>
           <div class="pub-authors"><strong>V. Sammartino</strong>, F. Baiardi, S. Ruggieri</div>
           <div class="pub-links"><a href="https://doi.org/10.2139/ssrn.7382213" target="_blank" rel="noopener">DOI ↗</a><a href="https://ssrn.com/abstract=7382213" target="_blank" rel="noopener">SSRN ↗</a></div>
+          <a class="pub-more" href="publications/adversarial-reliability-from-design-to-deployment-and-beyond/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="preprint" data-year="2026" data-cites="1" data-order="18" id="pub-17">
@@ -3707,6 +3772,7 @@
           <div class="pub-venue">arXiv preprint arXiv:2608.20240</div>
           <div class="pub-authors"><strong>V. Sammartino</strong>, N. Denis, R. Di Pietro</div>
           <div class="pub-links"><a href="https://arxiv.org/abs/2608.20240" target="_blank" rel="noopener">arXiv ↗</a></div>
+          <a class="pub-more" href="publications/quasar-a-quantum-classical-neural-network-for-sar-satellite/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="preprint" data-year="2026" data-cites="0" data-order="19" id="pub-16">
@@ -3715,6 +3781,7 @@
           <div class="pub-venue">arXiv preprint arXiv:2609.09161</div>
           <div class="pub-authors"><strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://arxiv.org/abs/2609.09161" target="_blank" rel="noopener">arXiv ↗</a></div>
+          <a class="pub-more" href="publications/smcc-empowered-digital-twins-for-sensorless-monitoring-in-large/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="conference" data-year="2026" data-cites="0" data-order="20" id="pub-37">
@@ -3723,6 +3790,7 @@
           <div class="pub-venue">Lecture Notes in Computer Science (LNCS) · Springer</div>
           <div class="pub-authors"><strong>V. Sammartino</strong>, N. Denis, O. Ibrahim, R. Di Pietro</div>
           <div class="pub-links"><a href="https://doi.org/10.1007/978-3-032-38702-8_31" target="_blank" rel="noopener">DOI ↗</a><a href="https://arpi.unipi.it/handle/11568/1362908" target="_blank" rel="noopener">ARPI ↗</a></div>
+          <a class="pub-more" href="publications/fight-drones-with-drones-detecting-aerial-perimeter-intrusion/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="preprint" data-year="2026" data-cites="0" data-order="21" id="pub-39">
@@ -3731,6 +3799,7 @@
           <div class="pub-venue">arXiv preprint arXiv:2609.39211</div>
           <div class="pub-authors">E. Ricco, E. Onofri, <strong>V. Sammartino</strong>, R. Di Pietro</div>
           <div class="pub-links"><a href="https://arxiv.org/abs/2609.39211" target="_blank" rel="noopener">arXiv ↗</a></div>
+          <a class="pub-more" href="publications/consensus-and-factual-dynamics-in-large-populations/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="journal" data-year="2026" data-cites="0" data-order="22" id="pub-41">
@@ -3739,6 +3808,7 @@
           <div class="pub-venue">Future Generation Computer Systems · Elsevier (in press)</div>
           <div class="pub-authors"><strong>V. Sammartino</strong>, F. Baiardi, S. Ruggieri</div>
           <div class="pub-links"><a href="https://arpi.unipi.it/handle/11568/1378147" target="_blank" rel="noopener">ARPI ↗</a></div>
+          <a class="pub-more" href="publications/integrated-security-twin-a-framework-for-intrusion-simulation/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="conference" data-year="2026" data-cites="0" data-order="23" id="pub-42">
@@ -3747,6 +3817,7 @@
           <div class="pub-venue">Conference proceedings, 2026</div>
           <div class="pub-authors"><strong>V. Sammartino</strong>, F. Baiardi</div>
           <div class="pub-links"><a href="https://arpi.unipi.it/handle/11568/1378988" target="_blank" rel="noopener">ARPI ↗</a></div>
+          <a class="pub-more" href="publications/improving-adversarial-reliability-from-design-to-operation-using/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="conference" data-year="2025" data-cites="20" data-order="24" id="pub-19">
@@ -3756,6 +3827,7 @@
           <div class="pub-venue">23rd IEEE International Conference on Pervasive Computing and Communications (PerCom 2025), Washington DC</div>
           <div class="pub-authors">F. Baiardi, S. Ruggieri, <strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://doi.org/10.1109/percomworkshops65533.2025.00055" target="_blank" rel="noopener">DOI ↗</a></div>
+          <a class="pub-more" href="publications/ai-enabled-cybersecurity-using-synthetic-data/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="conference" data-year="2025" data-cites="17" data-order="25" id="pub-21">
@@ -3765,6 +3837,7 @@
           <div class="pub-venue">European Safety and Reliability Conference (ESREL SRA-E 2025), Stavanger, Norway</div>
           <div class="pub-authors">F. Baiardi, S. Ruggieri, <strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://arpi.unipi.it/handle/11568/1319647" target="_blank" rel="noopener">ARPI ↗</a></div>
+          <a class="pub-more" href="publications/a-security-twin-to-defeat-intrusions-in-cyber-physical-systems/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="conference" data-year="2025" data-cites="17" data-order="26" id="pub-20">
@@ -3774,6 +3847,7 @@
           <div class="pub-venue">29th International Symposium on Distributed Simulation and Real Time Applications (DS-RT 2025) · IEEE</div>
           <div class="pub-authors"><strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://doi.org/10.1109/DS-RT68115.2025.11185079" target="_blank" rel="noopener">DOI ↗</a></div>
+          <a class="pub-more" href="publications/a-framework-for-proactive-cyber-resilience-non-intrusive/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="conference" data-year="2025" data-cites="16" data-order="27" id="pub-23">
@@ -3783,6 +3857,7 @@
           <div class="pub-venue">Procedia Computer Science, vol. 274, pp. 721–730 · Elsevier</div>
           <div class="pub-authors">F. Baiardi, <strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://doi.org/10.1016/j.procs.2025.12.070" target="_blank" rel="noopener">DOI ↗</a></div>
+          <a class="pub-more" href="publications/a-quantitative-framework-for-the-validation-of-twin-based-cyber/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="conference" data-year="2025" data-cites="14" data-order="28" id="pub-22">
@@ -3792,6 +3867,7 @@
           <div class="pub-venue">29th International Symposium on Distributed Simulation and Real Time Applications (DS-RT 2025) · IEEE</div>
           <div class="pub-authors">F. Baiardi, <strong>V. Sammartino</strong>, S. Ruggieri</div>
           <div class="pub-links"><a href="https://doi.org/10.1109/DS-RT68115.2025.11185873" target="_blank" rel="noopener">DOI ↗</a></div>
+          <a class="pub-more" href="publications/notline-a-non-intrusive-automated-platform-to-build-a-digital/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="conference" data-year="2025" data-cites="10" data-order="29" id="pub-24">
@@ -3810,6 +3886,7 @@
           <div class="pub-venue">ICT Security Magazine</div>
           <div class="pub-authors">F. Baiardi, S. Ruggieri, <strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://arpi.unipi.it/handle/11568/1319807" target="_blank" rel="noopener">ARPI ↗</a></div>
+          <a class="pub-more" href="publications/security-twins-e-il-futuro-della-previsione-di-intrusioni-cyber/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="conference" data-year="2025" data-cites="2" data-order="31" id="pub-28">
@@ -3819,6 +3896,7 @@
           <div class="pub-venue">FAIR General Conference, Rome, 10–12 December 2025</div>
           <div class="pub-authors"><strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://arpi.unipi.it/handle/11568/1338870" target="_blank" rel="noopener">ARPI ↗</a></div>
+          <a class="pub-more" href="publications/notline-dynamic-network-topology-and-risk-assessment/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="journal" data-year="2025" data-cites="1" data-order="32" id="pub-26">
@@ -3836,6 +3914,7 @@
           <div class="pub-venue">International Journal of Complexity in Applied Science and Technology</div>
           <div class="pub-authors"><strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://doi.org/10.1504/IJCAST.2026.10076620" target="_blank" rel="noopener">DOI ↗</a></div>
+          <a class="pub-more" href="publications/a-comparative-study-of-nlp-systems-for-sentiment-polarity/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="journal" data-year="2025" data-cites="0" data-order="34" id="pub-40">
@@ -3844,6 +3923,7 @@
           <div class="pub-venue">Siculorum Gymnasium, vol. 78, no. 11, pp. 133–150</div>
           <div class="pub-authors"><strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://arpi.unipi.it/handle/11568/1377968" target="_blank" rel="noopener">ARPI ↗</a></div>
+          <a class="pub-more" href="publications/digital-hermeneutics-artificial-intelligence-as-a-methodological/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="journal" data-year="2024" data-cites="10" data-order="35" id="pub-29">
@@ -3853,6 +3933,7 @@
           <div class="pub-venue">International Journal of Complexity in Applied Science and Technology, vol. 1, no. 2, pp. 155–176</div>
           <div class="pub-authors"><strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://doi.org/10.1504/ijcast.2024.143880" target="_blank" rel="noopener">DOI ↗</a><a href="https://zenodo.org/records/19061497" target="_blank" rel="noopener">Zenodo ↗</a></div>
+          <a class="pub-more" href="publications/a-comparative-study-of-machine-learning-models-for-hate-speech/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="journal" data-year="2024" data-cites="4" data-order="36" id="pub-30">
@@ -3862,6 +3943,7 @@
           <div class="pub-venue">ARIS2 — Advanced Research on Information Systems Security, vol. 4, no. 1</div>
           <div class="pub-authors"><strong>V. Sammartino</strong>, F. Baiardi</div>
           <div class="pub-links"><a href="https://doi.org/10.56394/aris2.v4i1.43" target="_blank" rel="noopener">DOI ↗</a></div>
+          <a class="pub-more" href="publications/database-decomposition-to-satisfy-the-least-privilege-principle/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="conference" data-year="2024" data-cites="3" data-order="37" id="pub-31">
@@ -3871,6 +3953,7 @@
           <div class="pub-venue">20th International Conference on the Design of Reliable Communication Networks (DRCN 2024), Montréal, Canada · IEEE</div>
           <div class="pub-authors">F. Baiardi, C. Comella, <strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://doi.org/10.1109/DRCN60692.2024.10539148" target="_blank" rel="noopener">DOI ↗</a></div>
+          <a class="pub-more" href="publications/satisfying-least-privilege-through-database-decomposition/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="conference" data-year="2024" data-cites="2" data-order="38" id="pub-32">
@@ -3880,6 +3963,7 @@
           <div class="pub-venue">ITASEC 2024 — Italian Conference on Cybersecurity, Salerno · CEUR Workshop Proceedings, vol. 3731</div>
           <div class="pub-authors">F. Baiardi, C. Comella, <strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://arpi.unipi.it/handle/11568/1319649" target="_blank" rel="noopener">ARPI ↗</a></div>
+          <a class="pub-more" href="publications/multilevel-database-decomposition-framework/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="preprint" data-year="2024" data-cites="2" data-order="39" id="pub-33">
@@ -3889,6 +3973,7 @@
           <div class="pub-venue">Preprints</div>
           <div class="pub-authors"><strong>V. Sammartino</strong>, C. Baccheschi, J. Gneri, V. Picchianti, A. Frasson</div>
           <div class="pub-links"><a href="https://doi.org/10.20944/preprints202407.1179.v1" target="_blank" rel="noopener">DOI ↗</a></div>
+          <a class="pub-more" href="publications/feature-engineering-and-semantic-enrichment-for-enhanced-text/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="preprint" data-year="2024" data-cites="1" data-order="40" id="pub-34">
@@ -3898,6 +3983,7 @@
           <div class="pub-venue">Preprints</div>
           <div class="pub-authors">F. Baiardi, <strong>V. Sammartino</strong></div>
           <div class="pub-links"><a href="https://doi.org/10.20944/preprints202407.0627.v1" target="_blank" rel="noopener">DOI ↗</a></div>
+          <a class="pub-more" href="publications/d3f-a-framework-to-minimize-the-impact-of-intrusions/">Abstract &amp; BibTeX →</a>
         </article>
 
         <article class="pub-card" data-type="preprint" data-year="0" data-cites="2" data-order="41" id="pub-35">
@@ -3913,6 +3999,7 @@
       <p class="pub-empty" id="pub-empty" hidden>No publications match your search.</p>
       <!-- PUBS:END -->
       <div class="more-wrap"><button class="btn btn-ghost more-btn" id="pub-more" type="button" hidden aria-expanded="false" aria-controls="pub-list">Show all</button></div>
+      <p class="pub-index-link"><a class="link-arrow" href="publications/">Every paper on its own page, with abstract and BibTeX →</a></p>
     </div>
   </section>
 

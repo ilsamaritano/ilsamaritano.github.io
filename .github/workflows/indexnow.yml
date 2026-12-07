@@ -8,7 +8,7 @@ name: IndexNow ping
 on:
   push:
     branches: [main]
-    paths: ['index.html', 'profile.json', 'llms.txt', 'sitemap.xml']
+    paths: ['index.html', 'profile.json', 'llms.txt', 'sitemap.xml', 'it/**', 'publications/**']
   workflow_run:
     workflows: ['Sync profile (ORCID + Google Scholar)']
     types: [completed]
@@ -18,11 +18,15 @@ jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v5
       # give GitHub Pages time to publish the new version before the engines fetch it
       - run: sleep 90
-      - name: Submit the changed URLs
+      - name: Submit every URL in the sitemap
         run: |
+          # the sitemap lists the homepage, /it/, profile.json, llms.txt and every publication page
+          URLS=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed -e 's/<loc>//' -e 's#</loc>##' \
+                 | python3 -c 'import json,sys; print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
           curl -sS -o /dev/null -w 'IndexNow HTTP %{http_code}\n' \
             -H 'Content-Type: application/json; charset=utf-8' \
-            -d '{"host":"ilsamaritano.github.io","key":"620c7482039b41a1d4ade3ff90b0f3d7","keyLocation":"https://ilsamaritano.github.io/620c7482039b41a1d4ade3ff90b0f3d7.txt","urlList":["https://ilsamaritano.github.io/","https://ilsamaritano.github.io/profile.json","https://ilsamaritano.github.io/llms.txt"]}' \
+            -d "{\"host\":\"ilsamaritano.github.io\",\"key\":\"620c7482039b41a1d4ade3ff90b0f3d7\",\"keyLocation\":\"https://ilsamaritano.github.io/620c7482039b41a1d4ade3ff90b0f3d7.txt\",\"urlList\":$URLS}" \
             https://api.indexnow.org/indexnow

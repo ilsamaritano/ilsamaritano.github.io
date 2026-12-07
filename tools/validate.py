@@ -33,8 +33,9 @@ class Balance(HTMLParser):
     VOID = {"meta", "link", "br", "img", "input", "hr", "source", "area", "base",
             "col", "embed", "param", "track", "wbr"}
 
-    def __init__(self):
+    def __init__(self, name="index.html"):
         super().__init__(convert_charrefs=True)
+        self.name = name
         self.stack = []
 
     def handle_starttag(self, tag, attrs):
@@ -45,11 +46,11 @@ class Balance(HTMLParser):
         if tag in self.VOID:
             return
         if not self.stack:
-            bad("index.html: stray </%s> at line %d" % (tag, self.getpos()[0]))
+            bad("%s: stray </%s> at line %d" % (self.name, tag, self.getpos()[0]))
             return
         if self.stack[-1][0] != tag:
-            bad("index.html: </%s> at line %d closes <%s> opened at line %d"
-                % (tag, self.getpos()[0], self.stack[-1][0], self.stack[-1][1]))
+            bad("%s: </%s> at line %d closes <%s> opened at line %d"
+                % (self.name, tag, self.getpos()[0], self.stack[-1][0], self.stack[-1][1]))
             for i in range(len(self.stack) - 1, -1, -1):
                 if self.stack[i][0] == tag:
                     del self.stack[i:]
@@ -271,14 +272,54 @@ def main():
             bad("index.html quotes %s review journals, profile.json says %d" % (quoted, pr["journals"]))
 
     # ── referenced local files exist ─────────────────────────────────────────
-    for ref in set(re.findall(r'(?:src|href)="((?!https?:|mailto:|#|//)[^"]+)"', html)):
-        target = ref.split("?")[0].split("#")[0]
-        if not target or target.endswith("/"):
+    check_refs("index.html", html)
+
+    # ── subpages: the Italian page, the publication pages, the 404 page ──────
+    subpages = ["it/index.html", "404.html", "publications/index.html"]
+    pub_dir = os.path.join(ROOT, "publications")
+    if os.path.isdir(pub_dir):
+        subpages += sorted("publications/%s/index.html" % d for d in os.listdir(pub_dir)
+                           if os.path.isfile(os.path.join(pub_dir, d, "index.html")))
+    for rel in subpages:
+        if not os.path.exists(os.path.join(ROOT, rel)):
+            bad("%s is missing" % rel)
             continue
-        if not os.path.exists(os.path.join(ROOT, target)):
-            bad("index.html references %s, which is not in the repository" % target)
+        text = read(rel)
+        p = Balance(rel)
+        p.feed(text)
+        for tag, line in p.stack:
+            bad("%s: <%s> opened at line %d is never closed" % (rel, tag, line))
+        for m in re.finditer(r'(?s)<script type="application/ld\+json">(.*?)</script>', text):
+            try:
+                json.loads(m.group(1))
+            except ValueError as e:
+                bad("%s: JSON-LD block does not parse: %s" % (rel, e))
+        check_refs(rel, text)
+        if rel.startswith("publications/") and rel != "publications/index.html":
+            url = "https://ilsamaritano.github.io/%s" % rel[:-len("index.html")]
+            if "<loc>%s</loc>" % url not in sitemap:
+                bad("sitemap.xml does not list %s — run tools/build-pub-pages.py" % url)
 
     return report()
+
+
+def check_refs(rel, text):
+    """Every local src/href resolves: relative to the page, or to the site root when it starts
+    with '/'. A link to a folder needs that folder's index.html."""
+    base = os.path.dirname(rel)
+    for ref in set(re.findall(r'(?:src|href|srcset)="((?!https?:|mailto:|#|//|data:)[^"]+)"', text)):
+        for one in ref.split(","):
+            target = one.strip().split(" ")[0].split("?")[0].split("#")[0]
+            if not target:
+                continue
+            path = target.lstrip("/") if target.startswith("/") else os.path.normpath(os.path.join(base, target))
+            if target.endswith("/") or path in ("", "."):
+                path = os.path.join(path, "index.html")
+            # project sites served from the same host live in other repositories
+            if path.replace("\\", "/").split("/")[0] in ("sv-webstudio", "notline", "context_ai"):
+                continue
+            if not os.path.exists(os.path.join(ROOT, path)):
+                bad("%s references %s, which is not in the repository" % (rel, target))
 
 
 def as_of_human(iso):

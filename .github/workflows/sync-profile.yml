@@ -78,10 +78,11 @@ jobs:
       # No -AsOf here: metrics.asOf is the Google Scholar observation date, and sync-scholar.py
       # writes it into build-profile.ps1's default when (and only when) it actually syncs. Passing
       # today's date would advance it on ORCID-only runs and fail validation.
-      - name: Regenerate profile.json and the llms.txt publication block
+      - name: Regenerate profile.json, the llms.txt publication block and the publication pages
         run: |
           pwsh -File tools/build-profile.ps1
           python tools/build-llms-pubs.py
+          python tools/build-pub-pages.py
 
       - name: Validate
         run: python tools/validate.py
@@ -138,6 +139,8 @@ jobs:
             '```' \
             "pwsh tools/build-profile.ps1 -AsOf $AS_OF" \
             "python tools/build-llms-pubs.py" \
+            "python tools/fetch-abstracts.py      # caches the new work's abstract" \
+            "python tools/build-pub-pages.py      # gives it its own page" \
             "python tools/validate.py" \
             '```' \
             "" \

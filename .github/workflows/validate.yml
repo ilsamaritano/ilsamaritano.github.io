@@ -31,7 +31,10 @@ jobs:
           AS_OF=$(python -c "import io,json;print(json.load(io.open('profile.json',encoding='utf-8'))['metrics']['asOf'])")
           pwsh -File tools/build-profile.ps1 -AsOf "$AS_OF"
           python tools/build-llms-pubs.py
-          if ! git diff --exit-code; then
-            echo '::error::profile.json or llms.txt is stale — run tools/build-profile.ps1 and tools/build-llms-pubs.py and commit the result'
+          python tools/build-pub-pages.py
+          # untracked files count too: a publication page that was generated but never committed
+          if ! git diff --exit-code || [ -n "$(git status --porcelain --untracked-files=all)" ]; then
+            git status --short
+            echo '::error::generated files are stale — run tools/build-profile.ps1, tools/build-llms-pubs.py and tools/build-pub-pages.py and commit the result'
             exit 1
           fi
