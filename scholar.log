@@ -1,7 +1,23 @@
-Scholar 2026-12-07 — 246 citations · h-index 10 · i10-index 12 · 41 indexed works
-indexed works: 41 Scholar records → 39 distinct works
+Scholar 2026-12-08 — 262 citations · h-index 11 · i10-index 12 · 42 indexed works
+indexed works: 42 Scholar records → 40 distinct works
 
-Per-publication citation changes: 0
+Per-publication citation changes: 16
+  pub-1     18 → 19  Anticipating Disasters through a Security Twin
+  pub-20    17 → 18  A Framework for Proactive Cyber-Resilience: Non-Intrusive Mo
+  pub-21    17 → 18  A Security Twin to Defeat Intrusions in Cyber Physical Syste
+  pub-23    16 → 17  A Quantitative Framework for the Validation of Twin-Based Cy
+  pub-2     15 → 16  Simulation-Powered Cybersecurity: Real-Time Risk Assessment 
+  pub-22    14 → 15  NotLine: A Non-Intrusive Automated Platform to Build a Digit
+  pub-4     12 → 13  Quantifying the Impact of CVSS Score Ordering on Attack Path
+  pub-5     10 → 11  Evaluating Adversary Strategies Through a Security Twin
+  pub-24    10 → 11  Graph-Based Cyber Defence Using a Security Twin
+  pub-6      5 → 6   Quantifying Resilience of Cyber-Physical Systems to Zero-Day
+  pub-8      3 → 4   DOS Classification, and Virtual Machine Detection via Passiv
+  pub-35     2 → 3   Discovering When a Security Twin Cheats: An Equivalence Theo
+  pub-28     2 → 3   NotLine: Dynamic Network Topology and Risk Assessment Throug
+  pub-18     1 → 2   Adversarial Reliability: From Design to Deployment and Beyon
+  pub-34     1 → 2   D3F: A Framework to Minimize the Impact of Intrusions
+  pub-41     0 → 1   Integrated Security Twin: A Framework for Intrusion Simulati
 
 updated: index.html, llms.txt, readme.md, sitemap.xml, tools/build-profile.ps1
-now run:  pwsh tools/build-profile.ps1 -AsOf 2026-12-07 && python tools/build-llms-pubs.py && python tools/validate.py
+now run:  pwsh tools/build-profile.ps1 -AsOf 2026-12-08 && python tools/build-llms-pubs.py && python tools/validate.py
