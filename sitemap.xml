@@ -223,6 +223,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ilsamaritano.github.io/publications/security-by-design-and-operation-a-unified-attack-path-framework/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://ilsamaritano.github.io/publications/security-twins-e-il-futuro-della-previsione-di-intrusioni-cyber/</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
