@@ -1,13 +1,12 @@
-new ISSN 2504-446X → Drones (MDPI), listed as 2504-446X
-ORCID 0009-0002-4632-1179 — 43 work groups, 41 review journals, 101 reviews
+ORCID 0009-0002-4632-1179 — 42 work groups, 41 review journals, 102 reviews
 
-Peer review: site total 99 → ORCID total 101
-  2045-2322  16 → 17   Scientific Reports
-  2504-446X  None → 1   Drones
+Peer review: site total 101 → ORCID total 102
+  2504-446X  1 → 2   Drones
 
-Identifier links to add: 0
+Identifier links to add: 1
+  pub-8    DOI    https://doi.org/10.1109/COINS69995.2026.11715650
 
 ON THE SITE BUT NOT ON ORCID (5): pub-10, pub-14, pub-15, pub-35, pub-9
   (fine for preprints ORCID doesn't list; otherwise add them to ORCID)
 
-applied: new review journal: Drones (2504-446X); llms.txt peer-review figures; readme.md peer-review figures; build-profile.ps1 peer-review table; index.html peer review → 101 reviews / 41 journals; sync date → 2026-12-08
+applied: llms.txt peer-review figures; readme.md peer-review figures; build-profile.ps1 peer-review table; index.html peer review → 102 reviews / 41 journals; 1 identifier link(s) added; sync date → 2026-12-09

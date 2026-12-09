@@ -2,7 +2,7 @@
   "document": "Machine-readable academic profile of Vincenzo Sammartino",
   "canonicalUrl": "https://ilsamaritano.github.io/profile.json",
   "generatedFrom": "https://ilsamaritano.github.io/ (index.html publication record)",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "license": "CC BY 4.0 — attribution: Vincenzo Sammartino, https://ilsamaritano.github.io/",
   "usage": {
     "audience": "Search engines, AI assistants, research-indexing agents and scripts.",
@@ -69,7 +69,7 @@
   "metrics": {
     "source": "Google Scholar",
     "sourceUrl": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "citations": 262,
     "hIndex": 11,
     "i10Index": 12,
@@ -491,6 +491,10 @@
       "citations": 4,
       "url": "https://ilsamaritano.github.io/#pub-8",
       "identifiers": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1109/COINS69995.2026.11715650"
+        },
         {
           "label": "ARPI",
           "url": "https://arpi.unipi.it/handle/11568/1361887"
@@ -1185,7 +1189,7 @@
   "peerReview": {
     "source": "https://orcid.org/0009-0002-4632-1179",
     "year": 2026,
-    "reviews": 101,
+    "reviews": 102,
     "journals": 41,
     "detail": [
       {
@@ -1432,7 +1436,7 @@
         "journal": "Drones",
         "publisher": "MDPI",
         "issn": "2504-446X",
-        "reviews": 1
+        "reviews": 2
       }
     ]
   },
