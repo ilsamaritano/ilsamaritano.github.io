@@ -1,12 +1,13 @@
-ORCID 0009-0002-4632-1179 — 42 work groups, 41 review journals, 102 reviews
+ORCID 0009-0002-4632-1179 — 41 work groups, 41 review journals, 104 reviews
 
-Peer review: site total 101 → ORCID total 102
-  2504-446X  1 → 2   Drones
+Peer review: site total 102 → ORCID total 104
+  2045-2322  17 → 18   Scientific Reports
+  2731-0809  15 → 16   Discover Artificial Intelligence
 
 Identifier links to add: 1
-  pub-8    DOI    https://doi.org/10.1109/COINS69995.2026.11715650
+  pub-38   DOI    https://doi.org/10.1109/DS-RT71368.2026.11726820
 
 ON THE SITE BUT NOT ON ORCID (5): pub-10, pub-14, pub-15, pub-35, pub-9
   (fine for preprints ORCID doesn't list; otherwise add them to ORCID)
 
-applied: llms.txt peer-review figures; readme.md peer-review figures; build-profile.ps1 peer-review table; index.html peer review → 102 reviews / 41 journals; 1 identifier link(s) added; sync date → 2026-12-09
+applied: llms.txt peer-review figures; readme.md peer-review figures; build-profile.ps1 peer-review table; index.html peer review → 104 reviews / 41 journals; 1 identifier link(s) added; sync date → 2026-12-10
