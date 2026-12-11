@@ -1,13 +1,12 @@
-ORCID 0009-0002-4632-1179 — 41 work groups, 41 review journals, 104 reviews
+ORCID 0009-0002-4632-1179 — 41 work groups, 41 review journals, 106 reviews
 
-Peer review: site total 102 → ORCID total 104
-  2045-2322  17 → 18   Scientific Reports
-  2731-0809  15 → 16   Discover Artificial Intelligence
+Peer review: site total 104 → ORCID total 106
+  0950-7051  3 → 4   Knowledge-Based Systems
+  1615-5270  4 → 5   International Journal of Information Security
 
-Identifier links to add: 1
-  pub-38   DOI    https://doi.org/10.1109/DS-RT71368.2026.11726820
+Identifier links to add: 0
 
 ON THE SITE BUT NOT ON ORCID (5): pub-10, pub-14, pub-15, pub-35, pub-9
   (fine for preprints ORCID doesn't list; otherwise add them to ORCID)
 
-applied: llms.txt peer-review figures; readme.md peer-review figures; build-profile.ps1 peer-review table; index.html peer review → 104 reviews / 41 journals; 1 identifier link(s) added; sync date → 2026-12-10
+applied: llms.txt peer-review figures; readme.md peer-review figures; build-profile.ps1 peer-review table; index.html peer review → 106 reviews / 41 journals; sync date → 2026-12-11
