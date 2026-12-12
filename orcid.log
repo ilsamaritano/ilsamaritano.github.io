@@ -1,12 +1,12 @@
-ORCID 0009-0002-4632-1179 — 41 work groups, 41 review journals, 106 reviews
+new ISSN 1573-7462 → Artificial Intelligence Review (Springer Nature), listed as 1573-7462
+ORCID 0009-0002-4632-1179 — 41 work groups, 42 review journals, 107 reviews
 
-Peer review: site total 104 → ORCID total 106
-  0950-7051  3 → 4   Knowledge-Based Systems
-  1615-5270  4 → 5   International Journal of Information Security
+Peer review: site total 106 → ORCID total 107
+  1573-7462  None → 1   Artificial Intelligence Review
 
 Identifier links to add: 0
 
 ON THE SITE BUT NOT ON ORCID (5): pub-10, pub-14, pub-15, pub-35, pub-9
   (fine for preprints ORCID doesn't list; otherwise add them to ORCID)
 
-applied: llms.txt peer-review figures; readme.md peer-review figures; build-profile.ps1 peer-review table; index.html peer review → 106 reviews / 41 journals; sync date → 2026-12-11
+applied: new review journal: Artificial Intelligence Review (1573-7462); llms.txt peer-review figures; readme.md peer-review figures; build-profile.ps1 peer-review table; index.html peer review → 107 reviews / 42 journals; sync date → 2026-12-12

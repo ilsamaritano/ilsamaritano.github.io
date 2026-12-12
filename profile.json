@@ -2,7 +2,7 @@
   "document": "Machine-readable academic profile of Vincenzo Sammartino",
   "canonicalUrl": "https://ilsamaritano.github.io/profile.json",
   "generatedFrom": "https://ilsamaritano.github.io/ (index.html publication record)",
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-12",
   "license": "CC BY 4.0 — attribution: Vincenzo Sammartino, https://ilsamaritano.github.io/",
   "usage": {
     "audience": "Search engines, AI assistants, research-indexing agents and scripts.",
@@ -69,17 +69,17 @@
   "metrics": {
     "source": "Google Scholar",
     "sourceUrl": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
-    "asOf": "2026-12-11",
-    "citations": 247,
-    "hIndex": 10,
+    "asOf": "2026-12-12",
+    "citations": 263,
+    "hIndex": 11,
     "i10Index": 12,
     "indexedWorks": 40,
     "citationsByYear": {
       "2024": 3,
       "2025": 20,
-      "2026": 223
+      "2026": 240
     },
-    "note": "Metrics cover the 43 publications listed here, of which 40 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: 242 (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
+    "note": "Metrics cover the 43 publications listed here, of which 40 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: 257 (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
   },
   "positions": [
     {
@@ -251,7 +251,7 @@
       "type": "book",
       "outputForm": "Book Chapter",
       "year": 2026,
-      "citations": 18,
+      "citations": 19,
       "url": "https://ilsamaritano.github.io/#pub-1",
       "identifiers": [
         {
@@ -276,7 +276,7 @@
       "type": "journal",
       "outputForm": "Journal",
       "year": 2026,
-      "citations": 16,
+      "citations": 17,
       "url": "https://ilsamaritano.github.io/#pub-2",
       "identifiers": [
         {
@@ -297,7 +297,7 @@
       "type": "book",
       "outputForm": "Book Chapter",
       "year": 2026,
-      "citations": 12,
+      "citations": 13,
       "url": "https://ilsamaritano.github.io/#pub-3",
       "identifiers": [
         {
@@ -318,7 +318,7 @@
       "type": "conference",
       "outputForm": "Conference",
       "year": 2026,
-      "citations": 12,
+      "citations": 13,
       "url": "https://ilsamaritano.github.io/#pub-4",
       "identifiers": [
         {
@@ -340,7 +340,7 @@
       "type": "conference",
       "outputForm": "Conference",
       "year": 2026,
-      "citations": 10,
+      "citations": 11,
       "url": "https://ilsamaritano.github.io/#pub-5",
       "identifiers": [
         {
@@ -384,7 +384,7 @@
       "type": "journal",
       "outputForm": "Journal",
       "year": 2026,
-      "citations": 5,
+      "citations": 6,
       "url": "https://ilsamaritano.github.io/#pub-7",
       "identifiers": [
         {
@@ -404,7 +404,7 @@
       "type": "journal",
       "outputForm": "Journal",
       "year": 2026,
-      "citations": 5,
+      "citations": 4,
       "url": "https://ilsamaritano.github.io/#pub-12",
       "identifiers": [
         {
@@ -471,7 +471,7 @@
       "type": "preprint",
       "outputForm": "Preprint",
       "year": 2026,
-      "citations": 3,
+      "citations": 4,
       "url": "https://ilsamaritano.github.io/#pub-9",
       "identifiers": [
         {
@@ -492,7 +492,7 @@
       "type": "preprint",
       "outputForm": "Preprint",
       "year": 2026,
-      "citations": 3,
+      "citations": 4,
       "url": "https://ilsamaritano.github.io/#pub-15",
       "identifiers": [
         {
@@ -533,7 +533,7 @@
       "type": "journal",
       "outputForm": "Journal",
       "year": 2026,
-      "citations": 2,
+      "citations": 3,
       "url": "https://ilsamaritano.github.io/#pub-11",
       "identifiers": [
         {
@@ -553,7 +553,7 @@
       "type": "preprint",
       "outputForm": "Preprint",
       "year": 2026,
-      "citations": 2,
+      "citations": 3,
       "url": "https://ilsamaritano.github.io/#pub-14",
       "identifiers": [
         {
@@ -677,7 +677,7 @@
       "type": "journal",
       "outputForm": "Journal",
       "year": 2026,
-      "citations": 0,
+      "citations": 1,
       "url": "https://ilsamaritano.github.io/#pub-41",
       "identifiers": [
         {
@@ -815,7 +815,7 @@
       "type": "conference",
       "outputForm": "Conference",
       "year": 2025,
-      "citations": 19,
+      "citations": 20,
       "url": "https://ilsamaritano.github.io/#pub-19",
       "identifiers": [
         {
@@ -837,7 +837,7 @@
       "type": "conference",
       "outputForm": "Conference",
       "year": 2025,
-      "citations": 17,
+      "citations": 18,
       "url": "https://ilsamaritano.github.io/#pub-21",
       "identifiers": [
         {
@@ -857,7 +857,7 @@
       "type": "conference",
       "outputForm": "Conference",
       "year": 2025,
-      "citations": 17,
+      "citations": 18,
       "url": "https://ilsamaritano.github.io/#pub-20",
       "identifiers": [
         {
@@ -878,7 +878,7 @@
       "type": "conference",
       "outputForm": "Proceedings",
       "year": 2025,
-      "citations": 16,
+      "citations": 17,
       "url": "https://ilsamaritano.github.io/#pub-23",
       "identifiers": [
         {
@@ -900,7 +900,7 @@
       "type": "conference",
       "outputForm": "Conference",
       "year": 2025,
-      "citations": 14,
+      "citations": 15,
       "url": "https://ilsamaritano.github.io/#pub-22",
       "identifiers": [
         {
@@ -1193,8 +1193,8 @@
   "peerReview": {
     "source": "https://orcid.org/0009-0002-4632-1179",
     "year": 2026,
-    "reviews": 106,
-    "journals": 41,
+    "reviews": 107,
+    "journals": 42,
     "detail": [
       {
         "journal": "Discover Artificial Intelligence",
@@ -1441,6 +1441,12 @@
         "publisher": "MDPI",
         "issn": "2504-446X",
         "reviews": 2
+      },
+      {
+        "journal": "Artificial Intelligence Review",
+        "publisher": "Springer Nature",
+        "issn": "1573-7462",
+        "reviews": 1
       }
     ]
   },
