@@ -1,11 +1,13 @@
-ORCID 0009-0002-4632-1179 — 41 work groups, 42 review journals, 108 reviews
+new ISSN 3004-9792 → Discover Networks (Springer Nature), listed as 3004-9792
+ORCID 0009-0002-4632-1179 — 41 work groups, 43 review journals, 110 reviews
 
-Peer review: site total 107 → ORCID total 108
-  0306-4573  1 → 2   Information Processing & Management
+Peer review: site total 108 → ORCID total 110
+  2504-446X  2 → 3   Drones
+  3004-9792  None → 1   Discover Networks
 
 Identifier links to add: 0
 
 ON THE SITE BUT NOT ON ORCID (5): pub-10, pub-14, pub-15, pub-35, pub-9
   (fine for preprints ORCID doesn't list; otherwise add them to ORCID)
 
-applied: llms.txt peer-review figures; readme.md peer-review figures; build-profile.ps1 peer-review table; index.html peer review → 108 reviews / 42 journals; sync date → 2026-12-13
+applied: new review journal: Discover Networks (3004-9792); llms.txt peer-review figures; readme.md peer-review figures; build-profile.ps1 peer-review table; index.html peer review → 110 reviews / 43 journals; sync date → 2026-12-14
