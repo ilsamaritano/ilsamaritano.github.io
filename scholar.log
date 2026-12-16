@@ -1,8 +1,7 @@
 Scholar 2026-12-16 — 264 citations · h-index 11 · i10-index 12 · 43 indexed works
 indexed works: 43 Scholar records → 41 distinct works
 
-Per-publication citation changes: 1
-  pub-2     17 → 18  Simulation-Powered Cybersecurity: Real-Time Risk Assessment 
+Per-publication citation changes: 0
 
-updated: index.html, llms.txt, readme.md, sitemap.xml, tools/build-profile.ps1
+updated: index.html
 now run:  pwsh tools/build-profile.ps1 -AsOf 2026-12-16 && python tools/build-llms-pubs.py && python tools/validate.py

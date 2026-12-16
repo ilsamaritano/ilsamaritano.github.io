@@ -30,7 +30,7 @@ The implementation is intentionally dependency-free at the deployment level — 
 | **Total Citations** | 264 (Google Scholar, 16 December 2026) |
 | **H-Index / i10-Index** | 11 / 12 |
 | **Publications** | 43 — 41 indexed by Google Scholar (IEEE · Springer · Elsevier · CRC/Taylor & Francis · arXiv / SSRN preprints) |
-| **Peer Review** | 114 reviews for 44 journals (2026, ORCID) — incl. IEEE TNNLS, ACM Computing Surveys, Scientific Reports, Computers & Security, FGCS |
+| **Peer Review** | 115 reviews for 44 journals (2026, ORCID) — incl. IEEE TNNLS, ACM Computing Surveys, Scientific Reports, Computers & Security, FGCS |
 | **Research Grant** | *Smart Security for Connected Cyber-Physical Systems: Paradigms, Threats and AI-based Defenses* — Università di Pisa (2026) · [event website](https://connected-skies.github.io/) |
 | **Identifiers** | ORCID 0009-0002-4632-1179 · Scopus 59166600100 · SciProfiles 3668849 |
 

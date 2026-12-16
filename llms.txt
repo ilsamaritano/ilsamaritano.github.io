@@ -11,7 +11,7 @@
 > 43 publications listed here; the 41 indexed by Google Scholar (16 December 2026) are cited
 > 264 times · h-index 11 · i10-index 12.
 > Citations per year: 3 (2024) · 20 (2025) · 241 (2026, year to date).
-> Peer reviewer for 44 international journals (114 reviews recorded on ORCID, 2026), including
+> Peer reviewer for 44 international journals (115 reviews recorded on ORCID, 2026), including
 > IEEE Transactions on Neural Networks and Learning Systems, ACM Computing Surveys, Scientific Reports,
 > Computers & Security and Future Generation Computer Systems.
 > Scopus Author ID: 59166600100 · SciProfiles: 3668849
@@ -71,7 +71,7 @@
   (docente formatore) for Casa di Cura San Rossore in Pisa, through the training agency SOCIP, on the
   NIS2 Directive (EU 2022/2555, Italian D.Lgs. 138/2024), the GDPR (EU 2016/679) and health-data
   protection, cyber risk management, incident handling and security awareness for healthcare staff.
-- **Peer review?** 114 reviews for 44 journals in 2026, recorded on ORCID.
+- **Peer review?** 115 reviews for 44 journals in 2026, recorded on ORCID.
 - **Contact?** vincesammartino@gmail.com — open to research collaborations, visiting positions and
   industry partnerships in AI, cybersecurity and digital twin architectures.
 
@@ -90,7 +90,7 @@
   "orcid": "0009-0002-4632-1179",
   "scopusAuthorId": "59166600100",
   "sciProfilesId": "3668849",
-  "peerReview": { "reviews": 114, "journals": 44, "year": 2026, "source": "https://orcid.org/0009-0002-4632-1179" },
+  "peerReview": { "reviews": 115, "journals": 44, "year": 2026, "source": "https://orcid.org/0009-0002-4632-1179" },
   "googleScholar": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
   "metrics": {
     "citations": 264, "hIndex": 11, "i10Index": 12, "worksIndexedByScholar": 41, "publicationsListed": 43, "asOf": "2026-12-16",
@@ -372,7 +372,7 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 
 ---
 
-## Peer Review (114 reviews for 44 journals, all 2026 — recorded on ORCID)
+## Peer Review (115 reviews for 44 journals, all 2026 — recorded on ORCID)
 
 | Journal | Publisher | ISSN | Reviews |
 |---|---|---|---|
@@ -392,7 +392,7 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 | Journal of Big Data | Springer Nature | 2196-1115 | 3 |
 | Discover Computing | Springer Nature | 2948-2992 | 3 |
 | International Journal of Data Science and Analytics | Springer Nature | 2364-4168 | 1 |
-| Journal of King Saud University – Computer and Information Sciences | Springer Nature | 2213-1248 | 3 |
+| Journal of King Saud University – Computer and Information Sciences | Springer Nature | 2213-1248 | 4 |
 | PeerJ Computer Science | PeerJ | 2376-5992 | 1 |
 | Computers, Materials & Continua | Tech Science Press | 1546-2218 | 5 |
 | Computer Systems Science and Engineering | Tech Science Press | 0267-6192 | 1 |

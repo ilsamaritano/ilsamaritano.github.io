@@ -1193,7 +1193,7 @@
   "peerReview": {
     "source": "https://orcid.org/0009-0002-4632-1179",
     "year": 2026,
-    "reviews": 114,
+    "reviews": 115,
     "journals": 44,
     "detail": [
       {
@@ -1296,7 +1296,7 @@
         "journal": "Journal of King Saud University – Computer and Information Sciences",
         "publisher": "Springer Nature",
         "issn": "2213-1248",
-        "reviews": 3
+        "reviews": 4
       },
       {
         "journal": "PeerJ Computer Science",
