@@ -2,7 +2,7 @@
   "document": "Machine-readable academic profile of Vincenzo Sammartino",
   "canonicalUrl": "https://ilsamaritano.github.io/profile.json",
   "generatedFrom": "https://ilsamaritano.github.io/ (index.html publication record)",
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-16",
   "license": "CC BY 4.0 — attribution: Vincenzo Sammartino, https://ilsamaritano.github.io/",
   "usage": {
     "audience": "Search engines, AI assistants, research-indexing agents and scripts.",
@@ -69,17 +69,17 @@
   "metrics": {
     "source": "Google Scholar",
     "sourceUrl": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
-    "asOf": "2026-12-14",
-    "citations": 263,
+    "asOf": "2026-12-16",
+    "citations": 264,
     "hIndex": 11,
     "i10Index": 12,
-    "indexedWorks": 40,
+    "indexedWorks": 41,
     "citationsByYear": {
       "2024": 3,
       "2025": 20,
-      "2026": 240
+      "2026": 241
     },
-    "note": "Metrics cover the 43 publications listed here, of which 40 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: 257 (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
+    "note": "Metrics cover the 43 publications listed here, of which 41 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: 258 (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
   },
   "positions": [
     {
@@ -276,7 +276,7 @@
       "type": "journal",
       "outputForm": "Journal",
       "year": 2026,
-      "citations": 17,
+      "citations": 18,
       "url": "https://ilsamaritano.github.io/#pub-2",
       "identifiers": [
         {
@@ -1193,8 +1193,8 @@
   "peerReview": {
     "source": "https://orcid.org/0009-0002-4632-1179",
     "year": 2026,
-    "reviews": 110,
-    "journals": 43,
+    "reviews": 114,
+    "journals": 44,
     "detail": [
       {
         "journal": "Discover Artificial Intelligence",
@@ -1206,7 +1206,7 @@
         "journal": "Scientific Reports",
         "publisher": "Springer Nature",
         "issn": "2045-2322",
-        "reviews": 18
+        "reviews": 20
       },
       {
         "journal": "Pervasive and Mobile Computing",
@@ -1296,7 +1296,7 @@
         "journal": "Journal of King Saud University – Computer and Information Sciences",
         "publisher": "Springer Nature",
         "issn": "2213-1248",
-        "reviews": 2
+        "reviews": 3
       },
       {
         "journal": "PeerJ Computer Science",
@@ -1452,6 +1452,12 @@
         "journal": "Discover Networks",
         "publisher": "Springer Nature",
         "issn": "3004-9792",
+        "reviews": 1
+      },
+      {
+        "journal": "The International journal of networked and distributed computing",
+        "publisher": "Springer Nature",
+        "issn": "2211-7946",
         "reviews": 1
       }
     ]
