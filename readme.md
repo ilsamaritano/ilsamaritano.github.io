@@ -27,7 +27,7 @@ The implementation is intentionally dependency-free at the deployment level — 
 | **Visiting Position** | VSRP Intern, KAUST · Thuwal, Saudi Arabia (Jan–Jun 2026) |
 | **Supervisors** | Prof. Fabrizio Baiardi (UniPi) · Prof. Salvatore Ruggieri (UniPi) · Prof. Roberto Di Pietro (KAUST) |
 | **Research Areas** | Security Twin · Digital Twin Architectures · Cyber-Physical Systems Resilience · Quantum ML & Post-Quantum Security · 6G Edge Digital Twins · UAV Swarm Security · TinyML / Edge AI · NLP |
-| **Total Citations** | 264 (Google Scholar, 16 December 2026) |
+| **Total Citations** | 264 (Google Scholar, 17 December 2026) |
 | **H-Index / i10-Index** | 11 / 12 |
 | **Publications** | 43 — 41 indexed by Google Scholar (IEEE · Springer · Elsevier · CRC/Taylor & Francis · arXiv / SSRN preprints) |
 | **Peer Review** | 115 reviews for 44 journals (2026, ORCID) — incl. IEEE TNNLS, ACM Computing Surveys, Scientific Reports, Computers & Security, FGCS |
@@ -210,7 +210,7 @@ The canonical live endpoint is: **[https://ilsamaritano.github.io](https://ilsam
 
 ## Selected Publications
 
-Most-cited works (Google Scholar, 16 December 2026). The complete record is on the website, in [`profile.json`](profile.json) and [`llms.txt`](llms.txt), on [Google Scholar](https://scholar.google.com/citations?user=lQig7SEAAAAJ) and [ORCID](https://orcid.org/0009-0002-4632-1179).
+Most-cited works (Google Scholar, 17 December 2026). The complete record is on the website, in [`profile.json`](profile.json) and [`llms.txt`](llms.txt), on [Google Scholar](https://scholar.google.com/citations?user=lQig7SEAAAAJ) and [ORCID](https://orcid.org/0009-0002-4632-1179).
 
 - *AI-Enabled Cybersecurity Using Synthetic Data* — **IEEE PerCom 2025** · 20 citations
 - *Anticipating Disasters through a Security Twin* — Dynamics of Disasters: Hybrid Threats, Springer, 2026 · 18 citations

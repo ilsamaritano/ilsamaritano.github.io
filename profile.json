@@ -2,7 +2,7 @@
   "document": "Machine-readable academic profile of Vincenzo Sammartino",
   "canonicalUrl": "https://ilsamaritano.github.io/profile.json",
   "generatedFrom": "https://ilsamaritano.github.io/ (index.html publication record)",
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "license": "CC BY 4.0 — attribution: Vincenzo Sammartino, https://ilsamaritano.github.io/",
   "usage": {
     "audience": "Search engines, AI assistants, research-indexing agents and scripts.",
@@ -69,7 +69,7 @@
   "metrics": {
     "source": "Google Scholar",
     "sourceUrl": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
-    "asOf": "2026-12-16",
+    "asOf": "2026-12-17",
     "citations": 264,
     "hIndex": 11,
     "i10Index": 12,
@@ -705,6 +705,10 @@
       "citations": 0,
       "url": "https://ilsamaritano.github.io/#pub-43",
       "identifiers": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1016/j.peva.2026.102612"
+        },
         {
           "label": "ARPI",
           "url": "https://arpi.unipi.it/handle/11568/1380088"
