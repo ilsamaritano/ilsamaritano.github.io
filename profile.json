@@ -2,7 +2,7 @@
   "document": "Machine-readable academic profile of Vincenzo Sammartino",
   "canonicalUrl": "https://ilsamaritano.github.io/profile.json",
   "generatedFrom": "https://ilsamaritano.github.io/ (index.html publication record)",
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "license": "CC BY 4.0 — attribution: Vincenzo Sammartino, https://ilsamaritano.github.io/",
   "usage": {
     "audience": "Search engines, AI assistants, research-indexing agents and scripts.",
@@ -69,7 +69,7 @@
   "metrics": {
     "source": "Google Scholar",
     "sourceUrl": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "citations": 264,
     "hIndex": 11,
     "i10Index": 12,
@@ -1197,7 +1197,7 @@
   "peerReview": {
     "source": "https://orcid.org/0009-0002-4632-1179",
     "year": 2026,
-    "reviews": 115,
+    "reviews": 116,
     "journals": 44,
     "detail": [
       {
@@ -1288,7 +1288,7 @@
         "journal": "Discover Computing",
         "publisher": "Springer Nature",
         "issn": "2948-2992",
-        "reviews": 3
+        "reviews": 4
       },
       {
         "journal": "International Journal of Data Science and Analytics",

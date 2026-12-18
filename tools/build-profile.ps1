@@ -12,7 +12,7 @@
 
 param(
   [string]$Root = (Split-Path -Parent $PSScriptRoot),
-  [string]$AsOf = "2026-12-17"
+  [string]$AsOf = "2026-12-18"
 )
 
 $src = Join-Path $Root "index.html"
@@ -154,7 +154,7 @@ $profile = [ordered]@{
   peerReview     = [ordered]@{
     source   = "https://orcid.org/0009-0002-4632-1179"
     year     = 2026
-    reviews  = 115
+    reviews  = 116
     journals = 44
     detail   = @(
       [ordered]@{ journal = "Discover Artificial Intelligence"; publisher = "Springer Nature"; issn = "2731-0809"; reviews = 16 },
@@ -171,7 +171,7 @@ $profile = [ordered]@{
       [ordered]@{ journal = "Cluster Computing"; publisher = "Springer Nature"; issn = "1573-7543"; reviews = 1 },
       [ordered]@{ journal = "Journal of Cloud Computing"; publisher = "Springer Nature"; issn = "2192-113X"; reviews = 1 },
       [ordered]@{ journal = "Journal of Big Data"; publisher = "Springer Nature"; issn = "2196-1115"; reviews = 3 },
-      [ordered]@{ journal = "Discover Computing"; publisher = "Springer Nature"; issn = "2948-2992"; reviews = 3 },
+      [ordered]@{ journal = "Discover Computing"; publisher = "Springer Nature"; issn = "2948-2992"; reviews = 4 },
       [ordered]@{ journal = "International Journal of Data Science and Analytics"; publisher = "Springer Nature"; issn = "2364-4168"; reviews = 1 },
       [ordered]@{ journal = "Journal of King Saud University – Computer and Information Sciences"; publisher = "Springer Nature"; issn = "2213-1248"; reviews = 4 },
       [ordered]@{ journal = "PeerJ Computer Science"; publisher = "PeerJ"; issn = "2376-5992"; reviews = 1 },

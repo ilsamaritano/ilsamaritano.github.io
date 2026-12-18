@@ -1,12 +1,11 @@
-ORCID 0009-0002-4632-1179 — 42 work groups, 44 review journals, 115 reviews
+ORCID 0009-0002-4632-1179 — 42 work groups, 44 review journals, 116 reviews
 
-Peer review: site total 115 → ORCID total 115
-  (in sync)
+Peer review: site total 115 → ORCID total 116
+  2948-2992  3 → 4   Discover Computing
 
-Identifier links to add: 1
-  pub-43   DOI    https://doi.org/10.1016/j.peva.2026.102612
+Identifier links to add: 0
 
 ON THE SITE BUT NOT ON ORCID (5): pub-10, pub-14, pub-15, pub-35, pub-9
   (fine for preprints ORCID doesn't list; otherwise add them to ORCID)
 
-applied: 1 identifier link(s) added; sync date → 2026-12-17
+applied: llms.txt peer-review figures; readme.md peer-review figures; build-profile.ps1 peer-review table; index.html peer review → 116 reviews / 44 journals; sync date → 2026-12-18
