@@ -1,11 +1,13 @@
-ORCID 0009-0002-4632-1179 — 42 work groups, 44 review journals, 116 reviews
+new ISSN 0219-3116 → Knowledge and Information Systems (Springer Nature), listed as 0219-3116
+ORCID 0009-0002-4632-1179 — 42 work groups, 45 review journals, 119 reviews
 
-Peer review: site total 115 → ORCID total 116
-  2948-2992  3 → 4   Discover Computing
+Peer review: site total 116 → ORCID total 119
+  0219-3116  None → 1   Knowledge and Information Systems
+  2504-446X  3 → 5   Drones
 
 Identifier links to add: 0
 
 ON THE SITE BUT NOT ON ORCID (5): pub-10, pub-14, pub-15, pub-35, pub-9
   (fine for preprints ORCID doesn't list; otherwise add them to ORCID)
 
-applied: llms.txt peer-review figures; readme.md peer-review figures; build-profile.ps1 peer-review table; index.html peer review → 116 reviews / 44 journals; sync date → 2026-12-18
+applied: new review journal: Knowledge and Information Systems (0219-3116); llms.txt peer-review figures; readme.md peer-review figures; build-profile.ps1 peer-review table; index.html peer review → 119 reviews / 45 journals; sync date → 2026-12-19
