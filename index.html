@@ -36,10 +36,6 @@
   <meta name="author" content="Vincenzo Sammartino">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="google-site-verification" content="6g6j9bYrWdC5NXHR1evJEG5_IAJ0KQEF3sJaqhOR3qE">
-  <!-- The LCP image: start fetching it before the stylesheet is parsed -->
-  <link rel="preload" as="image" type="image/webp" href="assets/photo-800.webp"
-    imagesrcset="assets/photo-400.webp 400w, assets/photo-800.webp 800w" imagesizes="(max-width: 600px) 64px, 320px"
-    fetchpriority="high">
   <!-- ── Open Graph (Facebook, LinkedIn, WhatsApp, Slack) ── -->
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Vincenzo Sammartino — AI &amp; Cybersecurity Researcher · University of Pisa">
@@ -106,8 +102,8 @@
       --line: rgba(255, 255, 255, .075);
       --line-2: rgba(255, 255, 255, .14);
       --text: #eef0f4;
-      --muted: #8e95a5;
-      --dim: #5b6274;
+      --muted: #a0a7b6;
+      --dim: #828a9b;
       --accent: #2997ff;
       --accent-soft: rgba(41, 151, 255, .1);
       --accent-line: rgba(41, 151, 255, .32);
@@ -232,7 +228,7 @@
     }
     .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 8px 28px rgba(41, 151, 255, .3) }
     .nav-lang {
-      font-family: var(--mono); font-size: .7rem; letter-spacing: .08em; padding: 8px 12px; border-radius: 999px;
+      font-family: var(--mono); font-size: .74rem; letter-spacing: .08em; padding: 8px 12px; border-radius: 999px;
       border: 1px solid var(--line-2); color: var(--muted); text-decoration: none; transition: color .2s, border-color .2s
     }
     .nav-lang:hover { color: var(--text); border-color: var(--text) }
@@ -254,7 +250,7 @@
       text-decoration: none; padding: 4px 0; color: var(--text); display: flex; align-items: baseline; gap: 14px;
       counter-increment: mm
     }
-    .mobile-menu a::before { content: counter(mm, decimal-leading-zero); font-family: var(--mono); font-size: .7rem; color: var(--dim); letter-spacing: .06em }
+    .mobile-menu a::before { content: counter(mm, decimal-leading-zero); font-family: var(--mono); font-size: .74rem; color: var(--dim); letter-spacing: .06em }
     .mobile-menu a:hover { color: var(--accent) }
     .mobile-close {
       position: absolute; top: 20px; right: 20px; width: 44px; height: 44px; border: 1px solid var(--line-2); border-radius: 50%;
@@ -263,23 +259,23 @@
 
     /* ── shared type ── */
     .kicker {
-      font-family: var(--mono); font-size: .72rem; letter-spacing: .16em; text-transform: uppercase;
+      font-family: var(--mono); font-size: .76rem; letter-spacing: .16em; text-transform: uppercase;
       color: var(--accent); display: inline-flex; align-items: center; gap: 12px
     }
     .kicker::before { content: ""; width: 22px; height: 1px; background: currentColor }
     /* numbered section kickers: 01 — Impact, 02 — Research … */
-    .section { padding: 150px 0 0; counter-increment: sec }
+    .section { padding: 132px 0 0; counter-increment: sec }
     .section .section-head .kicker::before {
       content: counter(sec, decimal-leading-zero); width: auto; height: auto; background: none;
       color: var(--dim); padding-right: 12px; border-right: 1px solid var(--line-2)
     }
-    .section-head { max-width: 860px; margin-bottom: 60px }
+    .section-head { max-width: 860px; margin-bottom: 48px }
     .section-title {
       font-family: var(--display); font-weight: 600; font-size: clamp(2.6rem, 6.4vw, 5.4rem);
       line-height: .96; letter-spacing: -.05em; margin-top: 20px; text-wrap: balance
     }
     .section-lead { color: var(--muted); font-size: clamp(1.05rem, 1.6vw, 1.28rem); margin-top: 24px; max-width: 640px; line-height: 1.6; text-wrap: pretty }
-    /* key phrases: editorial serif italic with the lime→violet gradient */
+    /* key phrases: editorial serif italic with the blue→violet gradient */
     .grad {
       background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent;
       font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -.02em;
@@ -322,83 +318,42 @@
     .spot:hover::after, .spot:hover::before { opacity: 1 }
     .spot:hover { border-color: var(--line-2) }
 
-    /* ═════════ HERO ═════════ */
-    #hero { position: relative; min-height: 100svh; display: flex; align-items: center; padding: calc(var(--nav-h) + 60px) 0 100px; overflow: hidden }
-    #hero-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; opacity: .85 }
-    #hero::after {
-      content: ""; position: absolute; inset: auto 0 0 0; height: 200px; z-index: 0; pointer-events: none;
-      background: linear-gradient(transparent, var(--bg))
-    }
-    #hero .wrap { position: relative; z-index: 1; width: 100% }
-    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, .6fr); gap: 64px; align-items: center }
-    .hero-status {
-      display: inline-flex; align-items: center; gap: 10px; padding: 6px 16px 6px 6px; border-radius: 999px;
-      border: 1px solid var(--line-2); background: rgba(5, 7, 11, .55); font-size: .8rem; color: var(--muted);
-      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px)
-    }
-    .hero-status b {
-      position: relative; font-family: var(--mono); font-weight: 500; font-size: .68rem; letter-spacing: .08em; text-transform: uppercase;
-      padding: 4px 10px 4px 22px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); white-space: nowrap
-    }
-    .hero-status b::before {
-      content: ""; position: absolute; left: 9px; top: 50%; width: 6px; height: 6px; margin-top: -3px; border-radius: 50%;
-      background: var(--accent); box-shadow: 0 0 0 0 rgba(41, 151, 255, .6); animation: pulse 2.2s ease-out infinite
-    }
-    @keyframes pulse { 70% { box-shadow: 0 0 0 7px rgba(41, 151, 255, 0) } 100% { box-shadow: 0 0 0 0 rgba(41, 151, 255, 0) } }
+    /* ═════════ HERO: the name on the left, a working Security Twin on the right ═════════ */
+    #hero { position: relative; min-height: 100svh; display: flex; align-items: center; padding: calc(var(--nav-h) + 48px) 0 56px; overflow: hidden }
+    #hero .wrap { position: relative; width: 100% }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, .84fr) minmax(0, 1fr); gap: 24px; align-items: center }
+    .hero-status { display: flex; align-items: center; gap: 14px; font-size: .9rem; line-height: 1.4; color: var(--muted) }
+    .hero-status strong { display: block; font-weight: 500; color: var(--text) }
+    .hero-status img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: 50% 12%; box-shadow: 0 0 0 1px var(--bg), 0 0 0 2px var(--accent-line) }
     .hero-name {
       font-family: var(--display); font-weight: 600; letter-spacing: -.06em; line-height: .88;
-      font-size: clamp(3.4rem, 10vw, 9.2rem); margin: 30px 0 0
+      font-size: clamp(3.4rem, 7.6vw, 6.9rem); margin: 30px 0 0
     }
     .hero-name span { display: block }
-    .hero-name .last { padding-bottom: .08em; font-size: 1.06em; letter-spacing: -.035em }
-    .hero-title {
-      font-family: var(--display); font-size: clamp(1.2rem, 2.3vw, 1.8rem); font-weight: 400; letter-spacing: -.02em;
-      color: var(--muted); margin-top: 26px; min-height: 1.4em
-    }
-    #typed-text { color: var(--text) }
-    .typed-cursor {
-      display: inline-block; width: 3px; height: 1em; background: var(--accent); margin-left: 4px;
-      vertical-align: -.12em; animation: blink 1s steps(1) infinite
-    }
-    @keyframes blink { 50% { opacity: 0 } }
-    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 44px }
-    .hero-meta {
-      display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--line);
-      font-family: var(--mono); font-size: .74rem; color: var(--dim); letter-spacing: .04em; max-width: 640px
-    }
+    .hero-name .last { width: max-content; padding-bottom: .1em; font-size: 1.06em; letter-spacing: -.035em }
+    .hero-lead { font-size: clamp(1.1rem, 1.5vw, 1.3rem); line-height: 1.55; color: var(--muted); margin-top: 24px; max-width: 30em; text-wrap: pretty }
+    .hero-lead strong { font-weight: 500; color: var(--text) }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 34px; font-size: .88rem }
     .hero-meta a { color: var(--muted); text-decoration: none; transition: color .2s }
     .hero-meta a:hover { color: var(--accent) }
 
-    .hero-visual { position: relative; justify-self: end; width: 100%; max-width: 300px }
-    .hero-visual::before {
-      content: ""; position: absolute; inset: -14%; z-index: -1; border-radius: 50%; filter: blur(50px); opacity: .55;
-      background: conic-gradient(from 200deg, rgba(41, 151, 255, .45), rgba(139, 108, 255, .55), rgba(94, 234, 212, .3), rgba(41, 151, 255, .45));
-      animation: spin 18s linear infinite
+    .twin-stage { position: relative; margin-right: clamp(-110px, calc((var(--wrap) - 100vw) / 2 + 24px), 0px) }
+    .twin-stage::before {
+      content: ""; position: absolute; inset: 4% 8% 22%; z-index: -1; border-radius: 50%; filter: blur(80px); opacity: .5;
+      background: radial-gradient(closest-side, rgba(139, 108, 255, .42), transparent)
     }
-    @keyframes spin { to { transform: rotate(1turn) } }
-    .photo-frame {
-      position: relative; aspect-ratio: 4 / 5; border-radius: 30px; overflow: hidden; border: 1px solid rgba(255, 255, 255, .18);
-      box-shadow: 0 40px 120px -30px rgba(139, 108, 255, .5), 0 0 0 6px rgba(255, 255, 255, .025);
-      transform: perspective(900px) rotateY(var(--ry, 0deg)) rotateX(var(--rx, 0deg)); transition: transform .4s var(--ease)
+    #twin-canvas { display: block; width: 100%; height: clamp(420px, 64svh, 640px) }
+    .twin-bar { display: flex; align-items: center; gap: 10px; padding-left: 6%; padding-right: 6% }
+    .twin-status { flex: 1; min-height: 3.1em; display: flex; align-items: center; font-size: .92rem; line-height: 1.5; color: var(--text) }
+    .twin-btn {
+      flex: none; min-height: 40px; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line-2); background: rgba(5, 7, 11, .6);
+      font-size: .84rem; font-weight: 500; cursor: pointer; white-space: nowrap; transition: border-color .2s, color .2s
     }
-    .photo-frame picture { display: contents }
-    .photo-frame img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.9) contrast(1.05) }
-    .photo-frame::after {
-      content: ""; position: absolute; inset: 0;
-      background: linear-gradient(180deg, transparent 50%, rgba(5, 7, 11, .9) 100%)
-    }
-    .photo-tag {
-      position: absolute; left: 18px; right: 18px; bottom: 16px; z-index: 1; display: flex; justify-content: space-between;
-      align-items: center; font-family: var(--mono); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted)
-    }
-    .photo-tag span:first-child { color: var(--accent) }
-    .scroll-cue {
-      position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%); z-index: 1; font-family: var(--mono);
-      font-size: .66rem; letter-spacing: .22em; text-transform: uppercase; color: var(--dim); display: flex; flex-direction: column;
-      align-items: center; gap: 10px; text-decoration: none
-    }
-    .scroll-cue::after { content: ""; width: 1px; height: 38px; background: linear-gradient(var(--accent), transparent); animation: cue 2s ease-in-out infinite }
-    @keyframes cue { 0% { transform: scaleY(0); transform-origin: top } 50% { transform: scaleY(1); transform-origin: top } 51% { transform-origin: bottom } 100% { transform: scaleY(0); transform-origin: bottom } }
+    .twin-btn:hover { border-color: var(--accent); color: var(--accent) }
+    #twin-act { min-width: 116px }
+    .twin-btn.quiet { border-color: transparent; background: none; color: var(--muted); padding-inline: 8px; min-width: 52px }
+    html:not(.js) .twin-stage { display: none }
 
     /* ── keyword marquee: alternating solid / outlined words ── */
     .marquee {
@@ -406,6 +361,7 @@
       mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
       -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent)
     }
+    .marquee:hover .marquee-track { animation-play-state: paused }
     .marquee-track { display: flex; gap: 52px; width: max-content; animation: marquee 52s linear infinite }
     .marquee span {
       font-family: var(--display); font-size: clamp(1.3rem, 2.4vw, 1.9rem); font-weight: 600; letter-spacing: -.03em; color: var(--text);
@@ -416,7 +372,7 @@
     @keyframes marquee { to { transform: translateX(-50%) } }
 
     /* ═════════ STATEMENT (scroll-filled text) ═════════ */
-    .statement { padding: 170px 0 30px }
+    .statement { padding: 130px 0 10px }
     .statement p {
       font-family: var(--display); font-weight: 500; font-size: clamp(1.9rem, 4.6vw, 4rem); line-height: 1.1;
       letter-spacing: -.04em; max-width: 1080px; text-wrap: balance
@@ -436,11 +392,11 @@
     .metric-card:first-child .metric-num { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent }
     .metric-num.purple { color: var(--violet) }
     .metric-num.green { color: var(--accent) }
-    .metric-label { font-family: var(--mono); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted) }
+    .metric-label { font-family: var(--mono); font-size: .76rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted) }
     .scholar-panel { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 16px; margin-top: 16px }
     .scholar-panel > .panel { padding: 30px; display: flex; flex-direction: column }
     .panel-title {
-      font-family: var(--mono); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
+      font-family: var(--mono); font-size: .76rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
       display: flex; justify-content: space-between; gap: 12px; margin-bottom: 24px
     }
     .panel-title small { color: var(--dim); font-size: inherit; letter-spacing: .06em; text-transform: none }
@@ -459,17 +415,17 @@
     .bar:hover { filter: brightness(1.12) }
     .bar-tip {
       position: absolute; bottom: calc(100% + 8px); left: 50%; transform: translate(-50%, 4px); white-space: nowrap; pointer-events: none;
-      padding: 5px 9px; border-radius: 8px; background: var(--text); color: var(--ink); font-size: .7rem; opacity: 0; transition: .2s
+      padding: 5px 9px; border-radius: 8px; background: var(--text); color: var(--ink); font-size: .74rem; opacity: 0; transition: .2s
     }
     .bar:hover .bar-tip { opacity: 1; transform: translate(-50%, 0) }
-    .bar-year { font-family: var(--mono); font-size: .72rem; color: var(--dim) }
+    .bar-year { font-family: var(--mono); font-size: .76rem; color: var(--dim) }
     .top-cited { list-style: none; counter-reset: tc }
     .top-cited li {
       counter-increment: tc; display: grid; grid-template-columns: 28px minmax(0, 1fr) auto; gap: 14px; align-items: center;
       padding: 14px 0; border-top: 1px solid var(--line)
     }
     .top-cited li:first-child { border-top: 0; padding-top: 0 }
-    .top-cited li::before { content: counter(tc, decimal-leading-zero); font-family: var(--mono); font-size: .72rem; color: var(--dim) }
+    .top-cited li::before { content: counter(tc, decimal-leading-zero); font-family: var(--mono); font-size: .76rem; color: var(--dim) }
     .top-cited li > span:first-of-type { display: flex; flex-direction: column; min-width: 0 }
     .tc-title { font-size: .94rem; font-weight: 500; line-height: 1.35 }
     .tc-venue { font-size: .76rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
@@ -478,7 +434,7 @@
     }
     .panel-foot {
       grid-column: 1 / -1; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-family: var(--mono);
-      font-size: .7rem; color: var(--dim); letter-spacing: .04em; padding: 4px 4px 0
+      font-size: .74rem; color: var(--dim); letter-spacing: .04em; padding: 4px 4px 0
     }
     .panel-foot a { color: var(--accent); text-decoration: none }
 
@@ -527,13 +483,15 @@
     .info-card { padding: 8px 26px }
     .info-row { display: flex; justify-content: space-between; gap: 18px; padding: 14px 0; border-top: 1px solid var(--line); font-size: .88rem }
     .info-row:first-child { border-top: 0 }
-    .info-key { color: var(--dim); font-family: var(--mono); font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; padding-top: 2px; white-space: nowrap }
+    .info-key { color: var(--dim); font-family: var(--mono); font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; padding-top: 2px; white-space: nowrap }
     .info-val { text-align: right; min-width: 0; overflow-wrap: anywhere }
     .info-val a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--line-2); transition: color .2s, border-color .2s }
     .info-val a:hover { color: var(--accent); border-color: var(--accent) }
+    .about-photo { aspect-ratio: 5 / 5.4; border-radius: var(--r); overflow: hidden; margin-bottom: 16px; border: 1px solid var(--line-2) }
+    .about-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18% }
     .collab { margin-top: 40px }
     .sub-label {
-      font-family: var(--mono); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 18px;
+      font-family: var(--mono); font-size: .76rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 18px;
       display: flex; align-items: center; gap: 14px
     }
     .sub-label::after { content: ""; flex: 1; height: 1px; background: var(--line) }
@@ -543,7 +501,7 @@
       display: inline-flex; gap: 8px; align-items: baseline; transition: border-color .2s
     }
     .collab-list li:hover { border-color: var(--line-2) }
-    .collab-list li span { font-family: var(--mono); font-size: .66rem; color: var(--accent); letter-spacing: .04em }
+    .collab-list li span { font-family: var(--mono); font-size: .74rem; color: var(--accent); letter-spacing: .04em }
 
     /* ═════════ LAB console ═════════ */
     .console {
@@ -568,12 +526,11 @@
     #lab-canvas { display: block; width: 100%; height: clamp(320px, 52vw, 520px); cursor: crosshair }
     .lab-reset {
       position: absolute; right: 14px; bottom: 14px; padding: 8px 15px; border-radius: 999px; border: 1px solid var(--line-2);
-      background: rgba(5, 7, 11, .7); font-family: var(--mono); font-size: .72rem; cursor: pointer; letter-spacing: .06em; transition: .2s
+      background: rgba(5, 7, 11, .7); font-family: var(--mono); font-size: .76rem; cursor: pointer; letter-spacing: .06em; transition: .2s
     }
     .lab-reset:hover { border-color: var(--accent); color: var(--accent) }
     .lab-readout { padding: 18px 22px 22px; border-top: 1px solid var(--line); display: grid; gap: 8px }
-    .lab-status { font-family: var(--mono); font-size: .8rem; color: var(--accent); line-height: 1.6 }
-    .lab-status::before { content: "› "; color: var(--dim) }
+    .lab-status { font-size: .96rem; font-weight: 500; line-height: 1.55; min-height: 3.1em }
     .lab-caption { color: var(--muted); font-size: .92rem }
     .lab-caption a { color: var(--text) }
 
@@ -584,7 +541,7 @@
     }
     .filter-btn:hover { color: var(--text); border-color: var(--line-2) }
     .filter-btn.active { background: var(--accent); color: var(--ink); border-color: var(--accent); font-weight: 500 }
-    .filter-btn .count { font-family: var(--mono); font-size: .68rem; opacity: .6 }
+    .filter-btn .count { font-family: var(--mono); font-size: .74rem; opacity: .6 }
 
     /* ═════════ PUBLICATIONS ═════════ */
     .pub-toolbar {
@@ -600,48 +557,39 @@
       background: var(--bg-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%238e95a5' stroke-width='1.6'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='m11 11 3.5 3.5'/%3E%3C/svg%3E") no-repeat 15px 50% }
     .pub-search:focus, .pub-sort:focus { outline: none; border-color: var(--accent) }
     .pub-sort option { background: var(--bg-2) }
-    .pub-status { font-family: var(--mono); font-size: .72rem; color: var(--dim); margin: 24px 0 16px 8px; letter-spacing: .04em }
-    .pub-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px }
+    .pub-status { font-family: var(--mono); font-size: .76rem; color: var(--dim); margin: 24px 0 16px 8px; letter-spacing: .04em }
+    .pub-list { border-top: 1px solid var(--line) }
     .pub-card {
       --tc: var(--accent);
-      position: relative; padding: 26px 26px 22px; border-radius: var(--r); background: var(--surface); border: 1px solid var(--line);
-      display: flex; flex-direction: column; gap: 8px; overflow: hidden;
-      transition: border-color .25s, transform .3s var(--ease), background .25s, box-shadow .3s
+      position: relative; display: grid; grid-template-columns: 170px minmax(0, 1fr) auto; column-gap: 28px; row-gap: 4px; align-items: start;
+      padding: 24px 14px; border-bottom: 1px solid var(--line); transition: background .25s
     }
-    .pub-card::before {
-      content: ""; position: absolute; left: 0; top: 24px; bottom: 24px; width: 2px; border-radius: 0 2px 2px 0;
-      background: var(--tc); opacity: .55; transition: opacity .25s, top .3s var(--ease), bottom .3s var(--ease)
-    }
-    .pub-card:hover { border-color: var(--line-2); background: var(--surface-2); transform: translateY(-3px); box-shadow: 0 30px 60px -36px rgba(0, 0, 0, .9) }
-    .pub-card:hover::before { opacity: 1; top: 0; bottom: 0 }
-    .pub-card:target { border-color: var(--accent); animation: target-pulse 1.4s var(--ease) 2 }
+    .pub-card:hover { background: linear-gradient(90deg, transparent, var(--surface-2) 12%, var(--surface-2) 88%, transparent) }
+    .pub-card:target { background: var(--accent-soft); animation: target-pulse 1.4s var(--ease) 2 }
     @keyframes target-pulse { from { box-shadow: 0 0 0 0 rgba(41, 151, 255, .5) } to { box-shadow: 0 0 0 16px rgba(41, 151, 255, 0) } }
     .pub-card[hidden], .is-collapsed { display: none !important }
-    .pub-year { font-family: var(--mono); font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; color: var(--tc); padding-right: 110px }
+    .pub-year { grid-column: 1; grid-row: 1; font-size: .86rem; color: var(--tc); padding-top: 4px }
     .pub-card[data-type="conference"] { --tc: var(--mint) }
     .pub-card[data-type="book"] { --tc: var(--amber) }
-    .pub-card[data-type="preprint"] { --tc: var(--violet) }
-    .pub-citations {
-      position: absolute; top: 22px; right: 22px; font-family: var(--mono); font-size: .68rem; padding: 4px 10px; border-radius: 999px;
-      border: 1px solid var(--line-2); color: var(--muted)
-    }
-    .pub-citations.hot { border-color: var(--accent-line); color: var(--accent); background: var(--accent-soft) }
-    .pub-title { font-family: var(--display); font-size: 1.14rem; font-weight: 600; line-height: 1.3; letter-spacing: -.02em; margin-top: 4px; text-wrap: pretty }
-    .pub-venue { font-size: .86rem; color: var(--muted) }
-    .pub-authors { font-size: .82rem; color: var(--dim) }
+    .pub-card[data-type="preprint"] { --tc: #a992ff }
+    .pub-citations { grid-column: 3; grid-row: 1; justify-self: end; font-size: .86rem; color: var(--muted); padding-top: 4px; white-space: nowrap }
+    .pub-citations.hot { color: var(--text); font-weight: 600 }
+    .pub-title, .pub-venue, .pub-authors, .pub-card .pub-links { grid-column: 2 }
+    .pub-title { grid-row: 1; font-family: var(--display); font-size: 1.22rem; font-weight: 600; line-height: 1.3; letter-spacing: -.02em; text-wrap: pretty }
+    .pub-venue { font-size: .92rem; color: var(--muted) }
+    .pub-authors { font-size: .88rem; color: var(--dim) }
     .pub-authors strong { color: var(--text); font-weight: 500 }
-    .pub-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 10px }
+    .pub-links { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 10px }
     .pub-links a {
-      font-family: var(--mono); font-size: .7rem; text-decoration: none; padding: 5px 11px; border-radius: 999px;
-      border: 1px solid var(--line); color: var(--muted); transition: .2s
+      font-size: .8rem; text-decoration: none; padding: 4px 12px; border-radius: 999px;
+      border: 1px solid var(--line-2); color: var(--muted); transition: .2s
     }
     .pub-links a:hover { color: var(--ink); background: var(--accent); border-color: var(--accent) }
     /* link to the publication's own page (abstract, BibTeX) — added by tools/build-pub-pages.py */
     .pub-more {
-      align-self: flex-start; margin-top: auto; padding-top: 12px; font-size: .84rem; font-weight: 500; color: var(--accent);
-      text-decoration: none; transition: color .2s
+      grid-column: 3; grid-row: 2 / span 3; justify-self: end; align-self: end; font-size: .86rem; font-weight: 500; color: var(--accent);
+      text-decoration: none; white-space: nowrap; transition: color .2s
     }
-    .pub-links + .pub-more { margin-top: 0 }
     .pub-index-link { text-align: center; margin-top: 22px; font-size: .92rem }
     .pub-more:hover { color: var(--text); text-decoration: underline; text-underline-offset: 4px }
     .pub-empty { color: var(--muted); padding: 40px 0; text-align: center }
@@ -674,7 +622,7 @@
     }
 
     /* ═════════ EXPERIENCE timeline: a rail with glowing nodes ═════════ */
-    .timeline { position: relative; display: grid; gap: 14px; padding-left: 34px }
+    .timeline { position: relative; display: grid; padding-left: 40px }
     .timeline::before, .timeline::after { content: ""; position: absolute; left: 6px; top: 12px; bottom: 12px; width: 1px }
     .timeline::before { background: var(--line-2) }
     /* the lit part of the rail follows the scroll (--tp, 0..1, set by the script; full without it) */
@@ -683,14 +631,13 @@
       box-shadow: 0 0 12px rgba(41, 151, 255, .7)
     }
     .tl-entry {
-      position: relative; display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 6px 36px; padding: 28px 30px;
-      border-radius: var(--r); background: var(--surface); border: 1px solid var(--line); transition: border-color .25s, background .25s
-    }
-    .tl-entry:hover { border-color: var(--line-2); background: var(--surface-2) }
+      position: relative; display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 4px 36px; padding: 28px 30px }
+    .timeline .tl-entry { padding: 26px 0 30px; border-bottom: 1px solid var(--line) }
+    .thesis-grid .tl-entry { border-radius: var(--r); background: var(--surface); border: 1px solid var(--line) }
     .tl-entry > * { grid-column: 2 }
     .tl-dot { display: none }
     .timeline .tl-dot {
-      grid-area: auto; display: block; position: absolute; left: -34px; top: 34px; width: 13px; height: 13px; border-radius: 50%;
+      grid-area: auto; display: block; position: absolute; left: -40px; top: 32px; width: 13px; height: 13px; border-radius: 50%;
       background: var(--bg); border: 2px solid var(--accent); box-shadow: 0 0 0 4px var(--bg), 0 0 16px rgba(41, 151, 255, .5)
     }
     .timeline .tl-dot.purple { border-color: var(--violet); box-shadow: 0 0 0 4px var(--bg), 0 0 16px rgba(139, 108, 255, .5) }
@@ -705,7 +652,7 @@
     .tl-desc { color: var(--muted); font-size: .94rem; margin-top: 6px; line-height: 1.7 }
     .tl-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px }
     .tag {
-      font-family: var(--mono); font-size: .66rem; letter-spacing: .03em; padding: 4px 10px; border-radius: 999px;
+      font-family: var(--mono); font-size: .74rem; letter-spacing: .03em; padding: 4px 10px; border-radius: 999px;
       border: 1px solid var(--line); color: var(--muted)
     }
     .tag.accent { color: var(--accent); border-color: var(--accent-line); background: rgba(41, 151, 255, .04) }
@@ -718,17 +665,15 @@
     .service-intro { padding: 32px; color: var(--muted); font-size: 1rem; line-height: 1.75 }
     .service-intro a { color: var(--accent) }
     .service-sub { margin: 52px 0 18px }
-    .review-grid { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px }
+    .review-grid { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 36px }
     .review-card {
-      display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 16px 18px; border-radius: var(--r-sm);
-      background: var(--surface); border: 1px solid var(--line); transition: border-color .2s, background .2s
+      display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line)
     }
-    .review-card:hover { border-color: var(--line-2); background: var(--surface-2) }
     .review-card > span:first-child { display: flex; flex-direction: column; min-width: 0 }
     .rv-name { font-size: .9rem; font-weight: 500; line-height: 1.3 }
-    .rv-pub { font-size: .72rem; color: var(--dim); font-family: var(--mono); margin-top: 3px }
+    .rv-pub { font-size: .76rem; color: var(--dim); font-family: var(--mono); margin-top: 3px }
     .rv-count {
-      font-family: var(--mono); font-size: .68rem; color: var(--accent); white-space: nowrap; padding: 3px 9px; border-radius: 999px;
+      font-family: var(--mono); font-size: .74rem; color: var(--accent); white-space: nowrap; padding: 3px 9px; border-radius: 999px;
       background: var(--accent-soft)
     }
     .grant-card {
@@ -745,7 +690,7 @@
     .thesis-head { max-width: none; display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap }
     .thesis-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px }
     .thesis-grid .tl-entry { display: flex; flex-direction: column; gap: 8px; padding: 28px }
-    .thesis-grid .tl-date { font-size: .68rem; text-transform: uppercase; letter-spacing: .1em; color: var(--dim); padding: 0 }
+    .thesis-grid .tl-date { font-size: .74rem; text-transform: uppercase; letter-spacing: .1em; color: var(--dim); padding: 0 }
     .thesis-grid .tl-title { font-size: 1.18rem }
     .thesis-grid .tl-tags { margin-top: auto; padding-top: 10px }
 
@@ -756,6 +701,7 @@
       transition: transform .35s var(--ease), border-color .25s
     }
     a.proj-card:hover { transform: translateY(-4px) }
+    .proj-card:nth-child(4) { grid-column: span 2 }
     .proj-card:first-child {
       grid-column: span 2;
       background: radial-gradient(120% 140% at 100% 100%, rgba(139, 108, 255, .2), transparent 60%),
@@ -774,12 +720,12 @@
     a.proj-card:hover .proj-name::after { transform: translate(2px, -2px) }
     .skills-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 14px }
     .skill-group { padding: 26px }
-    .skill-group-title { font-family: var(--mono); font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: 16px }
+    .skill-group-title { font-family: var(--mono); font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: 16px }
     .skill-pills { display: flex; flex-wrap: wrap; gap: 6px }
     .skill-pill { padding: 5px 12px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); font-size: .82rem; color: var(--text) }
 
     /* ═════════ CONTACT ═════════ */
-    #contact { position: relative; padding: 180px 0 130px }
+    #contact { position: relative; padding: 160px 0 110px }
     #contact::before {
       content: ""; position: absolute; left: 50%; top: 80px; width: min(900px, 90vw); height: 500px; transform: translateX(-50%);
       z-index: -1; pointer-events: none; filter: blur(90px); opacity: .5;
@@ -791,7 +737,7 @@
     .contact-heading span { display: block }
     .contact-lead { color: var(--muted); font-size: clamp(1.05rem, 1.6vw, 1.28rem); margin-top: 28px; max-width: 560px }
     .contact-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 38px }
-    .contact-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 80px }
+    .contact-links { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 64px }
     .contact-link {
       display: flex; align-items: center; gap: 14px; padding: 18px 20px; border-radius: var(--r-sm); background: var(--surface);
       border: 1px solid var(--line); text-decoration: none; transition: border-color .2s, transform .25s var(--ease), background .2s
@@ -802,12 +748,13 @@
       box-shadow: inset 0 0 0 1px var(--line); font-family: var(--mono); font-size: .76rem; font-weight: 600; color: var(--accent)
     }
     .contact-link-text { min-width: 0; flex: 1 }
-    .contact-link-label { font-size: .7rem; font-family: var(--mono); color: var(--dim); letter-spacing: .04em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+    .contact-link-label { font-size: .74rem; font-family: var(--mono); color: var(--dim); letter-spacing: .04em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
     .contact-link-val { font-size: .88rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
     .contact-link-arrow { color: var(--dim); transition: transform .2s, color .2s }
+    @media (min-width: 1081px) { .contact-link { padding-inline: 16px } .contact-link-arrow { display: none } }
     .contact-link:hover .contact-link-arrow { color: var(--accent); transform: translateX(3px) }
 
-    footer { border-top: 1px solid var(--line); padding: 0 0 48px; font-family: var(--mono); font-size: .72rem; color: var(--dim); overflow: hidden }
+    footer { border-top: 1px solid var(--line); padding: 0 0 48px; font-family: var(--mono); font-size: .76rem; color: var(--dim); overflow: hidden }
     .footer-mark {
       font-family: var(--display); font-weight: 600; font-size: clamp(4rem, 17vw, 15.5rem); letter-spacing: -.07em; line-height: .8;
       text-align: center; white-space: nowrap; padding: 60px 0 40px; user-select: none;
@@ -828,19 +775,30 @@
       .hamburger { display: flex; margin-left: 0 }
       .nav-lang { margin-left: auto }
       .review-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+      .contact-links { grid-template-columns: repeat(2, minmax(0, 1fr)) }
     }
     @media (max-width: 900px) {
       .hero-grid, .about-grid, .scholar-panel, .service-top { grid-template-columns: 1fr }
-      .hero-visual { justify-self: start; max-width: 220px; order: -1 }
+      #hero { padding-top: calc(var(--nav-h) + 56px) }
+      .hero-name { font-size: clamp(3.4rem, 15vw, 8rem) }
+      .twin-stage { margin-right: 0 }
+      .twin-bar { padding-inline: 0 }
+      .about-photo { max-width: 420px }
       .metrics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
       .metric-card { min-height: 0 }
       .bento > *, .b-wide, .b-mid, .b-small { grid-column: span 6 }
       .bento > * { min-height: 0 }
-      .pub-list, .thesis-grid { grid-template-columns: 1fr }
+      .thesis-grid { grid-template-columns: 1fr }
+      .pub-card { grid-template-columns: minmax(0, 1fr) auto; padding: 22px 0; column-gap: 16px }
+      .pub-title, .pub-venue, .pub-authors, .pub-card .pub-links, .pub-more { grid-column: 1 / -1; grid-row: auto; justify-self: start }
+      .pub-year, .pub-citations { padding-top: 0 }
+      .pub-citations { grid-column: 2 }
+      .pub-more { padding-top: 8px }
       .pub-toolbar { border-radius: var(--r) }
       .proj-grid, .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
-      .proj-card:first-child { grid-column: span 2 }
-      .tl-entry { grid-template-columns: 1fr; padding: 24px }
+      .proj-card:first-child, .proj-card:last-child { grid-column: span 2 }
+      .proj-card:nth-child(4) { grid-column: auto }
+      .tl-entry { grid-template-columns: 1fr }
       .tl-entry > *, .tl-date { grid-column: 1; grid-row: auto }
       .section { padding-top: 120px }
     }
@@ -851,8 +809,6 @@
       nav .wrap { margin: 0 10px; padding: 0 6px 0 18px }
       .nav-cta { display: none }
       .hamburger { margin-left: 0 }
-      .hero-visual { max-width: 170px }
-      .photo-tag { left: 12px; right: 12px; bottom: 12px; font-size: .58rem; letter-spacing: .04em; white-space: nowrap }
       .metric-card { padding: 22px 18px }
       .proj-grid, .skills-grid, .review-grid, .contact-links { grid-template-columns: 1fr }
       .proj-card:first-child { grid-column: auto }
@@ -860,13 +816,12 @@
       .pub-search { width: 100% }
       .pub-controls { width: 100% }
       .pub-controls .pub-search { flex: 1 }
-      .pub-year { padding-right: 96px }
       .statement { padding-top: 110px }
       .console-bar .lab-tabs { margin-left: 0 }
       .timeline { padding-left: 24px }
       .timeline::before, .timeline::after { left: 4px }
       .b-art, .b-hero .b-art { width: 96px; height: 64px; top: 18px; right: 18px }
-      .timeline .tl-dot { left: -26px; top: 30px; width: 11px; height: 11px }
+      .timeline .tl-dot { left: -24px; top: 26px; width: 11px; height: 11px }
     }
 
     /* ═════════ mobile: thumb dock, carousels, lighter effects ═════════ */
@@ -891,7 +846,6 @@
       .bloom { filter: blur(70px) }
       .bloom.a { width: 380px; height: 380px }
       .bloom.b { width: 420px; height: 420px }
-      .hero-visual::before { animation: none }
       html.js .reveal, html.js .reveal.visible { filter: none }
       footer { padding-bottom: calc(96px + env(safe-area-inset-bottom)) }
     }
@@ -899,35 +853,22 @@
     @media (max-width: 600px) {
       nav { top: calc(10px + env(safe-area-inset-top)) }
 
-      /* hero: compact, content-sized — avatar beside the status, oversized name, app-style buttons */
-      #hero { min-height: 0; padding: calc(var(--nav-h) + 22px + env(safe-area-inset-top)) 0 34px; align-items: flex-start }
-      #hero::after { height: 90px }
-      .hero-grid {
-        gap: 0 14px; grid-template-columns: 72px minmax(0, 1fr); align-items: center;
-        grid-template-areas: "photo status" "name name" "title title" "cta cta" "meta meta"
-      }
-      .hero-left { display: contents }
-      .hero-visual { grid-area: photo; order: 0; max-width: none; width: 72px; justify-self: start }
-      .hero-visual::before { inset: -35% }
-      .photo-frame { aspect-ratio: 1; border-radius: 22px; box-shadow: 0 16px 40px -14px rgba(139, 108, 255, .7), 0 0 0 4px rgba(255, 255, 255, .03) }
-      .photo-tag { display: none }
-      .hero-status {
-        grid-area: status; justify-self: start; flex-direction: column; align-items: flex-start; gap: 6px;
-        padding: 0; border: 0; background: none; backdrop-filter: none; -webkit-backdrop-filter: none;
-        font-size: .76rem; line-height: 1.35; color: var(--muted)
-      }
-      .hero-name { grid-area: name; font-size: 19.5vw; margin-top: 22px; line-height: .9 }
+      /* hero: content-sized, the twin right under the buttons */
+      #hero { min-height: 0; padding: calc(var(--nav-h) + 26px + env(safe-area-inset-top)) 0 36px }
+      .hero-status { font-size: .84rem }
+      .hero-status img { width: 52px; height: 52px }
+      .hero-name { font-size: 19.5vw; margin-top: 22px; line-height: .9 }
       .hero-name .last { font-size: 1em }
-      .hero-title { grid-area: title; font-size: .95rem; white-space: nowrap; min-height: 1.4em; margin-top: 14px }
-      .hero-cta { grid-area: cta; display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 22px }
-      .hero-cta .btn { justify-content: center; padding: 15px 20px; font-size: .95rem }
-      .hero-meta {
-        grid-area: meta; flex-wrap: nowrap; overflow-x: auto; gap: 8px; margin: 18px -16px 0; padding: 0 16px 4px; border-top: 0;
-        scrollbar-width: none; -webkit-overflow-scrolling: touch
-      }
-      .hero-meta::-webkit-scrollbar { display: none }
-      .hero-meta a { flex: none; padding: 9px 14px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255, 255, 255, .03) }
-      .scroll-cue { display: none }
+      .hero-lead { font-size: 1.04rem; margin-top: 14px }
+      .hero-cta { gap: 10px; margin-top: 22px }
+      .hero-cta .btn { flex: 1 1 auto; justify-content: center; padding: 14px 18px }
+      .hero-meta { margin-top: 20px; gap: 4px 14px; font-size: .82rem }
+      .hero-meta a { padding: 6px 0 }
+      #twin-canvas { height: 290px }
+      .twin-bar { flex-wrap: wrap; gap: 8px }
+      .twin-status { flex: 1 0 100%; min-height: 4.6em; align-items: flex-start }
+      .twin-status { order: -2 }
+      #twin-act { order: -1 }
 
       .marquee { padding: 16px 0 }
       .statement { padding: 64px 0 0 }
@@ -957,7 +898,7 @@
       .b-hero h3 { font-size: 1.55rem }
       .proj-card { padding: 24px; min-height: 230px }
       #research .section-head::after, #projects .section-head::after {
-        content: "Swipe  →"; display: block; margin-top: 18px; font-family: var(--mono); font-size: .68rem; letter-spacing: .16em;
+        content: "Swipe  →"; display: block; margin-top: 18px; font-family: var(--mono); font-size: .74rem; letter-spacing: .16em;
         text-transform: uppercase; color: var(--dim); white-space: pre
       }
 
@@ -970,10 +911,8 @@
       .pub-filter { flex-wrap: nowrap; overflow-x: auto; margin: 0 -8px; padding: 0 8px; scrollbar-width: none; width: calc(100% + 16px) }
       .pub-filter::-webkit-scrollbar, .lab-tabs::-webkit-scrollbar { display: none }
       .pub-filter .filter-btn { flex: none }
-      .pub-card { padding: 20px 20px 18px; gap: 6px }
       .pub-title { font-size: 1.04rem }
       .pub-venue { font-size: .82rem }
-      .pub-citations { top: 18px; right: 18px }
 
       .about-grid { gap: 36px }
       .about-bio p { font-size: 1rem; line-height: 1.72 }
@@ -981,7 +920,6 @@
       .collab-list li { padding: 6px 12px; font-size: .8rem }
       .info-card { padding: 4px 18px }
 
-      .tl-entry { padding: 20px }
       .tl-title { font-size: 1.12rem }
       .tl-desc { font-size: .9rem }
       .service-stats { padding: 24px 4px }
@@ -1002,8 +940,7 @@
     @media (hover: none) {
       body { -webkit-tap-highlight-color: transparent }
       .spot::before, .spot::after { display: none }
-      .btn:hover, .pub-card:hover, a.proj-card:hover, .contact-link:hover, .nav-cta:hover { transform: none }
-      .pub-card:hover::before { top: 24px; bottom: 24px; opacity: .55 }
+      .btn:hover, a.proj-card:hover, .contact-link:hover, .nav-cta:hover { transform: none }
       .btn:active, .contact-link:active, a.proj-card:active, .filter-btn:active, .dock a:active { transform: scale(.97); transition-duration: .1s }
       .filter-btn { min-height: 40px }
       .pub-links a { padding: 8px 12px }
@@ -3072,9 +3009,9 @@
   <!-- MOBILE MENU -->
   <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
     <button class="mobile-close" id="mobile-close" aria-label="Close menu">✕</button>
-    <a href="#metrics">Impact</a>
     <a href="#research">Research</a>
     <a href="#lab">Lab</a>
+    <a href="#metrics">Impact</a>
     <a href="#publications">Publications</a>
     <a href="#about">About</a>
     <a href="#experience">Experience</a>
@@ -3091,14 +3028,11 @@
     <div class="wrap">
       <a href="#hero" class="nav-logo" aria-label="Back to top">VS<span>.</span></a>
       <ul class="nav-links">
-        <li><a href="#metrics">Impact</a></li>
         <li><a href="#research">Research</a></li>
         <li><a href="#lab">Lab</a></li>
         <li><a href="#publications">Publications</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
-        <li><a href="#service">Reviewing</a></li>
-        <li><a href="#theses">Theses</a></li>
         <li><a href="#projects">Projects</a></li>
       </ul>
       <a href="it/" class="nav-lang" hreflang="it" lang="it" aria-label="Versione in italiano">IT</a>
@@ -3121,44 +3055,40 @@
 
   <!-- HERO -->
   <section id="hero">
-    <canvas id="hero-canvas" aria-hidden="true"></canvas>
     <div class="wrap">
       <div class="hero-grid">
         <div class="hero-left">
-          <div class="hero-status"><b>PhD · AI</b>University of Pisa · ex-VSRP Intern at KAUST</div>
+          <div class="hero-status">
+            <img src="assets/photo-400.webp" width="56" height="56" alt="" decoding="async">
+            <span><strong>PhD candidate in Artificial Intelligence</strong>University of Pisa · formerly visiting at KAUST</span>
+          </div>
           <h1 class="hero-name">
             <span class="first">Vincenzo</span>
             <span class="last grad">Sammartino</span>
           </h1>
-          <p class="hero-title">
-            <span id="typed-text">Security Twin Researcher @ UniPi &amp; KAUST</span><span class="typed-cursor" aria-hidden="true"></span>
-          </p>
+          <p class="hero-lead">I work on AI for cybersecurity. My networks have a <strong>digital twin that gets
+            attacked</strong>, so the real one doesn't have to.</p>
           <div class="hero-cta">
-            <a href="#publications" class="btn btn-primary">Explore the research</a>
-            <a href="#lab" class="btn btn-ghost">Try the live demos</a>
+            <a href="#publications" class="btn btn-primary">Read the papers</a>
+            <a href="#contact" class="btn btn-ghost">Get in touch</a>
           </div>
           <div class="hero-meta">
             <a href="https://scholar.google.com/citations?user=lQig7SEAAAAJ" target="_blank" rel="me noopener">Google Scholar ↗</a>
             <a href="https://orcid.org/0009-0002-4632-1179" target="_blank" rel="me noopener">ORCID ↗</a>
             <a href="https://github.com/ilsamaritano" target="_blank" rel="me noopener">GitHub ↗</a>
             <a href="https://www.linkedin.com/in/vincenzo-sammartino-0339191a1" target="_blank" rel="me noopener">LinkedIn ↗</a>
-            <a href="https://people.unipi.it/vincenzo_sammartino/" target="_blank" rel="me noopener">UniPi Profile ↗</a>
           </div>
         </div>
-        <div class="hero-visual">
-          <div class="photo-frame" id="photo-frame">
-            <picture>
-              <source type="image/webp" srcset="assets/photo-400.webp 400w, assets/photo-800.webp 800w"
-                sizes="(max-width: 600px) 64px, 320px">
-              <img src="assets/photo.jpg" width="280" height="350" alt="Portrait of Vincenzo Sammartino"
-                onerror="this.onerror=null;this.src='foto_forum_ict.jpg'" loading="eager" fetchpriority="high" decoding="async">
-            </picture>
-            <div class="photo-tag"><span>● Pisa · Thuwal</span><span>2026</span></div>
+        <div class="twin-stage" id="twin-stage" role="group" aria-label="Interactive Security Twin demo">
+          <canvas id="twin-canvas" role="img" aria-label="Two layers of the same network: production below, its Security Twin above. An attack runs on the twin only; the text below describes its state."></canvas>
+          <div class="twin-bar">
+            <p class="twin-status" id="twin-status">An attack is tried on the twin, never on production.</p>
+            <button class="twin-btn quiet" id="twin-pause" type="button" aria-label="Pause the animation">Pause</button>
+            <button class="twin-btn" id="twin-act" type="button">Patch HMI</button>
           </div>
         </div>
       </div>
     </div>
-    <a href="#statement" class="scroll-cue">Scroll</a>
   </section>
 
   <div class="marquee" aria-hidden="true">
@@ -3174,77 +3104,6 @@
       <p data-words>I build <span class="hl">Security Twins</span>: digital replicas of real infrastructures that
         think like an attacker, so a defence can be tried out <span class="hl">before anything in production is
         touched.</span></p>
-    </div>
-  </section>
-
-  <!-- IMPACT -->
-  <section id="metrics" class="section" aria-label="Research impact">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <div class="kicker">Impact</div>
-        <h2 class="section-title">Cited. Measured.<br><span class="grad">Growing fast.</span></h2>
-      </div>
-      <div class="metrics-grid reveal">
-        <div class="metric-card panel spot">
-          <span class="metric-num" data-count="286">286</span>
-          <span class="metric-label">Citations</span>
-        </div>
-        <div class="metric-card panel spot">
-          <span class="metric-num purple" data-count="11">11</span>
-          <span class="metric-label">h-index</span>
-        </div>
-        <div class="metric-card panel spot">
-          <span class="metric-num green" data-count="12">12</span>
-          <span class="metric-label">i10-index</span>
-        </div>
-        <div class="metric-card panel spot">
-          <span class="metric-num" data-count="43">43</span>
-          <span class="metric-label">Publications</span>
-        </div>
-      </div>
-      <div class="scholar-panel reveal">
-        <div class="panel spot">
-          <div class="panel-title">Citations per year <small>2026 = year to date</small></div>
-          <div class="cite-chart" aria-hidden="true">
-            <div class="bar-col">
-              <span class="bar-val">3</span>
-              <div class="bar" style="--h:3px"><span class="bar-tip">3 citations in 2024</span></div>
-              <span class="bar-year">2024</span>
-            </div>
-            <div class="bar-col">
-              <span class="bar-val">20</span>
-              <div class="bar" style="--h:10px"><span class="bar-tip">20 citations in 2025</span></div>
-              <span class="bar-year">2025</span>
-            </div>
-            <div class="bar-col">
-              <span class="bar-val">262</span>
-              <div class="bar" style="--h:129px"><span class="bar-tip">262 citations in 2026 (so far)</span></div>
-              <span class="bar-year">2026</span>
-            </div>
-          </div>
-          <table class="sr-only">
-            <caption>Citations per year (Google Scholar)</caption>
-            <tr><th scope="col">Year</th><th scope="col">Citations</th></tr>
-            <tr><td>2024</td><td>3</td></tr>
-            <tr><td>2025</td><td>20</td></tr>
-            <tr><td>2026</td><td>262</td></tr>
-          </table>
-        </div>
-        <div class="panel spot">
-          <div class="panel-title">Most cited works</div>
-          <ol class="top-cited">
-            <li><span><span class="tc-title">AI-Enabled Cybersecurity Using Synthetic Data</span><span class="tc-venue">IEEE PerCom 2025</span></span><span class="tc-count">21</span></li>
-            <li><span><span class="tc-title">A Framework for Proactive Cyber-Resilience: Non-Intrusive Modeling for Autonomous Defense</span><span class="tc-venue">DS-RT 2025</span></span><span class="tc-count">20</span></li>
-            <li><span><span class="tc-title">Anticipating Disasters through a Security Twin</span><span class="tc-venue">Dynamics of Disasters: Hybrid Threats — Springer Optimizati…</span></span><span class="tc-count">20</span></li>
-            <li><span><span class="tc-title">A Security Twin to Defeat Intrusions in Cyber Physical Systems</span><span class="tc-venue">European Safety and Reliability Conference, Stavanger, Norway</span></span><span class="tc-count">19</span></li>
-            <li><span><span class="tc-title">Simulation-Powered Cybersecurity: Real-Time Risk Assessment via Non-Intrusive Security Twin</span><span class="tc-venue">The Journal of Supercomputing — Special Issue on Simulation…</span></span><span class="tc-count">19</span></li>
-          </ol>
-        </div>
-        <div class="panel-foot">
-          <span>Source: Google Scholar · updated 22 December 2026</span>
-          <a href="https://scholar.google.com/citations?user=lQig7SEAAAAJ" target="_blank" rel="noopener">Full profile ↗</a>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -3363,15 +3222,15 @@
       <div class="section-head reveal">
         <div class="kicker">Research Lab</div>
         <h2 class="section-title">Don't read it.<br><span class="grad">Play with it.</span></h2>
-        <p class="section-lead lab-intro">Three toy models of what I work on. They run in your browser: pick one and click around.</p>
+        <p class="section-lead lab-intro">Three toy models of what I work on, running in your browser. In the first you defend a plant with only two patches.</p>
       </div>
       <div class="panel console reveal">
         <div class="console-bar">
           <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
-          <div class="lab-tabs" role="tablist" aria-label="Research demos">
-            <button class="filter-btn active" type="button" role="tab" aria-selected="true" data-lab="twin">Security Twin</button>
-            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-lab="swarm">UAV Swarm</button>
-            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-lab="notline">NotLine</button>
+          <div class="lab-tabs" role="group" aria-label="Research demos">
+            <button class="filter-btn active" type="button" aria-pressed="true" data-lab="twin">Security Twin</button>
+            <button class="filter-btn" type="button" aria-pressed="false" data-lab="swarm">UAV Swarm</button>
+            <button class="filter-btn" type="button" aria-pressed="false" data-lab="notline">NotLine</button>
           </div>
         </div>
         <div class="lab-stage">
@@ -3591,7 +3450,7 @@
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0); kick();
       }
       document.querySelectorAll('[data-lab]').forEach(b => b.addEventListener('click', () => {
-        document.querySelectorAll('[data-lab]').forEach(o => { o.classList.toggle('active', o === b); o.setAttribute('aria-selected', o === b); });
+        document.querySelectorAll('[data-lab]').forEach(o => { o.classList.toggle('active', o === b); o.setAttribute('aria-pressed', o === b); });
         load(b.dataset.lab);
       }));
       document.getElementById('lab-reset').addEventListener('click', () => load(current));
@@ -3602,6 +3461,77 @@
       load('twin'); resize();
     })();
   </script>
+
+  <!-- IMPACT -->
+  <section id="metrics" class="section" aria-label="Research impact">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Impact</div>
+        <h2 class="section-title">Cited. Measured.<br><span class="grad">Growing fast.</span></h2>
+      </div>
+      <div class="metrics-grid reveal">
+        <div class="metric-card panel spot">
+          <span class="metric-num" data-count="286">286</span>
+          <span class="metric-label">Citations</span>
+        </div>
+        <div class="metric-card panel spot">
+          <span class="metric-num purple" data-count="11">11</span>
+          <span class="metric-label">h-index</span>
+        </div>
+        <div class="metric-card panel spot">
+          <span class="metric-num green" data-count="12">12</span>
+          <span class="metric-label">i10-index</span>
+        </div>
+        <div class="metric-card panel spot">
+          <span class="metric-num" data-count="43">43</span>
+          <span class="metric-label">Publications</span>
+        </div>
+      </div>
+      <div class="scholar-panel reveal">
+        <div class="panel spot">
+          <div class="panel-title">Citations per year <small>2026 = year to date</small></div>
+          <div class="cite-chart" aria-hidden="true">
+            <div class="bar-col">
+              <span class="bar-val">3</span>
+              <div class="bar" style="--h:3px"><span class="bar-tip">3 citations in 2024</span></div>
+              <span class="bar-year">2024</span>
+            </div>
+            <div class="bar-col">
+              <span class="bar-val">20</span>
+              <div class="bar" style="--h:10px"><span class="bar-tip">20 citations in 2025</span></div>
+              <span class="bar-year">2025</span>
+            </div>
+            <div class="bar-col">
+              <span class="bar-val">262</span>
+              <div class="bar" style="--h:129px"><span class="bar-tip">262 citations in 2026 (so far)</span></div>
+              <span class="bar-year">2026</span>
+            </div>
+          </div>
+          <table class="sr-only">
+            <caption>Citations per year (Google Scholar)</caption>
+            <tr><th scope="col">Year</th><th scope="col">Citations</th></tr>
+            <tr><td>2024</td><td>3</td></tr>
+            <tr><td>2025</td><td>20</td></tr>
+            <tr><td>2026</td><td>262</td></tr>
+          </table>
+        </div>
+        <div class="panel spot">
+          <div class="panel-title">Most cited works</div>
+          <ol class="top-cited">
+            <li><span><span class="tc-title">AI-Enabled Cybersecurity Using Synthetic Data</span><span class="tc-venue">IEEE PerCom 2025</span></span><span class="tc-count">21</span></li>
+            <li><span><span class="tc-title">A Framework for Proactive Cyber-Resilience: Non-Intrusive Modeling for Autonomous Defense</span><span class="tc-venue">DS-RT 2025</span></span><span class="tc-count">20</span></li>
+            <li><span><span class="tc-title">Anticipating Disasters through a Security Twin</span><span class="tc-venue">Dynamics of Disasters: Hybrid Threats — Springer Optimizati…</span></span><span class="tc-count">20</span></li>
+            <li><span><span class="tc-title">A Security Twin to Defeat Intrusions in Cyber Physical Systems</span><span class="tc-venue">European Safety and Reliability Conference, Stavanger, Norway</span></span><span class="tc-count">19</span></li>
+            <li><span><span class="tc-title">Simulation-Powered Cybersecurity: Real-Time Risk Assessment via Non-Intrusive Security Twin</span><span class="tc-venue">The Journal of Supercomputing — Special Issue on Simulation…</span></span><span class="tc-count">19</span></li>
+          </ol>
+        </div>
+        <div class="panel-foot">
+          <span>Source: Google Scholar · updated 22 December 2026</span>
+          <a href="https://scholar.google.com/citations?user=lQig7SEAAAAJ" target="_blank" rel="noopener">Full profile ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- PUBLICATIONS -->
   <section id="publications" class="section">
@@ -4102,6 +4032,14 @@
           </div>
         </div>
         <div class="reveal">
+          <div class="about-photo">
+            <picture>
+              <source type="image/webp" srcset="assets/photo-400.webp 400w, assets/photo-800.webp 800w"
+                sizes="(max-width: 900px) 420px, 420px">
+              <img src="assets/photo.jpg" width="800" height="800" alt="Portrait of Vincenzo Sammartino"
+                onerror="this.onerror=null;this.src='foto_forum_ict.jpg'" loading="lazy" decoding="async">
+            </picture>
+          </div>
           <div class="info-card panel">
             <div class="info-row">
               <span class="info-key">Position</span>
@@ -4655,18 +4593,32 @@
       </div>
       <div class="proj-grid">
 
+        <a href="https://ilsamaritano.github.io/notline/" target="_blank" rel="noopener" class="proj-card panel spot">
+          <div class="proj-icon">NL</div>
+          <div class="proj-name">NotLine</div>
+          <div class="proj-desc">The platform behind the papers: it builds and updates the digital twin of an ICT/OT
+            network by listening to its traffic, without sending a single probe.</div>
+        </a>
+
+        <a href="https://connected-skies.github.io/" target="_blank" rel="noopener" class="proj-card panel spot">
+          <div class="proj-icon">CS</div>
+          <div class="proj-name">Connected Skies</div>
+          <div class="proj-desc">Workshop on drones and connected cyber-physical systems, University of Pisa,
+            October 2026. Co-organiser.</div>
+        </a>
+
+        <div class="proj-card panel spot no-link">
+          <div class="proj-icon">EC</div>
+          <div class="proj-name">Broly.it</div>
+          <div class="proj-desc">Full-stack proprietary e-commerce platform with dynamic catalogue management, shopping
+            cart, and secure payment gateway integration. Mobile-optimised UX/UI.</div>
+        </div>
+
         <a href="https://ilsamaritano.github.io/sv-webstudio/" target="_blank" rel="noopener" class="proj-card panel spot">
           <div class="proj-icon">SV</div>
           <div class="proj-name">SV WebStudio</div>
           <div class="proj-desc">My web studio — custom websites, perfect on every screen: showcase sites, e-commerce,
             restyling, and performance &amp; SEO optimisation. Free quotes.</div>
-        </a>
-
-        <a href="https://www.broly.it/" target="_blank" rel="noopener" class="proj-card panel spot">
-          <div class="proj-icon">EC</div>
-          <div class="proj-name">Broly.it</div>
-          <div class="proj-desc">Full-stack proprietary e-commerce platform with dynamic catalogue management, shopping
-            cart, and secure payment gateway integration. Mobile-optimised UX/UI.</div>
         </a>
 
         <div class="proj-card panel spot no-link">
@@ -4859,23 +4811,15 @@
           areas of AI, cybersecurity, and digital twin architectures.</p>
         <div class="contact-cta">
           <a href="mailto:vincesammartino@gmail.com" class="btn btn-primary">vincesammartino@gmail.com</a>
-          <a href="https://scholar.google.com/citations?user=lQig7SEAAAAJ" target="_blank" rel="noopener" class="btn btn-ghost">Google Scholar ↗</a>
+          <button type="button" class="btn btn-ghost" id="copy-email" hidden>Copy address</button>
         </div>
       </div>
       <div class="contact-links reveal">
-          <a href="mailto:vincesammartino@gmail.com" class="contact-link">
-            <div class="contact-link-icon">✉</div>
-            <div class="contact-link-text">
-              <div class="contact-link-label">Email</div>
-              <div class="contact-link-val">vincesammartino@gmail.com</div>
-            </div>
-            <div class="contact-link-arrow">→</div>
-          </a>
           <a href="https://github.com/ilsamaritano" target="_blank" rel="noopener" class="contact-link">
             <div class="contact-link-icon">⌥</div>
             <div class="contact-link-text">
               <div class="contact-link-label">GitHub</div>
-              <div class="contact-link-val">github.com/ilsamaritano</div>
+              <div class="contact-link-val">ilsamaritano</div>
             </div>
             <div class="contact-link-arrow">→</div>
           </a>
@@ -4906,8 +4850,8 @@
           <a href="https://people.unipi.it/vincenzo_sammartino/" target="_blank" rel="me noopener" class="contact-link">
             <div class="contact-link-icon" style="font-size:.7rem;font-weight:700">UP</div>
             <div class="contact-link-text">
-              <div class="contact-link-label">University of Pisa — Institutional Profile</div>
-              <div class="contact-link-val">people.unipi.it/vincenzo_sammartino</div>
+              <div class="contact-link-label">University of Pisa</div>
+              <div class="contact-link-val">people.unipi.it</div>
             </div>
             <div class="contact-link-arrow">→</div>
           </a>
@@ -4919,11 +4863,19 @@
             </div>
             <div class="contact-link-arrow">→</div>
           </a>
+          <a href="https://dblp.org/pid/377/1000" target="_blank" rel="me noopener" class="contact-link">
+            <div class="contact-link-icon" style="font-size:.7rem;font-weight:700">DB</div>
+            <div class="contact-link-text">
+              <div class="contact-link-label">DBLP</div>
+              <div class="contact-link-val">pid/377/1000</div>
+            </div>
+            <div class="contact-link-arrow">→</div>
+          </a>
           <a href="https://ilsamaritano.github.io/sv-webstudio/" target="_blank" rel="noopener" class="contact-link">
             <div class="contact-link-icon" style="font-size:.7rem;font-weight:700">SV</div>
             <div class="contact-link-text">
-              <div class="contact-link-label">Web Studio · Custom Websites</div>
-              <div class="contact-link-val">SV WebStudio — free quote</div>
+              <div class="contact-link-label">Web studio</div>
+              <div class="contact-link-val">SV WebStudio</div>
             </div>
             <div class="contact-link-arrow">→</div>
           </a>
@@ -4951,76 +4903,183 @@
       const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
       const small = window.matchMedia('(max-width: 600px)').matches;
 
-      // HERO CANVAS — a node graph that reaches for the pointer; skipped for reduced motion, paused off-screen
+      // HERO TWIN — two layers: the production network below, its Security Twin above.
+      // The attack runs on the twin; hosts are patched there; only a defence that holds is pushed down.
       (function () {
-        const canvas = document.getElementById('hero-canvas');
-        if (reduceMotion || !canvas || !canvas.getContext) return;
-        const ctx = canvas.getContext('2d'), hero = document.getElementById('hero');
-        let W = 0, H = 0, nodes = [], px = -999, py = -999, running = false, inView = true;
-        function resize() {
-          const dpr = Math.min(window.devicePixelRatio || 1, 2);
-          W = hero.clientWidth; H = hero.clientHeight;
-          canvas.width = W * dpr; canvas.height = H * dpr;
-          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-          const count = W < 600 ? 34 : 80;
-          nodes = Array.from({ length: count }, () => ({
-            x: Math.random() * W, y: Math.random() * H,
-            vx: (Math.random() - .5) * .35, vy: (Math.random() - .5) * .35,
-            r: Math.random() * 1.6 + .8, v: Math.random() < .25
-          }));
+        const canvas = document.getElementById('twin-canvas');
+        if (!canvas || !canvas.getContext) return;
+        const ctx = canvas.getContext('2d'), stage = document.getElementById('twin-stage');
+        const status = document.getElementById('twin-status'), act = document.getElementById('twin-act'), pauseBtn = document.getElementById('twin-pause');
+        // name, x, z (floor coordinates)
+        const N = [['Internet', -1.22, 0], ['Web', -.78, -.5], ['VPN', -.78, .5], ['App', -.26, -.74], ['WS-1', -.26, 0], ['WS-2', -.26, .74],
+                   ['Mail', .26, -.4], ['AD', .3, .42], ['DB', .78, -.6], ['HMI', .8, .34], ['PLC', 1.22, -.1]];
+        const E = [[0, 1, 2], [0, 2, 3], [1, 3, 2], [1, 4, 3], [2, 4, 2], [2, 5, 2], [3, 6, 2], [3, 8, 4], [4, 6, 2], [4, 7, 2],
+                   [5, 7, 3], [6, 8, 2], [6, 7, 3], [7, 9, 2], [8, 10, 4], [9, 10, 2], [8, 9, 3]];
+        const TARGET = 10, GAP = .56, TILT = .5;
+        const BLUE = '41,151,255', VIOLET = '139,108,255', RED = '255,84,112', MINT = '94,231,255', WHITE = '238,240,244';
+        let W = 0, H = 0, S = 1, yaw = -.42, yawTo = -.42, t = 0, last = 0, raf = 0, inView = true, paused = reduceMotion;
+        let patched = new Set(), path = [], phase = 'attack', clock = 0, run = 0, hover = -1, hold = false, pts = [];
+
+        function solve() {   // cheapest path from the internet to the controller, avoiding patched hosts
+          const d = N.map(() => Infinity), prev = N.map(() => -1), done = new Set();
+          d[0] = 0;
+          for (;;) {
+            let u = -1;
+            d.forEach((v, i) => { if (!done.has(i) && v < Infinity && (u < 0 || v < d[u])) u = i; });
+            if (u < 0 || u === TARGET) break;
+            done.add(u);
+            for (const [a, b, w] of E) {
+              const v = a === u ? b : b === u ? a : -1;
+              if (v >= 0 && !patched.has(v) && !done.has(v) && d[u] + w < d[v]) { d[v] = d[u] + w; prev[v] = u; }
+            }
+          }
+          path = [];
+          if (d[TARGET] < Infinity) for (let v = TARGET; v >= 0; v = prev[v]) path.unshift(v);
+        }
+        const suggestion = () => path.length > 2 ? path[path.length - 2] : -1;
+        function enter(p) {
+          phase = p; clock = 0;
+          if (p === 'attack') { run = reduceMotion ? 1 : 0; status.textContent = 'Attack running on the twin: ' + path.map(i => N[i][0]).join(' → '); }
+          if (p === 'breach') status.textContent = 'The twin is breached. Production is untouched. Patch a host and try again.';
+          if (p === 'deploy') status.textContent = 'No path left. The defence that held on the twin is now going to production.';
+          if (p === 'safe') status.textContent = 'Deployed: ' + [...patched].map(i => N[i][0]).join(' and ') + ' patched, and the PLC was never at risk.';
+          act.textContent = p === 'deploy' || p === 'safe' ? 'Attack again' : 'Patch ' + N[suggestion()][0];
+        }
+        function replan() { solve(); enter(path.length ? 'attack' : 'deploy'); if (reduceMotion && !path.length) enter('safe'); }
+        function patch(i) {
+          if (i <= 0 || i === TARGET) return;
+          if (phase === 'deploy' || phase === 'safe') patched = new Set();
+          if (patched.has(i)) patched.delete(i); else patched.add(i);
+          replan(); kick();
+        }
+        function reset() { patched = new Set(); replan(); kick(); }
+
+        function P(x, y, z) {
+          const c = Math.cos(yaw), s = Math.sin(yaw), xr = x * c - z * s, zr = x * s + z * c, k = 1 / (1 - zr * .1);
+          return [W / 2 + xr * S * k, H * .515 + (zr * Math.sin(TILT) - y * Math.cos(TILT)) * S * k];
+        }
+        function line(a, b, color, w, dash) {
+          ctx.beginPath(); ctx.setLineDash(dash || []); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]);
+          ctx.strokeStyle = color; ctx.lineWidth = w; ctx.stroke(); ctx.setLineDash([]);
+        }
+        function ring(p, r, fill, stroke, w) {
+          ctx.beginPath(); ctx.arc(p[0], p[1], r, 0, 6.2832);
+          if (fill) { ctx.fillStyle = fill; ctx.fill(); }
+          if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = w || 1.4; ctx.stroke(); }
+        }
+        function floor(y, rgb, alpha, name) {
+          const X = 1.4, Z = .92, q = [P(-X, y, -Z), P(X, y, -Z), P(X, y, Z), P(-X, y, Z)];
+          ctx.beginPath(); q.forEach((p, i) => i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1])); ctx.closePath();
+          const g = ctx.createLinearGradient(q[0][0], q[0][1], q[2][0], q[2][1]);
+          g.addColorStop(0, `rgba(${rgb},${alpha * .35})`); g.addColorStop(1, `rgba(${rgb},${alpha})`);
+          ctx.fillStyle = 'rgba(5,7,11,.55)'; ctx.fill();
+          ctx.fillStyle = g; ctx.fill(); ctx.strokeStyle = `rgba(${rgb},.34)`; ctx.lineWidth = 1; ctx.stroke();
+          for (let i = 1; i < 8; i++) { const x = -X + i * X / 4; line(P(x, y, -Z), P(x, y, Z), `rgba(${rgb},.07)`, 1); }
+          for (let i = 1; i < 6; i++) { const z = -Z + i * Z / 3; line(P(-X, y, z), P(X, y, z), `rgba(${rgb},.07)`, 1); }
+          // the layer's name, lettered along its front edge
+          const a = q[3], b = q[2];
+          ctx.save(); ctx.translate(a[0], a[1]); ctx.rotate(Math.atan2(b[1] - a[1], b[0] - a[0]));
+          ctx.font = "500 11px 'JetBrains Mono', monospace"; ctx.textAlign = 'left'; ctx.fillStyle = `rgba(${rgb},.95)`;
+          ctx.fillText(name, 12, -9); ctx.restore();
         }
         function draw() {
-          if (!running) return;
           ctx.clearRect(0, 0, W, H);
-          for (const n of nodes) {
-            n.x += n.vx; n.y += n.vy;
-            if (n.x < 0 || n.x > W) n.vx *= -1;
-            if (n.y < 0 || n.y > H) n.vy *= -1;
-            const d = Math.hypot(n.x - px, n.y - py);
-            if (d < 160) { n.x += (n.x - px) / d * .6; n.y += (n.y - py) / d * .6; }
-          }
-          for (let i = 0; i < nodes.length; i++) {
-            const a = nodes[i];
-            for (let j = i + 1; j < nodes.length; j++) {
-              const b = nodes[j], d = Math.hypot(a.x - b.x, a.y - b.y);
-              if (d < 120) {
-                ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y);
-                ctx.strokeStyle = `rgba(41,151,255,${(1 - d / 120) * .1})`; ctx.lineWidth = .6; ctx.stroke();
-              }
-            }
-            const dp = Math.hypot(a.x - px, a.y - py);
-            if (dp < 220) {
-              ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(px, py);
-              ctx.strokeStyle = `rgba(139,108,255,${(1 - dp / 220) * .35})`; ctx.lineWidth = .8; ctx.stroke();
-            }
-            ctx.beginPath(); ctx.arc(a.x, a.y, a.r, 0, 6.2832);
-            ctx.fillStyle = a.v ? 'rgba(139,108,255,.8)' : 'rgba(41,151,255,.55)'; ctx.fill();
-          }
-          requestAnimationFrame(draw);
-        }
-        function sync() {
-          const want = inView && !document.hidden;
-          if (want && !running) { running = true; requestAnimationFrame(draw); }
-          else if (!want) running = false;
-        }
-        hero.addEventListener('pointermove', e => { const r = hero.getBoundingClientRect(); px = e.clientX - r.left; py = e.clientY - r.top; });
-        hero.addEventListener('pointerleave', () => { px = py = -999; });
-        window.addEventListener('resize', resize);
-        document.addEventListener('visibilitychange', sync);
-        new IntersectionObserver(en => { inView = en[0].isIntersecting; sync(); }).observe(hero);
-        resize(); sync();
-      })();
+          const low = N.map(n => P(n[1], -GAP, n[2])); pts = N.map(n => P(n[1], GAP, n[2]));
+          const fall = phase === 'safe' ? 1 : phase === 'deploy' ? Math.max(0, Math.min(1, (clock - .5) / 1.1)) : 0;
 
-      // PHOTO TILT
-      const frame = document.getElementById('photo-frame');
-      if (frame && finePointer && !reduceMotion) {
-        frame.addEventListener('pointermove', e => {
-          const r = frame.getBoundingClientRect();
-          frame.style.setProperty('--ry', ((e.clientX - r.left) / r.width - .5) * 10 + 'deg');
-          frame.style.setProperty('--rx', ((e.clientY - r.top) / r.height - .5) * -10 + 'deg');
+          floor(-GAP, BLUE, .07, 'PRODUCTION');
+          for (const [a, b] of E) line(low[a], low[b], `rgba(${BLUE},.3)`, 1);
+          N.forEach((n, i) => {
+            const on = patched.has(i) && fall === 1;
+            ring(low[i], on ? 7 : 4, on ? `rgba(${MINT},.22)` : '#0a1220', on ? `rgb(${MINT})` : `rgba(${BLUE},.75)`, on ? 2 : 1.2);
+          });
+          N.forEach((n, i) => line(low[i], pts[i], `rgba(${WHITE},${patched.has(i) && fall ? .3 : .07})`, 1, [2, 5]));
+
+          floor(GAP, VIOLET, .15, 'SECURITY TWIN');
+          for (const [a, b] of E) {
+            const cut = patched.has(a) || patched.has(b);
+            line(pts[a], pts[b], `rgba(${VIOLET},${cut ? .18 : .5})`, 1.1, cut ? [2, 6] : null);
+          }
+          // the attack, drawn as far as it has got
+          const legs = path.length - 1, f = phase === 'attack' ? run * legs : legs, hit = new Set();
+          if (path.length) {
+            hit.add(0);
+            for (let k = 0; k < legs && k < f; k++) {
+              const a = pts[path[k]], b = pts[path[k + 1]], r = Math.min(1, f - k), e = [a[0] + (b[0] - a[0]) * r, a[1] + (b[1] - a[1]) * r];
+              line(a, e, `rgba(${RED},.22)`, 7); line(a, e, `rgb(${RED})`, 2);
+              if (r === 1) hit.add(path[k + 1]);
+              if (r < 1) { ring(e, 9, `rgba(${RED},.25)`); ring(e, 4, `rgb(${RED})`); }
+            }
+          }
+          N.forEach((n, i) => {
+            const p = pts[i], done = patched.has(i), bad = hit.has(i) && i > 0;
+            if (i === TARGET && phase === 'breach') ring(p, 9 + (clock * 26) % 26, null, `rgba(${RED},${Math.max(0, .6 - (clock % 1) * .6)})`);
+            if (i === hover) ring(p, 15, `rgba(${WHITE},.1)`);
+            ring(p, i === TARGET ? 8 : 6.5, done ? `rgb(${MINT})` : '#0b0e18', done ? `rgb(${MINT})` : bad ? `rgb(${RED})` : i === 0 ? `rgb(${WHITE})` : `rgb(${VIOLET})`, i === TARGET ? 2.6 : 1.7);
+            if (done && phase === 'deploy' && fall > 0 && fall < 1) {
+              const e = [p[0] + (low[i][0] - p[0]) * fall, p[1] + (low[i][1] - p[1]) * fall];
+              line(p, e, `rgba(${MINT},.7)`, 2); ring(e, 4, `rgb(${MINT})`);
+            }
+            if (W < 480 && !(done || i === 0 || i === TARGET || path.includes(i))) return;
+            ctx.font = "500 11px 'JetBrains Mono', monospace"; ctx.textAlign = 'center';
+            ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(9,9,20,.85)'; ctx.strokeText(n[0], p[0], p[1] - 14);
+            ctx.fillStyle = done ? `rgb(${MINT})` : bad ? '#ff9aac' : `rgba(${WHITE},.82)`; ctx.fillText(n[0], p[0], p[1] - 14);
+          });
+        }
+        function step(dt) {
+          t += dt; clock += dt;
+          yaw += ((yawTo + Math.sin(t * .22) * .07) - yaw) * Math.min(1, dt * 3);
+          if (phase === 'attack') { run = Math.min(1, run + dt / (path.length * .42)); if (run === 1) enter('breach'); }
+          else if (phase === 'breach' && clock > 2.6 && !hold) patch(suggestion());   // nobody is playing: play by itself
+          else if (phase === 'deploy' && clock > 1.9) enter('safe');
+          else if (phase === 'safe' && clock > 5 && !hold) reset();
+        }
+        function frame(now) {
+          raf = 0;
+          const dt = Math.max(0, Math.min((now - last) / 1000, .05)); last = now;
+          if (!paused) step(dt);
+          draw();
+          if (!paused && inView && !document.hidden) raf = requestAnimationFrame(frame);
+        }
+        function kick() { if (!raf && W) { last = performance.now(); raf = requestAnimationFrame(frame); } }
+        function resize() {
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          W = canvas.clientWidth; H = canvas.clientHeight; S = Math.min(W / 3.5, H / 2.65);
+          canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); kick();
+        }
+        const at = e => {
+          const r = canvas.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+          let best = -1, bd = 26;
+          pts.forEach((p, i) => { const d = Math.hypot(p[0] - x, p[1] - y); if (d < bd && i > 0 && i !== TARGET) { bd = d; best = i; } });
+          return best;
+        };
+        canvas.addEventListener('pointermove', e => {
+          if (e.pointerType === 'touch') return;
+          const r = canvas.getBoundingClientRect();
+          yawTo = -.42 + ((e.clientX - r.left) / r.width - .5) * .5;
+          hover = at(e); canvas.style.cursor = hover > 0 ? 'pointer' : ''; if (paused) kick();
         });
-        frame.addEventListener('pointerleave', () => { frame.style.setProperty('--ry', '0deg'); frame.style.setProperty('--rx', '0deg'); });
-      }
+        canvas.addEventListener('pointerleave', () => { yawTo = -.42; hover = -1; if (paused) kick(); });
+        canvas.addEventListener('click', e => { const i = at(e); if (i > 0) { status.setAttribute('aria-live', 'polite'); patch(i); } });
+        // while someone is on the panel the story waits for them
+        stage.addEventListener('pointerenter', e => { hold = e.pointerType !== 'touch'; });
+        stage.addEventListener('pointerleave', () => { hold = stage.contains(document.activeElement) && document.activeElement.matches(':focus-visible'); });
+        stage.addEventListener('focusin', e => { if (e.target.matches(':focus-visible')) hold = true; });
+        stage.addEventListener('focusout', () => { hold = false; });
+        act.addEventListener('click', () => {
+          status.setAttribute('aria-live', 'polite');
+          if (phase === 'deploy' || phase === 'safe') reset(); else patch(suggestion());
+        });
+        pauseBtn.addEventListener('click', () => {
+          paused = !paused; pauseBtn.textContent = paused ? 'Play' : 'Pause'; pauseBtn.setAttribute('aria-label', (paused ? 'Play' : 'Pause') + ' the animation'); kick();
+        });
+        if (reduceMotion) pauseBtn.hidden = true;
+        window.addEventListener('resize', resize);
+        document.addEventListener('visibilitychange', kick);
+        new IntersectionObserver(en => { inView = en[0].isIntersecting; if (inView) kick(); }).observe(canvas);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(kick);
+        solve(); enter('attack'); resize();
+      })();
 
       // SPOTLIGHT that follows the pointer on cards
       if (finePointer) document.addEventListener('pointermove', e => {
@@ -5030,30 +5089,6 @@
         el.style.setProperty('--mx', e.clientX - r.left + 'px');
         el.style.setProperty('--my', e.clientY - r.top + 'px');
       }, { passive: true });
-
-      // TYPED TEXT
-      const phrases = [
-        'Security Twin Researcher @ UniPi & KAUST',
-        'Quantum ML & Post-Quantum Security',
-        'Digital Twins for 6G & Edge AI',
-        'PhD Candidate in Artificial Intelligence',
-        'AI-enabled Cybersecurity Engineer'
-      ];
-      const typed = document.getElementById('typed-text');
-      if (!reduceMotion) {
-        let pi = 0, ci = phrases[0].length, del = true;
-        (function type() {
-          const phrase = phrases[pi];
-          if (!del) {
-            typed.textContent = phrase.slice(0, ++ci);
-            if (ci === phrase.length) { del = true; setTimeout(type, 2200); return }
-          } else {
-            typed.textContent = phrase.slice(0, --ci);
-            if (ci === 0) { del = false; pi = (pi + 1) % phrases.length; setTimeout(type, 400); return }
-          }
-          setTimeout(type, del ? 35 : 60);
-        })();
-      }
 
       // STATEMENT — split into words that light up as the paragraph scrolls through the viewport
       const words = [];
@@ -5164,7 +5199,7 @@
       // PUBLICATIONS: filter · search · sort · show more
       const list = document.getElementById('pub-list');
       if (list) {
-        const LIMIT = small ? 6 : 10;
+        const LIMIT = small ? 5 : 8;
         const cards = Array.from(list.querySelectorAll('.pub-card'));
         const search = document.getElementById('pub-search');
         const sort = document.getElementById('pub-sort');
@@ -5220,12 +5255,24 @@
         menu.classList.toggle('open', open);
         menu.setAttribute('aria-hidden', !open);
         burger.setAttribute('aria-expanded', open);
+        // the page behind the open menu neither scrolls nor takes focus
+        document.documentElement.style.overflow = open ? 'hidden' : '';
+        document.querySelectorAll('main, body > nav, footer, #dock').forEach(el => { el.inert = open; });
         if (open) menu.querySelector('a').focus(); else burger.focus({ preventScroll: true });
       }
       burger.addEventListener('click', () => setMenu(true));
       document.getElementById('mobile-close').addEventListener('click', () => setMenu(false));
       menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
       document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('open')) setMenu(false) });
+
+      // COPY EMAIL
+      const copyBtn = document.getElementById('copy-email');
+      if (copyBtn && navigator.clipboard) {
+        copyBtn.hidden = false;
+        copyBtn.addEventListener('click', () => navigator.clipboard.writeText('vincesammartino@gmail.com')
+          .then(() => { copyBtn.textContent = 'Copied'; setTimeout(() => { copyBtn.textContent = 'Copy address'; }, 2000); })
+          .catch(() => { copyBtn.textContent = 'Copy failed'; }));
+      }
 
       // NAV: active section link
       const navLinks = new Map(Array.from(document.querySelectorAll('.nav-links a')).map(a => [a.getAttribute('href').slice(1), a]));

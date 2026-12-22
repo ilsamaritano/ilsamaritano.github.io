@@ -13,7 +13,7 @@
 
 ## Overview
 
-Static single-page academic portfolio deployed via **GitHub Pages**, aggregating bibliometric indicators, research activities, institutional affiliations, and technical competencies into a single responsive interface. The visual design is a dark, product-launch style page: oversized Space Grotesk headlines with a lime-to-violet gradient, bento card grids, a scroll-driven research statement and an interactive hero canvas.
+Static single-page academic portfolio deployed via **GitHub Pages**, aggregating bibliometric indicators, research activities, institutional affiliations, and technical competencies into a single responsive interface. The visual design is a dark, product-launch style page: oversized Space Grotesk headlines with serif-italic key phrases in a blue-to-violet gradient, a scroll-driven research statement and a hero in which visitors defend a small network on its Security Twin.
 
 The implementation is intentionally dependency-free at the deployment level — no build pipeline, no module bundler, no framework runtime — constituting a single self-contained `index.html` document with embedded CSS and vanilla JavaScript.
 
@@ -48,8 +48,8 @@ ilsamaritano.github.io/
 ├── assets/
 │   ├── site.css        # shared stylesheet of the subpages (the homepage keeps its CSS inline)
 │   ├── photo.jpg       # 800×800 optimised portrait (JSON-LD image, fallback)
-│   ├── photo-800.webp  # hero portrait, desktop (served via <picture>)
-│   ├── photo-400.webp  # hero portrait, mobile
+│   ├── photo-800.webp  # About portrait (served via <picture>)
+│   ├── photo-400.webp  # About portrait on small screens, hero avatar
 │   └── og-cover.jpg    # 1200×630 social preview card (Open Graph / X)
 ├── foto_forum_ict.jpg  # Original full-resolution portrait (fallback)
 ├── robots.txt          # Crawler directives (search engines + AI agents)
@@ -83,7 +83,7 @@ The site is a **static HTML5 document** with no external JavaScript dependencies
 
 **CSS Custom Properties** provide a centralised design-token system (`--accent`, `--violet`, `--bg`, `--surface`, `--line`, etc.). Motion effects — scroll reveals, keyword marquee, scroll progress bar, pointer spotlight on cards — are implemented via CSS transitions and `@keyframes` and are disabled under `prefers-reduced-motion`.
 
-**Vanilla JavaScript** governs behaviours requiring dynamic state: the hero node-graph canvas that reacts to the pointer (paused off-screen and in background tabs), typed-text hero, the research statement whose words light up on scroll, `IntersectionObserver` scroll reveals, animated Scholar metrics and chart, active-section navigation, collapsible long lists, and the publications explorer (type filter, full-text search, sort by year or citations, first 10 shown with "Show all").
+**Vanilla JavaScript** governs behaviours requiring dynamic state: the hero Security Twin (paused off-screen, in background tabs and with its Pause button), the research statement whose words light up on scroll, `IntersectionObserver` scroll reveals, animated Scholar metrics and chart, active-section navigation, collapsible long lists, and the publications explorer (type filter, full-text search, sort by year or citations, first 8 shown with "Show all").
 
 **Progressive enhancement.** All content is present in the static HTML; reveal animations are gated behind an `html.js` class so the page is fully readable without JavaScript.
 
@@ -91,11 +91,11 @@ The site is a **static HTML5 document** with no external JavaScript dependencies
 
 | Component | Implementation Detail |
 |---|---|
-| Hero canvas | HTML5 Canvas 2D — 80-node proximity graph (34 on small screens) that links to the pointer; skipped under reduced motion, paused off-screen and when the tab is hidden |
+| Hero Security Twin | HTML5 Canvas 2D — two layers in a hand-written projection: production below, its twin above. The attacker takes the cheapest path on the twin; clicking a host (or the button) patches it, and a defence that leaves no path is pushed down to production. Plays by itself when left alone; under reduced motion it stays still but works |
 | Scholar impact panel | Citations / h-index / i10-index / publications counters, citations-per-year bar chart (with screen-reader table), and top-cited works |
 | Research bento | The research lines as a card grid, linking into the publications and the lab |
 | Research lab | Three interactive toy models (Security Twin, UAV swarm, NotLine) in a console panel |
-| Publications explorer | Type filter with counts, multi-term search over title/venue/authors, sort by newest or most cited, first 10 results with "Show all", live result count (`aria-live`) |
+| Publications explorer | Type filter with counts, multi-term search over title/venue/authors, sort by newest or most cited, one row per paper, first 8 results (5 on phones) with "Show all", live result count (`aria-live`) |
 | Collapsible lists | Timeline, reviewed journals and theses show their first entries with a "Show more" button; all content stays in the static HTML |
 | Theses | Supervised theses with EN/IT language toggle (persisted in `localStorage`) |
 | FAQ | Six short, quotable answers in native `<details>` elements (fully in the HTML), mirrored by a `FAQPage` JSON-LD block; no volatile figures, so the daily sync never has to touch it |

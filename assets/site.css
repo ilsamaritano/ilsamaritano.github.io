@@ -3,7 +3,7 @@
 :root {
   --bg: #05070b; --surface: rgba(255, 255, 255, .025); --surface-2: rgba(255, 255, 255, .05);
   --line: rgba(255, 255, 255, .075); --line-2: rgba(255, 255, 255, .14);
-  --text: #eef0f4; --muted: #8e95a5; --dim: #5b6274;
+  --text: #eef0f4; --muted: #a0a7b6; --dim: #828a9b;
   --accent: #2997ff; --accent-soft: rgba(41, 151, 255, .1); --accent-line: rgba(41, 151, 255, .32);
   --violet: #8b6cff; --violet-soft: rgba(139, 108, 255, .14); --ink: #05070b;
   --grad: linear-gradient(100deg, #5ee7ff 0%, var(--accent) 45%, var(--violet) 100%);
