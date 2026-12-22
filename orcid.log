@@ -1,11 +1,13 @@
-ORCID 0009-0002-4632-1179 — 42 work groups, 45 review journals, 121 reviews
+ORCID 0009-0002-4632-1179 — 42 work groups, 45 review journals, 124 reviews
 
-Peer review: site total 120 → ORCID total 121
-  2504-446X  5 → 6   Drones
+Peer review: site total 121 → ORCID total 124
+  0167-4048  4 → 5   Computers & Security
+  1573-7705  1 → 2   Journal of Network and Systems Management
+  2079-9292  2 → 3   Electronics
 
 Identifier links to add: 0
 
 ON THE SITE BUT NOT ON ORCID (5): pub-10, pub-14, pub-15, pub-35, pub-9
   (fine for preprints ORCID doesn't list; otherwise add them to ORCID)
 
-applied: llms.txt peer-review figures; readme.md peer-review figures; build-profile.ps1 peer-review table; index.html peer review → 121 reviews / 45 journals; sync date → 2026-12-21
+applied: llms.txt peer-review figures; readme.md peer-review figures; build-profile.ps1 peer-review table; index.html peer review → 124 reviews / 45 journals; sync date → 2026-12-22

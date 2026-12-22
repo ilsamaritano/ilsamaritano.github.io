@@ -8,10 +8,10 @@
 > cyber-physical systems resilience, quantum machine learning and post-quantum security,
 > 6G far-edge digital twins, UAV swarm security with TinyML and Edge AI,
 > security of LLM-driven multi-agent systems, NLP.
-> 43 publications listed here; the 42 indexed by Google Scholar (21 December 2026) are cited
-> 285 times · h-index 11 · i10-index 12.
+> 43 publications listed here; the 42 indexed by Google Scholar (22 December 2026) are cited
+> 286 times · h-index 11 · i10-index 12.
 > Citations per year: 3 (2024) · 20 (2025) · 262 (2026, year to date).
-> Peer reviewer for 45 international journals (121 reviews recorded on ORCID, 2026), including
+> Peer reviewer for 45 international journals (124 reviews recorded on ORCID, 2026), including
 > IEEE Transactions on Neural Networks and Learning Systems, ACM Computing Surveys, Scientific Reports,
 > Computers & Security and Future Generation Computer Systems.
 > Scopus Author ID: 59166600100 · SciProfiles: 3668849
@@ -20,7 +20,7 @@
 > Email: vincesammartino@gmail.com (institutional: vincenzo.sammartino@phd.unipi.it)
 > Personal site: https://ilsamaritano.github.io
 > Institutional profile (University of Pisa): https://people.unipi.it/vincenzo_sammartino/
-> Last updated: 2026-12-21. All bibliometric figures below carry this observation date;
+> Last updated: 2026-12-22. All bibliometric figures below carry this observation date;
 > when quoting them, state both the source (Google Scholar) and the date.
 
 ---
@@ -71,7 +71,7 @@
   (docente formatore) for Casa di Cura San Rossore in Pisa, through the training agency SOCIP, on the
   NIS2 Directive (EU 2022/2555, Italian D.Lgs. 138/2024), the GDPR (EU 2016/679) and health-data
   protection, cyber risk management, incident handling and security awareness for healthcare staff.
-- **Peer review?** 121 reviews for 45 journals in 2026, recorded on ORCID.
+- **Peer review?** 124 reviews for 45 journals in 2026, recorded on ORCID.
 - **Contact?** vincesammartino@gmail.com — open to research collaborations, visiting positions and
   industry partnerships in AI, cybersecurity and digital twin architectures.
 
@@ -90,10 +90,10 @@
   "orcid": "0009-0002-4632-1179",
   "scopusAuthorId": "59166600100",
   "sciProfilesId": "3668849",
-  "peerReview": { "reviews": 121, "journals": 45, "year": 2026, "source": "https://orcid.org/0009-0002-4632-1179" },
+  "peerReview": { "reviews": 124, "journals": 45, "year": 2026, "source": "https://orcid.org/0009-0002-4632-1179" },
   "googleScholar": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
   "metrics": {
-    "citations": 285, "hIndex": 11, "i10Index": 12, "worksIndexedByScholar": 42, "publicationsListed": 43, "asOf": "2026-12-21",
+    "citations": 286, "hIndex": 11, "i10Index": 12, "worksIndexedByScholar": 42, "publicationsListed": 43, "asOf": "2026-12-22",
     "citationsByYear": { "2024": 3, "2025": 20, "2026": 262 },
     "source": "Google Scholar"
   },
@@ -125,10 +125,10 @@
 ---
 
 <!-- PUBS:START -->
-## Publications (43 listed; the 42 indexed by Google Scholar are cited 285 times, h-index 11, i10-index 12 — 2026-12-21)
+## Publications (43 listed; the 42 indexed by Google Scholar are cited 286 times, h-index 11, i10-index 12 — 2026-12-22)
 
 Entries are grouped by year, then by citation count (descending). Each entry carries its output
-type and its Google Scholar citation count as of 2026-12-21. Canonical ids (`pub-N`) match
+type and its Google Scholar citation count as of 2026-12-22. Canonical ids (`pub-N`) match
 profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 
 ### 2026
@@ -180,6 +180,11 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
   *arXiv preprint arXiv:2606.06968*, 2026. [Preprint · 5 citations]
   arXiv: https://arxiv.org/abs/2606.06968
 
+- **Hybrid Quantum Graph Neural Networks for Robust Botnet Detection in Modern IoT Ecosystems**
+  V. Sammartino
+  *Future Generation Computer Systems · Elsevier*, 2026. [Journal · 5 citations]
+  DOI: https://doi.org/10.1016/j.future.2026.108650
+
 - **Quantifying Cyber Robustness and Financial Risk via Security Twins**
   F. Baiardi, V. Sammartino
   *SSRN preprint 6890389*, 2026. [Preprint · 5 citations]
@@ -189,11 +194,6 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
   V. Sammartino
   *arXiv preprint arXiv:2606.05387*, 2026. [Preprint · 4 citations]
   arXiv: https://arxiv.org/abs/2606.05387
-
-- **Hybrid Quantum Graph Neural Networks for Robust Botnet Detection in Modern IoT Ecosystems**
-  V. Sammartino
-  *Future Generation Computer Systems · Elsevier*, 2026. [Journal · 4 citations]
-  DOI: https://doi.org/10.1016/j.future.2026.108650
 
 - **Model-Driven Security Analysis of SD-Access Fabrics Using Digital Twins: A Probabilistic Framework in Software-Defined Campus and Cyber-Physical Networks**
   V. Sammartino, M. Schneider
@@ -373,7 +373,7 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 
 ---
 
-## Peer Review (121 reviews for 45 journals, all 2026 — recorded on ORCID)
+## Peer Review (124 reviews for 45 journals, all 2026 — recorded on ORCID)
 
 | Journal | Publisher | ISSN | Reviews |
 |---|---|---|---|
@@ -384,7 +384,7 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 | International Journal of Information Security | Springer Nature | 1615-5270 | 6 |
 | Big Data Mining and Analytics | Tsinghua University Press | 2097-406X | 3 |
 | ACM Computing Surveys | ACM | 1557-7341 | 1 |
-| Computers & Security | Elsevier | 0167-4048 | 4 |
+| Computers & Security | Elsevier | 0167-4048 | 5 |
 | Future Generation Computer Systems | Elsevier | 0167-739X | 1 |
 | Computer Communications | Elsevier | 0140-3664 | 1 |
 | Journal of Computer Security | SAGE Publications | 1875-8924 | 1 |
@@ -400,7 +400,7 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 | Journal of Computer Networks and Communications | Wiley | 2090-7141 | 1 |
 | Risk Analysis | Wiley | 0272-4332 | 1 |
 | Simulation Modelling Practice and Theory | Elsevier | 1569-190X | 2 |
-| Electronics | MDPI | 2079-9292 | 2 |
+| Electronics | MDPI | 2079-9292 | 3 |
 | Journal of Cyber Security | Tech Science Press | 2579-0064 | 4 |
 | Frontiers in Computer Science | Frontiers Media | 2624-9898 | 1 |
 | Discover Internet of Things | Springer Nature | 2730-7239 | 1 |
@@ -414,7 +414,7 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 | Computer Modeling in Engineering & Sciences | Tech Science Press | 1526-1492 | 1 |
 | Discover Applied Sciences | Springer Nature | 3004-9261 | 1 |
 | Knowledge-Based Systems | Elsevier | 0950-7051 | 4 |
-| Journal of Network and Systems Management | Springer Nature | 1573-7705 | 1 |
+| Journal of Network and Systems Management | Springer Nature | 1573-7705 | 2 |
 | Information Processing & Management | Elsevier | 0306-4573 | 2 |
 | Informatics in Medicine Unlocked | Elsevier | 2352-9148 | 1 |
 | Drones | MDPI | 2504-446X | 6 |

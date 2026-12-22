@@ -1,27 +1,8 @@
-Scholar 2026-12-21 — 285 citations · h-index 11 · i10-index 12 · 44 indexed works
+Scholar 2026-12-22 — 286 citations · h-index 11 · i10-index 12 · 44 indexed works
 indexed works: 44 Scholar records → 42 distinct works
 
-Per-publication citation changes: 20
-  pub-19    20 → 21  AI-Enabled Cybersecurity Using Synthetic Data
-  pub-1     19 → 20  Anticipating Disasters through a Security Twin
-  pub-20    18 → 20  A Framework for Proactive Cyber-Resilience: Non-Intrusive Mo
-  pub-2     18 → 19  Simulation-Powered Cybersecurity: Real-Time Risk Assessment 
-  pub-21    18 → 19  A Security Twin to Defeat Intrusions in Cyber Physical Syste
-  pub-23    17 → 18  A Quantitative Framework for the Validation of Twin-Based Cy
-  pub-22    15 → 16  NotLine: A Non-Intrusive Automated Platform to Build a Digit
-  pub-4     13 → 14  Quantifying the Impact of CVSS Score Ordering on Attack Path
-  pub-3     13 → 14  From Digital Twins to AI Agents: A Synthetic Data Paradigm f
-  pub-5     11 → 12  Evaluating Adversary Strategies Through a Security Twin
-  pub-24    11 → 12  Graph-Based Cyber Defence Using a Security Twin
-  pub-6      6 → 7   Quantifying Resilience of Cyber-Physical Systems to Zero-Day
-  pub-8      4 → 5   DOS Classification, and Virtual Machine Detection via Passiv
-  pub-9      4 → 5   HAVE: Host Active Verification Engine for Closing the Contex
-  pub-15     4 → 5   Quantifying Cyber Robustness and Financial Risk via Security
-  pub-11     3 → 4   Model-Driven Security Analysis of SD-Access Fabrics Using Di
-  pub-35     3 → 4   Discovering When a Security Twin Cheats: An Equivalence Theo
-  pub-38     2 → 3   TWIN-IDS: Twin-driven IDS Placement for Cost-aware Detection
-  pub-18     2 → 3   Adversarial Reliability: From Design to Deployment and Beyon
-  pub-34     2 → 3   D3F: A Framework to Minimize the Impact of Intrusions
+Per-publication citation changes: 1
+  pub-12     4 → 5   Hybrid Quantum Graph Neural Networks for Robust Botnet Detec
 
 updated: index.html, llms.txt, readme.md, sitemap.xml, tools/build-profile.ps1
-now run:  pwsh tools/build-profile.ps1 -AsOf 2026-12-21 && python tools/build-llms-pubs.py && python tools/validate.py
+now run:  pwsh tools/build-profile.ps1 -AsOf 2026-12-22 && python tools/build-llms-pubs.py && python tools/validate.py
