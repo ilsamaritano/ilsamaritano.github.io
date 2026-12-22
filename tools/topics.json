@@ -1,0 +1,159 @@
+[
+  {
+    "slug": "security-twin",
+    "name": "Security Twin",
+    "kicker": "Research topic",
+    "title": "What is a Security Twin? Definition, method and results",
+    "h1": "What is a <span class=\"grad\">Security Twin?</span>",
+    "description": "A Security Twin is a digital twin enriched with vulnerabilities and attacks, so intrusions are simulated on the model and not on the live system. Definition, method, results, limits.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "defines": "A digital twin of an ICT, OT or cyber-physical infrastructure enriched with its current vulnerabilities and the attacks they enable, so that intrusions can be simulated and defences compared on the model instead of on the live system.",
+    "keywords": ["Security Twin", "security digital twin", "digital twin for cybersecurity", "adversary simulation", "attack path analysis", "intrusion graph", "Monte Carlo simulation", "passive network discovery", "cyber-physical systems"],
+    "answer": "A <strong>Security Twin</strong> is a digital twin of an ICT, OT or cyber-physical infrastructure enriched with its current vulnerabilities and the attacks they enable [pub-21]. Intrusions are simulated on the model, so defences can be compared without touching the live system [pub-23].",
+    "sections": [
+      {
+        "id": "how-it-works",
+        "h": "How does a Security Twin work?",
+        "list": [
+          "<strong>Build the twin by listening.</strong> The NotLine platform reconstructs the network from traffic it observes passively, filters and correlates the metadata, and keeps the resulting graph up to date [pub-22]. In a production environment it mapped most assets within 48 hours [pub-2].",
+          "<strong>Add vulnerabilities.</strong> The inventory is extended with known vulnerabilities and with the attacks each one enables [pub-21].",
+          "<strong>Model the attacker.</strong> Threat agents get a twin of their own, with a goal and a strategy such as Greedy Value, Max Probability, Stealth or Random [pub-5].",
+          "<strong>Simulate many intrusions.</strong> A Monte Carlo method runs independent simulations and merges them into an <em>intrusion graph</em>, which records how vulnerabilities are chained to reach a target [pub-23].",
+          "<strong>Ask what-if questions.</strong> Patches, segmentation, sensors or hypothetical zero-days are changed on the twin only, and the simulations are run again [pub-6]."
+        ]
+      },
+      {
+        "id": "comparison",
+        "h": "How does it differ from a digital twin, a scan or a penetration test?",
+        "table": {
+          "caption": "Security Twin compared with related approaches",
+          "head": ["Approach", "What it describes", "Runs on", "Typical question"],
+          "rows": [
+            ["Digital twin", "State and behaviour of the system", "The model", "How is the system working?"],
+            ["Vulnerability scan", "Known weaknesses, host by host", "The live system", "What is unpatched?"],
+            ["Penetration test", "The attack paths the testers tried", "Usually the live system", "Can someone get in?"],
+            ["Security Twin", "The distribution of possible intrusions and their likelihood", "The model", "Which defence lowers the risk most?"]
+          ]
+        }
+      },
+      {
+        "id": "results",
+        "h": "What have experiments shown?",
+        "list": [
+          "<strong>Position matters more than severity.</strong> A zero-day on an internal pivot point cuts the time to compromise by up to 88% compared with a perimeter breach. The centrality of the target predicts failure better than the severity of the vulnerability [pub-6].",
+          "<strong>Speed costs stealth.</strong> On the twin of a university network, aggressive attackers were up to 50% faster, while stealthy ones reached comparable success rates in high-security settings by avoiding detection [pub-5].",
+          "<strong>CVSS alone misjudges risk.</strong> Measuring exploitability on the host lowered the estimated probability of reaching the target by 38.2% where mitigations had been ignored, and raised it by 132.4% where logic flaws had been missed [pub-9].",
+          "<strong>Fewer sensors can be enough.</strong> TWIN-IDS reached 80% detection with 47–55% fewer sensors, and improved detection by 18–41 percentage points over random placement at equal budget [pub-38].",
+          "<strong>A small budget goes far when allocated jointly.</strong> With 5% of the total deployment cost, joint allocation raised the mean time to compromise by 3.9 times over an undefended baseline [pub-18].",
+          "<strong>Risk can be expressed in money.</strong> Cyber Value-at-Risk extends the financial statistic to intrusions. In an academic case study, zero-trust micro-segmentation doubled the attacker's time to goal [pub-15]."
+        ]
+      },
+      {
+        "id": "limits",
+        "h": "What are the limits?",
+        "list": [
+          "Passive discovery has a long tail: some components appear only after extended monitoring [pub-2].",
+          "The gains depend on an accurate model of the attack surface [pub-41].",
+          "A twin built at design time predicts the level of adversarial reliability well, but its specific placement decisions do not survive structural changes to the system [pub-43]."
+        ]
+      }
+    ],
+    "faq": [
+      {"q": "Does a Security Twin affect the production system?", "a": "No. The simulations run on the model. With NotLine, the model itself is built from passively observed traffic, without active scanning [pub-22]."},
+      {"q": "Can a Security Twin be built before the system exists?", "a": "Yes. It can be instantiated from architectural specifications. In experiments, design-time predictions matched post-deployment measurements within 8% [pub-42]."},
+      {"q": "Can it generate training data for AI?", "a": "Yes. The simulated intrusions are synthetic data that can train AI models when historical data is missing or out of date [pub-19]."},
+      {"q": "Which metrics does it produce?", "a": "Among others: mean time to compromise, cumulative breach probability and availability under attack [pub-43], intrusion success percentage [pub-6], and average loss and Cyber Value-at-Risk [pub-15]."}
+    ],
+    "more": ["pub-1", "pub-20", "pub-4", "pub-8", "pub-11", "pub-28", "pub-35"]
+  },
+  {
+    "slug": "llm-agent-security",
+    "name": "LLM agent security",
+    "kicker": "Research topic",
+    "title": "Security of LLM agents and multi-agent systems: threats and defences",
+    "h1": "Security of LLM agents and <span class=\"grad\">multi-agent systems.</span>",
+    "description": "Four threat families, five kinds of defence and what still fails: a summary of research on the security of LLM-driven agents and multi-agent systems, with sources.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "keywords": ["LLM agent security", "multi-agent systems security", "indirect prompt injection", "malicious tool use", "memory poisoning", "inter-agent infection", "LLM consensus", "hallucination"],
+    "answer": "LLM agents turn a manipulated prompt into a manipulated <strong>action</strong>: a leaked database, a fraudulent transaction, or a poisoned message passed on to other agents. A survey of work from 2023 to early 2026 finds that no defence based on prompts alone withstands adaptive attackers. Security has to come from limiting what the system around the model is allowed to do [pub-36].",
+    "sections": [
+      {
+        "id": "threats",
+        "h": "What are the main threats to LLM agents?",
+        "p": ["The survey consolidates 44 attack papers into four families, classified by entry point, propagation path and target asset [pub-36]:"],
+        "list": [
+          "<strong>Indirect prompt injection:</strong> instructions hidden in content the agent reads.",
+          "<strong>Malicious tool use:</strong> the agent's own tools are turned against the user or the system.",
+          "<strong>Inter-agent infection:</strong> a compromised agent spreads the attack to its peers.",
+          "<strong>Memory poisoning:</strong> false or hostile content persists in what the agent remembers."
+        ]
+      },
+      {
+        "id": "defences",
+        "h": "Which defences exist, and what is missing?",
+        "p": [
+          "Defences fall into five categories: detection, structural separation, execution isolation, information-flow control and alignment-side hardening [pub-36].",
+          "The least defended part is propagation between agents. Almost no deployed framework enforces trust boundaries between cooperating agents [pub-36]."
+        ]
+      },
+      {
+        "id": "consensus",
+        "h": "If many LLM agents agree, are they right?",
+        "p": [
+          "Not necessarily. The RHEON framework studied populations of interacting agents across 432 configurations and 4.7 million responses. Agreement correlates with factual convergence, but never strongly enough for unanimity to certify that an answer is correct [pub-39].",
+          "The temperature that minimises hallucination depends on how the agents are connected, so the common near-greedy setting is not automatically the safest [pub-39]."
+        ]
+      }
+    ],
+    "faq": [
+      {"q": "Why is prompt injection worse in agents than in chatbots?", "a": "The vulnerability is the same, but the blast radius is not. A chatbot produces a bad sentence, while an agent with tools can act on the injected instruction [pub-36]."},
+      {"q": "Is a stronger system prompt enough?", "a": "No. Purely prompt-level defences do not withstand adaptive attackers. What the agent is permitted to do has to be constrained [pub-36]."},
+      {"q": "Is there a dataset on consensus among LLM agents?", "a": "Yes. Eraclitus-4.7M is a tagged corpus of 4.7 million responses produced while studying how populations of agents converge [pub-39]."}
+    ],
+    "more": ["pub-3", "pub-19"]
+  },
+  {
+    "slug": "quantum-machine-learning-security",
+    "name": "Quantum machine learning for security",
+    "kicker": "Research topic",
+    "title": "Quantum machine learning for security: encodings, authentication, post-quantum 6G",
+    "h1": "Quantum machine learning <span class=\"grad\">for security.</span>",
+    "description": "Which quantum encoding to choose on today's devices, how a hybrid quantum network authenticates satellites, and post-quantum keys for 6G edge twins. Results and sources.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "keywords": ["quantum machine learning", "quantum feature encoding", "variational quantum circuit", "physical-layer authentication", "SAR satellites", "post-quantum cryptography", "CSIDH", "6G", "NISQ"],
+    "answer": "Quantum machine learning can support security in <strong>hybrid</strong> form, with a quantum circuit working alongside a classical network. QUASAR, a hybrid model for authenticating radar satellites from their signals, needed only 10% of the training data to match its classical baselines [pub-17].",
+    "sections": [
+      {
+        "id": "encoding",
+        "h": "Which quantum feature encoding should you use?",
+        "p": [
+          "At gate-error rates of about 10⁻³ and above, shallow angle-based encodings consistently outperform amplitude encoding in practice, even though amplitude encoding uses exponentially fewer qubits. Below that rate, amplitude encoding becomes viable [pub-13].",
+          "The result comes from a systematic review of 66 primary works from 2017 to 2026. It compares basis, angle, dense-angle, amplitude, data re-uploading and IQP encodings by cost, expressivity and robustness, and maps feature dimension, qubit budget, error rate and task type to a recommendation [pub-13]."
+        ]
+      },
+      {
+        "id": "authentication",
+        "h": "Can a quantum-classical network authenticate satellites?",
+        "p": ["QUASAR combines a convolutional encoder of the signal's spectrogram with a variational quantum circuit, for X-band SAR satellites (8–12 GHz). It rejected spoofed transmissions in three scenarios [pub-17]:"],
+        "table": {
+          "caption": "Spoofed transmissions rejected by QUASAR",
+          "head": ["Attack", "Rejected"],
+          "rows": [["Replay", "89.7%"], ["Crafted-IQ injection", "94.1%"], ["Space-borne spoofing", "81.3%"]]
+        }
+      },
+      {
+        "id": "post-quantum",
+        "h": "What about post-quantum security at the 6G edge?",
+        "p": ["Q-FE embeds CSIDH-512 key material, 64 bytes or less, directly in MAC-layer control frames, so packets are not fragmented. In simulation it reduced MAC-layer overhead by 62% compared with ML-KEM/Kyber-1024 and kept P99.9 latency at 0.78 ms [pub-14]."]
+      }
+    ],
+    "faq": [
+      {"q": "What limits quantum machine learning on current hardware?", "a": "Encoding classical data into quantum states is the primary performance bottleneck on noisy intermediate-scale quantum devices [pub-13]."},
+      {"q": "Were these systems tested on quantum hardware?", "a": "The abstracts summarised here do not say so. The Q-FE figures come from simulations with NS-3 and PySyft [pub-14]. Check each paper's experimental section before relying on hardware claims."}
+    ],
+    "more": ["pub-12", "pub-7", "pub-10"]
+  }
+]

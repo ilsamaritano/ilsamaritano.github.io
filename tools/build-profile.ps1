@@ -74,7 +74,14 @@ $profile = [ordered]@{
     alternatives = @(
       [ordered]@{ format = "text/plain"; description = "llms.txt summary (llmstxt.org convention)"; url = "https://ilsamaritano.github.io/llms.txt" },
       [ordered]@{ format = "application/ld+json"; description = "schema.org Person / ProfilePage / ItemList of ScholarlyArticle, embedded in the homepage"; url = "https://ilsamaritano.github.io/" },
+      [ordered]@{ format = "text/plain"; description = "every publication with its abstract, in one file"; url = "https://ilsamaritano.github.io/llms-full.txt" },
+      [ordered]@{ format = "application/x-bibtex"; description = "every publication as BibTeX"; url = "https://ilsamaritano.github.io/publications.bib" },
       [ordered]@{ format = "application/xml"; description = "sitemap"; url = "https://ilsamaritano.github.io/sitemap.xml" }
+    )
+    topicOverviews = @(
+      [ordered]@{ topic = "Security Twin"; url = "https://ilsamaritano.github.io/research/security-twin/" },
+      [ordered]@{ topic = "Security of LLM agents and multi-agent systems"; url = "https://ilsamaritano.github.io/research/llm-agent-security/" },
+      [ordered]@{ topic = "Quantum machine learning for security"; url = "https://ilsamaritano.github.io/research/quantum-machine-learning-security/" }
     )
     authoritativeSources = @(
       "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
@@ -92,7 +99,7 @@ $profile = [ordered]@{
     email       = "vincesammartino@gmail.com"
     emailInstitutional = "vincenzo.sammartino@phd.unipi.it"
     website     = "https://ilsamaritano.github.io/"
-    locations   = @("Pisa, Italy", "Thuwal, Saudi Arabia")
+    locations   = @("Pisa, Italy")
     languages   = @("Italian (native)", "English")
     image       = "https://ilsamaritano.github.io/assets/photo.jpg"
   }
@@ -141,13 +148,13 @@ $profile = [ordered]@{
     [ordered]@{ name = "Roberto Di Pietro"; role = "KAUST host supervisor"; organization = "KAUST" }
   )
   researchThemes = @(
-    [ordered]@{ name = "Security Twin"; description = "Non-intrusive digital twin architectures for real-time cyber threat simulation, what-if analysis, attack-path reasoning and proactive defence in cyber-physical systems (NotLine, HAVE, D3F)."; keyPublications = @("pub-1", "pub-9", "pub-22", "pub-35", "pub-38") },
+    [ordered]@{ name = "Security Twin"; description = "Non-intrusive digital twin architectures for real-time cyber threat simulation, what-if analysis, attack-path reasoning and proactive defence in cyber-physical systems (NotLine, HAVE, TWIN-IDS)."; keyPublications = @("pub-1", "pub-9", "pub-22", "pub-35", "pub-38") },
     [ordered]@{ name = "Quantum ML & post-quantum security"; description = "Hybrid quantum graph neural networks, quantum feature encoding, quantum-classical physical-layer authentication (QUASAR) and CSIDH-based post-quantum cryptography for industrial IoT."; keyPublications = @("pub-12", "pub-13", "pub-14", "pub-17") },
     [ordered]@{ name = "6G & far-edge digital twins"; description = "Semantic-aware digital twin synchronisation and quantum-native far-edge architectures with asynchronous federated learning."; keyPublications = @("pub-10", "pub-14") },
     [ordered]@{ name = "UAV swarm security"; description = "Byzantine-resilient anomaly detection with TinyML and Edge AI for decentralised drone swarms (ResilientGuard, KAUST), and acoustic counter-UAV perimeter intrusion detection with drone-mounted microphones."; keyPublications = @("pub-37") },
     [ordered]@{ name = "LLM & AI-agent security"; description = "Security threats and defences in LLM-driven agentic and multi-agent systems — prompt injection, tool misuse, inter-agent trust, privilege escalation — surveyed in Knowledge-Based Systems (Elsevier, 2026), and the use of LLMs plus synthetic data for next-generation cyber defence."; keyPublications = @("pub-36", "pub-3", "pub-19") },
     [ordered]@{ name = "Synthetic data for cybersecurity"; description = "Synthetic dataset generation for robust intrusion detection and autonomous defence."; keyPublications = @("pub-19", "pub-3") },
-    [ordered]@{ name = "Least privilege in databases"; description = "Schema-level decomposition enforcing fine-grained access control in healthcare and enterprise systems."; keyPublications = @("pub-30", "pub-31", "pub-32") },
+    [ordered]@{ name = "Least privilege in databases"; description = "Schema-level decomposition enforcing fine-grained access control in healthcare and enterprise systems."; keyPublications = @("pub-30", "pub-31", "pub-32", "pub-34") },
     [ordered]@{ name = "Natural language processing"; description = "Hate speech and stereotype detection, sentiment polarity classification and figurative language in Italian and multi-domain corpora."; keyPublications = @("pub-29", "pub-27", "pub-33") }
   )
   publications   = $pubs
@@ -209,7 +216,7 @@ $profile = [ordered]@{
   )
   projects       = @(
     [ordered]@{ name = "ResilientGuard"; host = "KAUST"; description = "Security framework for UAV swarms using TinyML and Edge AI with Byzantine-resilient distributed consensus and anomaly detection."; url = "https://ilsamaritano.github.io/#projects" },
-    [ordered]@{ name = "NotLine"; host = "University of Pisa"; description = "Non-intrusive automated platform that builds a digital twin of a network through passive discovery, for topology reconstruction and risk assessment."; url = "https://ilsamaritano.github.io/#projects" },
+    [ordered]@{ name = "NotLine"; host = "University of Pisa"; description = "Non-intrusive automated platform that builds a digital twin of a network through passive discovery, for topology reconstruction and risk assessment."; url = "https://ilsamaritano.github.io/notline/" },
     [ordered]@{ name = "SV WebStudio"; host = "Independent"; description = "Custom website development: showcase sites, e-commerce, restyling, performance and SEO."; url = "https://ilsamaritano.github.io/sv-webstudio/" }
   )
 }

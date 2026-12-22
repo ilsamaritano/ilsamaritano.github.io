@@ -236,9 +236,11 @@ def main():
     if 'dateModified": "%s"' % as_of not in html:
         bad('index.html dateModified is not "%s"' % as_of)
     sitemap = read("sitemap.xml")
-    for lastmod in set(re.findall(r"<lastmod>([\d-]+)</lastmod>", sitemap)):
-        if lastmod != as_of:
-            bad("sitemap.xml has <lastmod>%s</lastmod>, expected %s" % (lastmod, as_of))
+    # the files that carry the daily figures move with them; every other page keeps the date it last changed
+    dates = dict(re.findall(r"<loc>https://ilsamaritano\.github\.io/([^<]*)</loc>\s*<lastmod>([\d-]+)</lastmod>", sitemap))
+    for loc in ("", "llms.txt", "profile.json"):
+        if dates.get(loc) != as_of:
+            bad("sitemap.xml has <lastmod>%s</lastmod> for /%s, expected %s" % (dates.get(loc), loc, as_of))
     for loc in re.findall(r"<loc>https://ilsamaritano\.github\.io/([^<]*)</loc>", sitemap):
         if loc and not os.path.exists(os.path.join(ROOT, loc)):
             bad("sitemap.xml lists /%s, which does not exist in the repository" % loc)
@@ -280,6 +282,7 @@ def main():
     if os.path.isdir(pub_dir):
         subpages += sorted("publications/%s/index.html" % d for d in os.listdir(pub_dir)
                            if os.path.isfile(os.path.join(pub_dir, d, "index.html")))
+    subpages += ["research/%s/index.html" % t["slug"] for t in json.loads(read("tools/topics.json"))]
     for rel in subpages:
         if not os.path.exists(os.path.join(ROOT, rel)):
             bad("%s is missing" % rel)
@@ -295,7 +298,7 @@ def main():
             except ValueError as e:
                 bad("%s: JSON-LD block does not parse: %s" % (rel, e))
         check_refs(rel, text)
-        if rel.startswith("publications/") and rel != "publications/index.html":
+        if rel.startswith(("publications/", "research/")) and rel != "publications/index.html":
             url = "https://ilsamaritano.github.io/%s" % rel[:-len("index.html")]
             if "<loc>%s</loc>" % url not in sitemap:
                 bad("sitemap.xml does not list %s — run tools/build-pub-pages.py" % url)

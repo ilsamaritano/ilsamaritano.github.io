@@ -25,8 +25,20 @@
 
 ---
 
+## Topic overviews
+
+- [What is a Security Twin?](https://ilsamaritano.github.io/research/security-twin/): definition, method,
+  comparison with digital twins, scans and penetration tests, experimental results and limits.
+- [Security of LLM agents and multi-agent systems](https://ilsamaritano.github.io/research/llm-agent-security/):
+  threat families, defences, open gaps, and whether agreement between agents means correctness.
+- [Quantum machine learning for security](https://ilsamaritano.github.io/research/quantum-machine-learning-security/):
+  choosing a feature encoding, satellite authentication, post-quantum keys at the 6G edge.
+
 ## Machine-readable endpoints
 
+- [llms-full.txt](https://ilsamaritano.github.io/llms-full.txt): every publication with its reference,
+  links and public abstract, in one plain-text file.
+- [publications.bib](https://ilsamaritano.github.io/publications.bib): every publication as BibTeX.
 - [profile.json](https://ilsamaritano.github.io/profile.json): complete structured record —
   identity, persistent identifiers, metrics with observation date, all 43 publications
   (type, venue, year, citation count, author position, persistent links), research themes with
@@ -431,13 +443,13 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 
 ## Key Research Themes
 
-- **Security Twin**: Non-intrusive digital twin architectures for real-time cyber threat simulation, what-if analysis, attack-path analysis and proactive defence in cyber-physical systems (NotLine, HAVE, D3F).
+- **Security Twin**: Non-intrusive digital twin architectures for real-time cyber threat simulation, what-if analysis, attack-path analysis and proactive defence in cyber-physical systems (NotLine, HAVE, TWIN-IDS).
 - **Quantum ML & Post-Quantum Security**: Hybrid quantum graph neural networks, quantum feature encoding, quantum-classical physical-layer authentication (QUASAR), CSIDH-based PQC for industrial IoT.
 - **6G & Edge Digital Twins**: Semantic-aware digital twin synchronisation and far-edge architectures with asynchronous federated learning.
 - **UAV Swarm & Counter-UAV Security**: Byzantine-resilient anomaly detection via TinyML and Edge AI for decentralised drone swarms (ResilientGuard, KAUST), and acoustic detection of aerial perimeter intrusion using drone-mounted microphones (LNCS, Springer, 2026).
 - **LLM & AI-Agent Security**: Security threats and defences in LLM-driven agentic and multi-agent systems — prompt injection, tool misuse, inter-agent trust, privilege escalation — surveyed in Knowledge-Based Systems (Elsevier, 2026; preprint SSRN 7218206), and the use of large language models plus synthetic data for next-generation cyber defence (CRC Press chapter, IEEE PerCom 2025).
 - **Synthetic Data for Cybersecurity**: Synthetic dataset generation for robust intrusion detection and autonomous defence.
-- **Least Privilege in Databases**: Schema-level decomposition enforcing fine-grained access control in healthcare and enterprise systems.
+- **Least Privilege in Databases**: Schema-level decomposition enforcing fine-grained access control in healthcare and enterprise systems (D3F).
 - **NLP**: Hate speech detection, sentiment analysis and figurative language classification.
 
 ---

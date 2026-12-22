@@ -417,7 +417,9 @@ def sync_side_files(d, cards):
         touched.append("readme.md")
 
     t = before = read("sitemap.xml")
-    t = re.sub(r"<lastmod>[\d-]+</lastmod>", "<lastmod>%s</lastmod>" % as_of, t)
+    # only the files that carry the figures: a lastmod that moves every day on unchanged pages gets ignored
+    t = re.sub(r"(<loc>https://ilsamaritano\.github\.io/(?:llms\.txt|profile\.json)?</loc>\s*<lastmod>)[\d-]+",
+               lambda m: m.group(1) + as_of, t)
     if t != before:
         write("sitemap.xml", t)
         touched.append("sitemap.xml")

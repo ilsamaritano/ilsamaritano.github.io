@@ -8,7 +8,7 @@ name: IndexNow ping
 on:
   push:
     branches: [main]
-    paths: ['index.html', 'profile.json', 'llms.txt', 'sitemap.xml', 'it/**', 'publications/**']
+    paths: ['index.html', 'profile.json', 'llms.txt', 'sitemap.xml', 'it/**', 'publications/**', 'research/**', 'llms-full.txt']
   workflow_run:
     workflows: ['Sync profile (ORCID + Google Scholar)']
     types: [completed]

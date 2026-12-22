@@ -168,6 +168,32 @@ details.cite pre {
 .related .t { font-family: var(--display); font-weight: 600; letter-spacing: -.015em }
 .related .y { flex: none; font-family: var(--mono); font-size: .72rem; color: var(--dim) }
 
+.apa { color: var(--muted); font-size: .98rem; overflow-wrap: anywhere }
+
+/* ═════ topic page: written to be read, and quoted ═════ */
+.topic .answer { margin-top: 30px; font-size: clamp(1.18rem, 1.9vw, 1.4rem); line-height: 1.6; color: var(--text); max-width: 42em; text-wrap: pretty }
+.topic .byline { margin-top: 22px; color: var(--muted); font-size: .92rem }
+.topic .byline a { color: var(--text) }
+.topic-sec { margin-top: 72px }
+.topic-sec h2 { font-family: var(--display); font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 600; letter-spacing: -.035em; line-height: 1.15; text-wrap: balance }
+.topic-sec h3 { font-family: var(--display); font-size: 1.16rem; font-weight: 600; letter-spacing: -.015em; margin-top: 30px }
+.topic-sec p, .topic-sec li { color: #cfd4de; line-height: 1.7; max-width: 44em; text-wrap: pretty }
+.topic-sec p { margin-top: 16px }
+.topic-sec h3 + p { margin-top: 6px }
+.topic-sec > ul, .topic-sec > ol { margin-top: 20px; padding-left: 1.3em; display: grid; gap: 14px }
+.topic-sec li::marker { color: var(--accent) }
+.ref { font-size: .82em; color: var(--accent); text-decoration: none; white-space: nowrap }
+.ref:hover { text-decoration: underline }
+.refs li { font-size: .94rem; line-height: 1.6; overflow-wrap: anywhere; scroll-margin-top: 110px }
+.refs li:target { color: #fff }
+.refs a { color: var(--accent); text-underline-offset: 3px }
+.table-wrap { margin-top: 24px; overflow-x: auto }
+.table-wrap table { width: 100%; border-collapse: collapse; font-size: .96rem }
+.table-wrap caption { text-align: left; color: var(--muted); font-size: .88rem; padding-bottom: 10px }
+.table-wrap th, .table-wrap td { text-align: left; vertical-align: top; padding: 14px 18px 14px 0; border-bottom: 1px solid var(--line); min-width: 130px; color: #cfd4de }
+.table-wrap thead th { color: var(--muted); font-weight: 500 }
+.table-wrap tbody th { color: #fff; font-weight: 600 }
+
 /* ═════ publications index ═════ */
 .year-group { margin-top: 64px }
 .year-group h2 { font-family: var(--display); font-size: 2.4rem; letter-spacing: -.04em; font-weight: 600; color: var(--dim) }

@@ -19,9 +19,33 @@
         "url": "https://ilsamaritano.github.io/"
       },
       {
+        "format": "text/plain",
+        "description": "every publication with its abstract, in one file",
+        "url": "https://ilsamaritano.github.io/llms-full.txt"
+      },
+      {
+        "format": "application/x-bibtex",
+        "description": "every publication as BibTeX",
+        "url": "https://ilsamaritano.github.io/publications.bib"
+      },
+      {
         "format": "application/xml",
         "description": "sitemap",
         "url": "https://ilsamaritano.github.io/sitemap.xml"
+      }
+    ],
+    "topicOverviews": [
+      {
+        "topic": "Security Twin",
+        "url": "https://ilsamaritano.github.io/research/security-twin/"
+      },
+      {
+        "topic": "Security of LLM agents and multi-agent systems",
+        "url": "https://ilsamaritano.github.io/research/llm-agent-security/"
+      },
+      {
+        "topic": "Quantum machine learning for security",
+        "url": "https://ilsamaritano.github.io/research/quantum-machine-learning-security/"
       }
     ],
     "authoritativeSources": [
@@ -41,8 +65,7 @@
     "emailInstitutional": "vincenzo.sammartino@phd.unipi.it",
     "website": "https://ilsamaritano.github.io/",
     "locations": [
-      "Pisa, Italy",
-      "Thuwal, Saudi Arabia"
+      "Pisa, Italy"
     ],
     "languages": [
       "Italian (native)",
@@ -167,7 +190,7 @@
   "researchThemes": [
     {
       "name": "Security Twin",
-      "description": "Non-intrusive digital twin architectures for real-time cyber threat simulation, what-if analysis, attack-path reasoning and proactive defence in cyber-physical systems (NotLine, HAVE, D3F).",
+      "description": "Non-intrusive digital twin architectures for real-time cyber threat simulation, what-if analysis, attack-path reasoning and proactive defence in cyber-physical systems (NotLine, HAVE, TWIN-IDS).",
       "keyPublications": [
         "pub-1",
         "pub-9",
@@ -224,7 +247,8 @@
       "keyPublications": [
         "pub-30",
         "pub-31",
-        "pub-32"
+        "pub-32",
+        "pub-34"
       ]
     },
     {
@@ -1492,7 +1516,7 @@
       "name": "NotLine",
       "host": "University of Pisa",
       "description": "Non-intrusive automated platform that builds a digital twin of a network through passive discovery, for topology reconstruction and risk assessment.",
-      "url": "https://ilsamaritano.github.io/#projects"
+      "url": "https://ilsamaritano.github.io/notline/"
     },
     {
       "name": "SV WebStudio",
