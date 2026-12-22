@@ -283,6 +283,7 @@ def main():
         subpages += sorted("publications/%s/index.html" % d for d in os.listdir(pub_dir)
                            if os.path.isfile(os.path.join(pub_dir, d, "index.html")))
     subpages += ["research/%s/index.html" % t["slug"] for t in json.loads(read("tools/topics.json"))]
+    subpages += ["it/ricerca/%s/index.html" % t["slug"] for t in json.loads(read("tools/topics.it.json"))]
     for rel in subpages:
         if not os.path.exists(os.path.join(ROOT, rel)):
             bad("%s is missing" % rel)
@@ -298,7 +299,7 @@ def main():
             except ValueError as e:
                 bad("%s: JSON-LD block does not parse: %s" % (rel, e))
         check_refs(rel, text)
-        if rel.startswith(("publications/", "research/")) and rel != "publications/index.html":
+        if rel.startswith(("publications/", "research/", "it/ricerca/")) and rel != "publications/index.html":
             url = "https://ilsamaritano.github.io/%s" % rel[:-len("index.html")]
             if "<loc>%s</loc>" % url not in sitemap:
                 bad("sitemap.xml does not list %s — run tools/build-pub-pages.py" % url)

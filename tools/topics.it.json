@@ -1,0 +1,162 @@
+[
+  {
+    "translates": "security-twin",
+    "slug": "security-twin",
+    "name": "Security Twin",
+    "kicker": "Tema di ricerca",
+    "title": "Che cos'è un Security Twin? Definizione, metodo e risultati",
+    "h1": "Che cos'è un <span class=\"grad\">Security Twin?</span>",
+    "description": "Un Security Twin è un digital twin arricchito con vulnerabilità e attacchi: le intrusioni si simulano sul modello, non sul sistema reale. Definizione, metodo, risultati, limiti.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "defines": "Un digital twin di un'infrastruttura ICT, OT o cyber-fisica, arricchito con le vulnerabilità presenti e con gli attacchi che rendono possibili, così da simulare le intrusioni e confrontare le difese sul modello invece che sul sistema reale.",
+    "keywords": ["Security Twin", "gemello digitale per la sicurezza", "digital twin per la cybersecurity", "simulazione degli attaccanti", "analisi dei percorsi di attacco", "grafo delle intrusioni", "simulazione Monte Carlo", "scoperta passiva della rete", "sistemi cyber-fisici"],
+    "answer": "Un <strong>Security Twin</strong> è un digital twin (gemello digitale) di un'infrastruttura ICT, OT o cyber-fisica, arricchito con le vulnerabilità presenti e con gli attacchi che rendono possibili [pub-21]. Le intrusioni si simulano sul modello, quindi le difese si possono confrontare senza toccare il sistema reale [pub-23].",
+    "sections": [
+      {
+        "id": "come-funziona",
+        "h": "Come funziona un Security Twin?",
+        "list": [
+          "<strong>Si costruisce il gemello ascoltando.</strong> La piattaforma NotLine ricostruisce la rete dal traffico che osserva passivamente, filtra e correla i metadati e tiene aggiornato il grafo che ne risulta [pub-22]. In un ambiente di produzione ha mappato la maggior parte dei dispositivi entro 48 ore [pub-2].",
+          "<strong>Si aggiungono le vulnerabilità.</strong> L'inventario viene esteso con le vulnerabilità note e con gli attacchi che ciascuna rende possibili [pub-21].",
+          "<strong>Si modella l'attaccante.</strong> Anche chi attacca ha un proprio gemello, con un obiettivo e una strategia, per esempio Greedy Value, Max Probability, Stealth o Random [pub-5].",
+          "<strong>Si simulano molte intrusioni.</strong> Un metodo Monte Carlo esegue simulazioni indipendenti e le riunisce in un <em>grafo delle intrusioni</em>, che descrive come le vulnerabilità vengono concatenate per raggiungere un obiettivo [pub-23].",
+          "<strong>Si fanno domande what-if.</strong> Patch, segmentazione, sensori o ipotetici zero-day si cambiano solo sul gemello, poi si ripetono le simulazioni [pub-6]."
+        ]
+      },
+      {
+        "id": "confronto",
+        "h": "In cosa è diverso da un digital twin, una scansione o un penetration test?",
+        "table": {
+          "caption": "Il Security Twin a confronto con approcci vicini",
+          "head": ["Approccio", "Che cosa descrive", "Dove lavora", "Domanda tipica"],
+          "rows": [
+            ["Digital twin", "Stato e comportamento del sistema", "Sul modello", "Come sta funzionando il sistema?"],
+            ["Scansione delle vulnerabilità", "Le debolezze note, host per host", "Sul sistema reale", "Che cosa non è aggiornato?"],
+            ["Penetration test", "I percorsi di attacco provati dai tester", "Di solito sul sistema reale", "Qualcuno può entrare?"],
+            ["Security Twin", "La distribuzione delle intrusioni possibili e la loro probabilità", "Sul modello", "Quale difesa riduce di più il rischio?"]
+          ]
+        }
+      },
+      {
+        "id": "risultati",
+        "h": "Che cosa hanno mostrato gli esperimenti?",
+        "list": [
+          "<strong>La posizione conta più della gravità.</strong> Uno zero-day su un punto di snodo interno riduce il tempo di compromissione fino all'88% rispetto a una violazione del perimetro. La centralità del bersaglio predice il cedimento del sistema meglio della gravità della vulnerabilità [pub-6].",
+          "<strong>La velocità costa furtività.</strong> Sul gemello di una rete universitaria gli attaccanti aggressivi sono stati fino al 50% più veloci. Quelli furtivi hanno avuto tassi di successo comparabili negli ambienti ad alta sicurezza, perché sfuggono al rilevamento [pub-5].",
+          "<strong>Il solo CVSS stima male il rischio.</strong> Misurare sull'host quanto una vulnerabilità sia davvero sfruttabile ha abbassato del 38,2% la probabilità stimata di raggiungere il bersaglio dove le mitigazioni erano state ignorate, e l'ha alzata del 132,4% dove erano sfuggiti difetti logici [pub-9].",
+          "<strong>Possono bastare meno sensori.</strong> TWIN-IDS ha raggiunto l'80% di rilevamento con il 47–55% di sensori in meno e, a parità di budget, ha migliorato il rilevamento di 18–41 punti percentuali rispetto a un posizionamento casuale [pub-38].",
+          "<strong>Un budget piccolo rende molto, se distribuito in modo congiunto.</strong> Con il 5% del costo totale di realizzazione, l'allocazione congiunta ha aumentato di 3,9 volte il tempo medio di compromissione rispetto a un sistema senza difese [pub-18].",
+          "<strong>Il rischio si può esprimere in denaro.</strong> Il Cyber Value-at-Risk estende alle intrusioni la nota statistica finanziaria. In un caso di studio accademico, la micro-segmentazione zero-trust ha raddoppiato il tempo che serve all'attaccante per raggiungere l'obiettivo [pub-15]."
+        ]
+      },
+      {
+        "id": "limiti",
+        "h": "Quali sono i limiti?",
+        "list": [
+          "La scoperta passiva ha una coda lunga: alcuni componenti compaiono solo dopo un monitoraggio prolungato [pub-2].",
+          "I vantaggi dipendono da un modello accurato della superficie di attacco [pub-41].",
+          "Un gemello costruito in fase di progetto predice bene il livello di affidabilità contro gli attacchi, ma le sue scelte puntuali di posizionamento non reggono se la struttura del sistema cambia [pub-43]."
+        ]
+      }
+    ],
+    "faq": [
+      {"q": "Un Security Twin ha effetti sul sistema in produzione?", "a": "No. Le simulazioni girano sul modello. Con NotLine anche il modello si costruisce dal traffico osservato passivamente, senza scansioni attive [pub-22]."},
+      {"q": "Si può costruire prima che il sistema esista?", "a": "Sì. Si può ricavare dalle specifiche dell'architettura. Negli esperimenti le previsioni in fase di progetto si sono discostate al massimo dell'8% dalle misure fatte dopo la messa in opera [pub-42]."},
+      {"q": "Può generare dati per addestrare l'intelligenza artificiale?", "a": "Sì. Le intrusioni simulate sono dati sintetici con cui addestrare modelli di IA quando i dati storici mancano o sono superati [pub-19]."},
+      {"q": "Quali metriche produce?", "a": "Tra le altre: tempo medio di compromissione, probabilità cumulata di violazione e disponibilità sotto attacco [pub-43], percentuale di intrusioni riuscite [pub-6], perdita media e Cyber Value-at-Risk [pub-15]."}
+    ],
+    "more": ["pub-25", "pub-1", "pub-20", "pub-4", "pub-8", "pub-11", "pub-28", "pub-35"]
+  },
+  {
+    "translates": "llm-agent-security",
+    "slug": "sicurezza-agenti-llm",
+    "name": "Sicurezza degli agenti LLM",
+    "kicker": "Tema di ricerca",
+    "title": "Sicurezza degli agenti LLM e dei sistemi multi-agente: minacce e difese",
+    "h1": "Sicurezza degli agenti LLM e dei <span class=\"grad\">sistemi multi-agente.</span>",
+    "description": "Quattro famiglie di minacce, cinque tipi di difesa e che cosa ancora non funziona: una sintesi, con le fonti, della ricerca sulla sicurezza degli agenti basati su LLM.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "keywords": ["sicurezza degli agenti LLM", "sicurezza dei sistemi multi-agente", "prompt injection indiretta", "uso malevolo degli strumenti", "avvelenamento della memoria", "infezione tra agenti", "consenso tra LLM", "allucinazioni"],
+    "answer": "Con gli agenti LLM un prompt manipolato diventa un'<strong>azione</strong> manipolata: un database sottratto, una transazione fraudolenta, un messaggio avvelenato che passa ad altri agenti. Una survey dei lavori dal 2023 all'inizio del 2026 conclude che nessuna difesa basata solo sul prompt resiste ad attaccanti adattivi. La sicurezza deve venire dal limitare ciò che il sistema attorno al modello può fare [pub-36].",
+    "sections": [
+      {
+        "id": "minacce",
+        "h": "Quali sono le principali minacce agli agenti LLM?",
+        "p": ["La survey riunisce 44 articoli sugli attacchi in quattro famiglie, classificate per punto di ingresso, percorso di propagazione e risorsa colpita [pub-36]:"],
+        "list": [
+          "<strong>Prompt injection indiretta:</strong> istruzioni nascoste nei contenuti che l'agente legge.",
+          "<strong>Uso malevolo degli strumenti:</strong> gli strumenti dell'agente vengono rivolti contro l'utente o il sistema.",
+          "<strong>Infezione tra agenti:</strong> un agente compromesso trasmette l'attacco agli altri.",
+          "<strong>Avvelenamento della memoria:</strong> contenuti falsi o ostili restano in ciò che l'agente ricorda."
+        ]
+      },
+      {
+        "id": "difese",
+        "h": "Quali difese esistono e che cosa manca?",
+        "p": [
+          "Le difese rientrano in cinque categorie: rilevamento, separazione strutturale, isolamento dell'esecuzione, controllo del flusso delle informazioni e rafforzamento dell'allineamento del modello [pub-36].",
+          "La parte meno protetta è la propagazione tra agenti. Quasi nessun framework in uso impone confini di fiducia tra agenti che cooperano [pub-36]."
+        ]
+      },
+      {
+        "id": "consenso",
+        "h": "Se molti agenti LLM sono d'accordo, hanno ragione?",
+        "p": [
+          "Non necessariamente. Il framework RHEON ha studiato popolazioni di agenti che interagiscono, con 432 configurazioni e 4,7 milioni di risposte. L'accordo è correlato alla convergenza verso risposte corrette, ma mai abbastanza perché l'unanimità garantisca che una risposta sia giusta [pub-39].",
+          "La temperatura che riduce al minimo le allucinazioni dipende da come sono collegati gli agenti, quindi la consueta impostazione quasi greedy non è automaticamente la più sicura [pub-39]."
+        ]
+      }
+    ],
+    "faq": [
+      {"q": "Perché la prompt injection è più grave negli agenti che nei chatbot?", "a": "La vulnerabilità è la stessa, ma il raggio d'azione no. Un chatbot produce una frase sbagliata, mentre un agente dotato di strumenti può eseguire l'istruzione iniettata [pub-36]."},
+      {"q": "Basta un system prompt più robusto?", "a": "No. Le difese basate solo sul prompt non resistono ad attaccanti adattivi. Occorre limitare ciò che l'agente ha il permesso di fare [pub-36]."},
+      {"q": "Esiste un dataset sul consenso tra agenti LLM?", "a": "Sì. Eraclitus-4.7M è un corpus annotato di 4,7 milioni di risposte, prodotto studiando come convergono le popolazioni di agenti [pub-39]."}
+    ],
+    "more": ["pub-3", "pub-19"]
+  },
+  {
+    "translates": "quantum-machine-learning-security",
+    "slug": "quantum-machine-learning-sicurezza",
+    "name": "Quantum machine learning per la sicurezza",
+    "kicker": "Tema di ricerca",
+    "title": "Quantum machine learning per la sicurezza: codifiche, autenticazione, 6G post-quantistico",
+    "h1": "Quantum machine learning <span class=\"grad\">per la sicurezza.</span>",
+    "description": "Quale codifica quantistica scegliere sui dispositivi di oggi, come una rete ibrida autentica i satelliti e chiavi post-quantistiche per il 6G. Risultati e fonti.",
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "keywords": ["quantum machine learning", "codifica quantistica delle feature", "circuito quantistico variazionale", "autenticazione a livello fisico", "satelliti SAR", "crittografia post-quantistica", "CSIDH", "6G", "NISQ"],
+    "answer": "Il quantum machine learning può contribuire alla sicurezza in forma <strong>ibrida</strong>, con un circuito quantistico che lavora accanto a una rete classica. A QUASAR, un modello ibrido che autentica i satelliti radar dai loro segnali, è bastato il 10% dei dati di addestramento per eguagliare i modelli classici di riferimento [pub-17].",
+    "sections": [
+      {
+        "id": "codifica",
+        "h": "Quale codifica quantistica delle feature conviene usare?",
+        "p": [
+          "Con tassi di errore delle porte di circa 10⁻³ o superiori, le codifiche ad angolo poco profonde superano sistematicamente nella pratica la codifica in ampiezza, anche se quest'ultima usa un numero di qubit esponenzialmente minore. Sotto quel tasso la codifica in ampiezza diventa praticabile [pub-13].",
+          "Il risultato viene da una revisione sistematica di 66 lavori primari, dal 2017 al 2026. Confronta le codifiche basis, angle, dense-angle, amplitude, data re-uploading e IQP per costo, espressività e robustezza, e associa a dimensione delle feature, qubit disponibili, tasso di errore e tipo di compito una raccomandazione [pub-13]."
+        ]
+      },
+      {
+        "id": "autenticazione",
+        "h": "Una rete quantistico-classica può autenticare i satelliti?",
+        "p": ["QUASAR unisce un codificatore convoluzionale dello spettrogramma del segnale a un circuito quantistico variazionale, per satelliti SAR in banda X (8–12 GHz). Ha respinto le trasmissioni contraffatte in tre scenari [pub-17]:"],
+        "table": {
+          "caption": "Trasmissioni contraffatte respinte da QUASAR",
+          "head": ["Attacco", "Respinte"],
+          "rows": [["Replay", "89,7%"], ["Iniezione di segnali IQ costruiti ad arte", "94,1%"], ["Spoofing dallo spazio", "81,3%"]]
+        }
+      },
+      {
+        "id": "post-quantistica",
+        "h": "E la sicurezza post-quantistica ai margini della rete 6G?",
+        "p": ["Q-FE inserisce il materiale di chiave CSIDH-512, al massimo 64 byte, direttamente nei frame di controllo del livello MAC, così i pacchetti non vengono frammentati. In simulazione ha ridotto del 62% l'overhead a livello MAC rispetto a ML-KEM/Kyber-1024 e ha mantenuto la latenza P99.9 a 0,78 ms [pub-14]."]
+      }
+    ],
+    "faq": [
+      {"q": "Che cosa limita il quantum machine learning sull'hardware attuale?", "a": "Codificare dati classici in stati quantistici è il principale collo di bottiglia per le prestazioni sui dispositivi quantistici rumorosi di scala intermedia (NISQ) [pub-13]."},
+      {"q": "Questi sistemi sono stati provati su hardware quantistico?", "a": "Gli abstract riassunti qui non lo dicono. I dati di Q-FE vengono da simulazioni con NS-3 e PySyft [pub-14]. Prima di fare affermazioni sull'hardware conviene leggere la sezione sperimentale di ciascun articolo."}
+    ],
+    "more": ["pub-12", "pub-7", "pub-10"]
+  }
+]

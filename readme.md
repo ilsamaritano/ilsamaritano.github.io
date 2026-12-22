@@ -68,6 +68,7 @@ ilsamaritano.github.io/
 │   ├── build-pub-pages.py    # profile.json + abstracts.json → publications/ (offline)
 │   ├── abstracts.json        # cached abstracts; "source": "manual" entries are never overwritten
 │   ├── topics.json           # text of the topic pages; [pub-N] becomes a numbered reference
+│   ├── topics.it.json        # their Italian translation
 │   ├── pub-slugs.json        # frozen URL slug of each publication
 │   └── validate.py           # cross-file consistency gate
 ├── .github/workflows/
@@ -121,7 +122,7 @@ Because a crawler that matches a named group ignores the `User-agent: *` group e
 
 **Publication pages.** Every paper with a public abstract has its own URL, `/publications/<slug>/`, with the abstract (and its source), keywords, persistent links, a copyable BibTeX entry, related work, Highwire `citation_*` tags (title, authors, date, venue, DOI, arXiv id — the convention Google Scholar reads), a `ScholarlyArticle` + `BreadcrumbList` JSON-LD and a canonical URL. `/publications/` lists every work by year as a `CollectionPage`. The pages carry no citation counts, so the daily sync only rewrites them when a link or a publication changes. Papers without a public abstract (7 of 43 at the moment) get no page: add one by hand to `tools/abstracts.json` with `"source": "manual"`, then run the generator.
 
-**Topic pages.** `/research/<slug>/` answers the questions people put to search engines and assistants (*What is a Security Twin?*, *What are the main threats to LLM agents?*): a short answer first, then method, results, limits and common questions. The text lives in `tools/topics.json` and every claim carries a `[pub-N]` marker, which the generator turns into a numbered reference with its DOI; an id that does not exist stops the build. State only what the cited abstract or paper says. After editing, move `updated` and run `tools/build-pub-pages.py`.
+**Topic pages.** `/research/<slug>/` answers the questions people put to search engines and assistants (*What is a Security Twin?*, *What are the main threats to LLM agents?*): a short answer first, then method, results, limits and common questions. The text lives in `tools/topics.json` and every claim carries a `[pub-N]` marker, which the generator turns into a numbered reference with its DOI; an id that does not exist stops the build. State only what the cited abstract or paper says. After editing, move `updated` and run `tools/build-pub-pages.py`. The Italian versions, `/it/ricerca/<slug>/`, come from `tools/topics.it.json`: change both files together. The generator stops if a page and its translation cite different papers.
 
 **Honest `lastmod`.** In `sitemap.xml` the homepage, `llms.txt` and `profile.json` carry the date of the daily figures; every other page keeps the date it last changed.
 

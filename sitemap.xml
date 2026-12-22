@@ -55,6 +55,24 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://ilsamaritano.github.io/it/ricerca/security-twin/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ilsamaritano.github.io/it/ricerca/sicurezza-agenti-llm/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ilsamaritano.github.io/it/ricerca/quantum-machine-learning-sicurezza/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://ilsamaritano.github.io/publications/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>

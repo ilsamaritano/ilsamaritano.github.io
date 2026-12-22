@@ -25,6 +25,8 @@ Outputs
                                    page itself changed
   research/<slug>/index.html       one page per topic in tools/topics.json; [pub-N] in its text becomes a
                                    numbered reference
+  it/ricerca/<slug>/index.html     their Italian versions, from tools/topics.it.json; each must cite the same
+                                   papers as the page it translates
   publications.bib                 the whole record as BibTeX
   llms-full.txt                    the whole record with abstracts, as plain text
 
@@ -483,19 +485,67 @@ def work_url(r):
 CITE = re.compile(r"\s*\[(pub-\d+)\]")
 
 
-def topic_page(t, by_id):
-    url = "%s/research/%s/" % (SITE, t["slug"])
+UI = {
+    "en": {"ref": "Reference", "abstract": "Abstract and BibTeX", "home": "Home", "home_url": "/", "research": "Research",
+           "research_url": "/#research", "crumbs": "Breadcrumb", "faq": "Common questions", "refs": "References",
+           "more": "Further papers", "all": "All publications", "by": "By", "role": "PhD candidate in Artificial Intelligence, University of Pisa",
+           "updated": "Updated", "based": "Based on the papers listed below.",
+           "months": "January February March April May June July August September October November December"},
+    "it": {"ref": "Riferimento", "abstract": "Abstract e BibTeX", "home": "Home", "home_url": "/it/", "research": "Ricerca",
+           "research_url": "/it/#ricerca", "crumbs": "Percorso", "faq": "Domande frequenti", "refs": "Riferimenti",
+           "more": "Altri lavori", "all": "Tutte le pubblicazioni", "by": "Di", "role": "dottorando in Intelligenza Artificiale, Università di Pisa",
+           "updated": "Aggiornato al", "based": "Basato sugli articoli elencati in fondo, in inglese.",
+           "months": "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre"},
+}
+
+
+def topic_path(t):
+    return "/it/ricerca/%s/" % t["slug"] if "translates" in t else "/research/%s/" % t["slug"]
+
+
+def top_bar_it(english):
+    return """  <a class="skip-link" href="#main">Vai al contenuto</a>
+  <header class="top">
+    <div class="bar">
+      <a href="/it/" class="logo" aria-label="Vincenzo Sammartino — home in italiano">VS<span>.</span></a>
+      <nav aria-label="Principale"><a href="/it/#ricerca" aria-current="true">Ricerca</a><a href="/publications/">Pubblicazioni</a><a href="/it/#chi-sono">Chi sono</a><a href="/it/#faq">FAQ</a></nav>
+      <a href="%s" class="lang" hreflang="en" lang="en">EN</a>
+      <a href="/it/#contatti" class="cta">Contatti</a>
+    </div>
+  </header>
+""" % english
+
+
+FOOTER_IT = """  <footer>
+    <div class="wrap">
+      <p>© Vincenzo Sammartino · <a href="/it/">Home in italiano</a> · <a href="/publications/">Pubblicazioni</a> ·
+        <a href="https://scholar.google.com/citations?user=lQig7SEAAAAJ">Google Scholar</a> ·
+        <a href="https://orcid.org/0009-0002-4632-1179">ORCID</a> · <a href="/profile.json">profile.json</a> · <a href="/llms.txt">llms.txt</a></p>
+    </div>
+  </footer>
+"""
+
+
+def topic_page(t, by_id, other):
+    """other: the same page in the other language."""
+    lang = "it" if "translates" in t else "en"
+    ui = UI[lang]
+    path, url = topic_path(t), SITE + topic_path(t)
+    en_path, it_path = (topic_path(other), path) if lang == "it" else (path, topic_path(other))
+    alternates = "".join('  <link rel="alternate" hreflang="%s" href="%s%s">\n' % (l, SITE, p)
+                         for l, p in (("en", en_path), ("it", it_path), ("x-default", en_path)))
+    alternates += '  <meta property="og:locale" content="%s">\n' % ("it_IT" if lang == "it" else "en_US")
     order = []
 
     def cite(text):
         def one(m):
             pid = m.group(1)
             if pid not in by_id:
-                raise SystemExit("tools/topics.json: %s cites %s, which does not exist" % (t["slug"], pid))
+                raise SystemExit("topics: %s cites %s, which does not exist" % (t["slug"], pid))
             if pid not in order:
                 order.append(pid)
             n = order.index(pid) + 1
-            return ' <a class="ref" href="#ref-%d" aria-label="Reference %d: %s">[%d]</a>' % (n, n, esc(by_id[pid]["title"]), n)
+            return ' <a class="ref" href="#ref-%d" aria-label="%s %d: %s">[%d]</a>' % (n, ui["ref"], n, esc(by_id[pid]["title"]), n)
         return CITE.sub(one, text)
 
     def plain(text):
@@ -507,7 +557,7 @@ def topic_page(t, by_id):
         part = ['    <section class="topic-sec" aria-labelledby="%s">\n      <h2 id="%s">%s</h2>\n' % (s["id"], s["id"], esc(s["h"]))]
         part += ["      <p>%s</p>\n" % cite(p) for p in s.get("p", [])]
         if s.get("list"):
-            tag = "ol" if s["id"] == "how-it-works" else "ul"
+            tag = "ol" if s["id"] in ("how-it-works", "come-funziona") else "ul"
             part.append("      <%s>\n%s      </%s>\n" % (tag, "".join("        <li>%s</li>\n" % cite(x) for x in s["list"]), tag))
         if s.get("table"):
             tb = s["table"]
@@ -521,59 +571,59 @@ def topic_page(t, by_id):
     faq = "".join('      <h3>%s</h3>\n      <p>%s</p>\n' % (esc(f["q"]), cite(f["a"])) for f in t["faq"])
     refs = "".join('        <li id="ref-%d">%s%s</li>\n' % (
         i + 1, esc(apa(by_id[p]).rsplit(" ", 1)[0]) + ' <a href="%s">%s</a>' % ((esc(apa(by_id[p]).rsplit(" ", 1)[1]),) * 2),
-        ' · <a href="%s">Abstract and BibTeX</a>' % work_url(by_id[p]) if by_id[p]["abstract"] else "") for i, p in enumerate(order))
+        ' · <a href="%s">%s</a>' % (work_url(by_id[p]), ui["abstract"]) if by_id[p]["abstract"] else "") for i, p in enumerate(order))
     more = "".join('        <li><a href="%s"><span class="t">%s</span><span class="y">%s</span></a></li>\n'
                    % (esc(work_url(by_id[p])), esc(by_id[p]["title"]), by_id[p]["year"] or "") for p in t["more"] if p not in order)
     y, mo, d = t["updated"].split("-")
-    human = "%d %s %s" % (int(d), ["January", "February", "March", "April", "May", "June", "July", "August", "September",
-                                  "October", "November", "December"][int(mo) - 1], y)
+    human = "%d %s %s" % (int(d), ui["months"].split()[int(mo) - 1], y)
 
     article = {"@context": "https://schema.org", "@type": "Article", "@id": url + "#article", "url": url, "mainEntityOfPage": url,
-               "headline": t["title"][:110], "description": t["description"], "abstract": plain(t["answer"]), "inLanguage": "en",
+               "headline": t["title"][:110], "description": t["description"], "abstract": plain(t["answer"]), "inLanguage": lang,
+               "translationOfWork" if lang == "it" else "workTranslation": {"@id": SITE + topic_path(other) + "#article"},
                "author": dict(PERSON), "publisher": {"@id": SITE + "/#person"}, "datePublished": t["published"], "dateModified": t["updated"],
                "image": SITE + "/assets/og-cover.jpg", "keywords": ", ".join(t["keywords"]),
-               "about": {"@type": "DefinedTerm", "@id": SITE + "/#" + t["slug"], "name": t["name"], "url": url,
+               "about": {"@type": "DefinedTerm", "@id": SITE + "/#" + t["slug"] if lang == "en" else url + "#term", "name": t["name"], "url": url,
                          "description": t.get("defines") or plain(t["answer"])},
                "citation": [{"@type": "ScholarlyArticle", "@id": SITE + "/#" + p, "name": by_id[p]["title"],
                              "url": (SITE + work_url(by_id[p])) if work_url(by_id[p]).startswith("/") else work_url(by_id[p])} for p in order]}
-    faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "@id": url + "#faq", "inLanguage": "en", "mainEntity": [
+    faq_ld = {"@context": "https://schema.org", "@type": "FAQPage", "@id": url + "#faq", "inLanguage": lang, "mainEntity": [
         {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": plain(f["a"])}} for f in t["faq"]]}
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + ui["home_url"]},
         {"@type": "ListItem", "position": 2, "name": t["name"], "item": url}]}
     return """<!DOCTYPE html>
 {mark}
-<html lang="en">
+<html lang="{lang}">
 
 <head>
-{head}{ld1}{ld2}{ld3}</head>
+{head}{alternates}{ld1}{ld2}{ld3}</head>
 
 <body>
 {top}
   <main id="main">
   <article class="wrap narrow topic">
-    <nav class="crumbs" aria-label="Breadcrumb">
-      <ol><li><a href="/">Home</a></li><li><a href="/#research">Research</a></li><li><span aria-current="page">{name}</span></li></ol>
+    <nav class="crumbs" aria-label="{ui[crumbs]}">
+      <ol><li><a href="{ui[home_url]}">{ui[home]}</a></li><li><a href="{ui[research_url]}">{ui[research]}</a></li><li><span aria-current="page">{name}</span></li></ol>
     </nav>
     <header class="paper-head">
       <div class="kicker">{kicker}</div>
       <h1 class="title">{h1}</h1>
       <p class="answer">{answer}</p>
-      <p class="byline">By <a href="/" rel="author">Vincenzo Sammartino</a>, PhD candidate in Artificial Intelligence, University of Pisa.
-        Updated <time datetime="{iso}">{human}</time>. Based on the papers listed below.</p>
+      <p class="byline">{ui[by]} <a href="{ui[home_url]}" rel="author">Vincenzo Sammartino</a>, {ui[role]}.
+        {ui[updated]} <time datetime="{iso}">{human}</time>. {ui[based]}</p>
     </header>
 
 {body}    <section class="topic-sec" aria-labelledby="faq">
-      <h2 id="faq">Common questions</h2>
+      <h2 id="faq">{ui[faq]}</h2>
 {faq}    </section>
 
     <section class="topic-sec" aria-labelledby="references">
-      <h2 id="references">References</h2>
-      <ol class="refs">
+      <h2 id="references">{ui[refs]}</h2>
+      <ol class="refs"{reflang}>
 {refs}      </ol>
     </section>
 
-{more}    <p class="block"><a class="link-arrow" href="/publications/">All publications →</a></p>
+{more}    <p class="block"><a class="link-arrow" href="/publications/">{ui[all]} →</a></p>
   </article>
   </main>
 
@@ -581,10 +631,12 @@ def topic_page(t, by_id):
 
 </html>
 """.format(mark=MARK, head=head_common(t["title"] + " — " + ME, t["description"], url), ld1=ldjson(article), ld2=ldjson(faq_ld),
-           ld3=ldjson(crumbs), top=top_bar("topics"), name=esc(t["name"]), kicker=esc(t["kicker"]), h1=t["h1"], answer=answer,
+           ld3=ldjson(crumbs), top=top_bar("topics").replace('href="/it/"', 'href="%s"' % it_path) if lang == "en" else top_bar_it(en_path),
+           lang=lang, ui=ui, alternates=alternates, reflang="", name=esc(t["name"]), kicker=esc(t["kicker"]), h1=t["h1"], answer=answer,
            iso=t["updated"], human=human, body="\n".join(body) + "\n", faq=faq, refs=refs,
-           more=('    <section class="block" aria-labelledby="more">\n      <h2 class="sub-label" id="more">Further papers</h2>\n'
-                 '      <ul class="related">\n%s      </ul>\n    </section>\n' % more) if more else "", footer=FOOTER), order
+           more=('    <section class="block" aria-labelledby="more">\n      <h2 class="sub-label" id="more">%s</h2>\n'
+                 '      <ul class="related">\n%s      </ul>\n    </section>\n' % (ui["more"], more)) if more else "",
+           footer=FOOTER_IT if lang == "it" else FOOTER), order
 
 
 def bibliography(records):
@@ -669,11 +721,11 @@ def patch_index(index_html, pages):
 def patch_sitemap(sitemap, slugs_with_pages, topics, changed, as_of):
     """lastmod is a promise that the page changed: keep the old date unless it was rewritten in this run."""
     before = dict(re.findall(r"<loc>%s([^<]*)</loc>\s*<lastmod>([\d-]+)</lastmod>" % re.escape(SITE), sitemap))
-    urls = (["/research/%s/" % t["slug"] for t in topics] + ["/publications/"]
+    urls = ([topic_path(t) for t in topics] + ["/publications/"]
             + ["/publications/%s/" % s for s in slugs_with_pages] + ["/llms-full.txt"])
     body = "".join("  <url>\n    <loc>%s%s</loc>\n    <lastmod>%s</lastmod>\n    <changefreq>monthly</changefreq>\n"
                    "    <priority>%s</priority>\n  </url>\n" % (SITE, u, before.get(u) if u in before and u not in changed else as_of,
-                      "0.9" if u.startswith("/research/") else "0.7" if u == "/publications/" else "0.6")
+                      "0.9" if u.startswith(("/research/", "/it/ricerca/")) else "0.7" if u == "/publications/" else "0.6")
                    for u in urls)
     block = "  <!-- PUB-PAGES:START (generated by tools/build-pub-pages.py) -->\n%s  <!-- PUB-PAGES:END -->\n" % body
     if "<!-- PUB-PAGES:START" in sitemap:
@@ -706,13 +758,23 @@ def main():
     topics = json.loads(read("tools/topics.json"))
     by_id = {r["id"]: r for r in records}
     in_topic = {}
+    italian = {t["translates"]: t for t in json.loads(read("tools/topics.it.json"))}
+    if set(italian) != {t["slug"] for t in topics}:
+        raise SystemExit("tools/topics.it.json does not translate the same topics as tools/topics.json")
     for t in topics:
-        page, cited = topic_page(t, by_id)
+        it = italian[t["slug"]]
+        page, cited = topic_page(t, by_id, it)
+        page_it, cited_it = topic_page(it, by_id, t)
+        if set(cited) != set(cited_it):
+            raise SystemExit("topics: the two versions of %s cite different papers: %s"
+                             % (t["slug"], ", ".join(sorted(set(cited) ^ set(cited_it)))))
         for pid in cited:
             in_topic.setdefault(pid, []).append(t)
-        if write("research/%s/index.html" % t["slug"], page):
-            changed.append("research/" + t["slug"])
-            touched.add("/research/%s/" % t["slug"])
+        for one, text in ((t, page), (it, page_it)):
+            path = topic_path(one)
+            if write(path[1:] + "index.html", text):
+                changed.append(path)
+                touched.add(path)
     for r in records:
         if r["abstract"] and write("publications/%s/index.html" % r["slug"], pub_page(
                 r, related_for(r, records, profile.get("researchThemes", [])), in_topic.get(r["id"], []))):
@@ -740,7 +802,7 @@ def main():
         changed.append("index.html (card links)")
     as_of = profile["metrics"]["asOf"]
     ordered = sorted(pages.values())
-    if write("sitemap.xml", patch_sitemap(read("sitemap.xml"), ordered, topics, touched, as_of)):
+    if write("sitemap.xml", patch_sitemap(read("sitemap.xml"), ordered, topics + [italian[t["slug"]] for t in topics], touched, as_of)):
         changed.append("sitemap.xml")
     ordered_slugs = {k: slugs[k] for k in sorted(slugs, key=lambda k: int(k.split("-")[1]))}
     if write("tools/pub-slugs.json", json.dumps(ordered_slugs, indent=2, ensure_ascii=False) + "\n"):

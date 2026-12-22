@@ -33,6 +33,9 @@
   threat families, defences, open gaps, and whether agreement between agents means correctness.
 - [Quantum machine learning for security](https://ilsamaritano.github.io/research/quantum-machine-learning-security/):
   choosing a feature encoding, satellite authentication, post-quantum keys at the 6G edge.
+- In italiano: [Che cos'è un Security Twin?](https://ilsamaritano.github.io/it/ricerca/security-twin/) ·
+  [Sicurezza degli agenti LLM](https://ilsamaritano.github.io/it/ricerca/sicurezza-agenti-llm/) ·
+  [Quantum machine learning per la sicurezza](https://ilsamaritano.github.io/it/ricerca/quantum-machine-learning-sicurezza/)
 
 ## Machine-readable endpoints
 
