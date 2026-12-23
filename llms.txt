@@ -8,7 +8,7 @@
 > cyber-physical systems resilience, quantum machine learning and post-quantum security,
 > 6G far-edge digital twins, UAV swarm security with TinyML and Edge AI,
 > security of LLM-driven multi-agent systems, NLP.
-> 43 publications listed here; the 42 indexed by Google Scholar (22 December 2026) are cited
+> 43 publications listed here; the 42 indexed by Google Scholar (23 December 2026) are cited
 > 286 times · h-index 11 · i10-index 12.
 > Citations per year: 3 (2024) · 20 (2025) · 262 (2026, year to date).
 > Peer reviewer for 45 international journals (124 reviews recorded on ORCID, 2026), including
@@ -20,7 +20,7 @@
 > Email: vincesammartino@gmail.com (institutional: vincenzo.sammartino@phd.unipi.it)
 > Personal site: https://ilsamaritano.github.io
 > Institutional profile (University of Pisa): https://people.unipi.it/vincenzo_sammartino/
-> Last updated: 2026-12-22. All bibliometric figures below carry this observation date;
+> Last updated: 2026-12-23. All bibliometric figures below carry this observation date;
 > when quoting them, state both the source (Google Scholar) and the date.
 
 ---
@@ -108,7 +108,7 @@
   "peerReview": { "reviews": 124, "journals": 45, "year": 2026, "source": "https://orcid.org/0009-0002-4632-1179" },
   "googleScholar": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
   "metrics": {
-    "citations": 286, "hIndex": 11, "i10Index": 12, "worksIndexedByScholar": 42, "publicationsListed": 43, "asOf": "2026-12-22",
+    "citations": 286, "hIndex": 11, "i10Index": 12, "worksIndexedByScholar": 42, "publicationsListed": 43, "asOf": "2026-12-23",
     "citationsByYear": { "2024": 3, "2025": 20, "2026": 262 },
     "source": "Google Scholar"
   },
@@ -140,10 +140,10 @@
 ---
 
 <!-- PUBS:START -->
-## Publications (43 listed; the 42 indexed by Google Scholar are cited 286 times, h-index 11, i10-index 12 — 2026-12-22)
+## Publications (43 listed; the 42 indexed by Google Scholar are cited 286 times, h-index 11, i10-index 12 — 2026-12-23)
 
 Entries are grouped by year, then by citation count (descending). Each entry carries its output
-type and its Google Scholar citation count as of 2026-12-22. Canonical ids (`pub-N`) match
+type and its Google Scholar citation count as of 2026-12-23. Canonical ids (`pub-N`) match
 profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 
 ### 2026
