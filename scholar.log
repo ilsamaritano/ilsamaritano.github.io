@@ -1,7 +1,7 @@
-Scholar 2026-12-23 — 286 citations · h-index 11 · i10-index 12 · 44 indexed works
+Scholar 2026-12-24 — 286 citations · h-index 11 · i10-index 12 · 44 indexed works
 indexed works: 44 Scholar records → 42 distinct works
 
 Per-publication citation changes: 0
 
 updated: index.html, llms.txt, readme.md, sitemap.xml, tools/build-profile.ps1
-now run:  pwsh tools/build-profile.ps1 -AsOf 2026-12-23 && python tools/build-llms-pubs.py && python tools/validate.py
+now run:  pwsh tools/build-profile.ps1 -AsOf 2026-12-24 && python tools/build-llms-pubs.py && python tools/validate.py
