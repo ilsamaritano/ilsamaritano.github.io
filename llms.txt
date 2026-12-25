@@ -8,10 +8,10 @@
 > cyber-physical systems resilience, quantum machine learning and post-quantum security,
 > 6G far-edge digital twins, UAV swarm security with TinyML and Edge AI,
 > security of LLM-driven multi-agent systems, NLP.
-> 43 publications listed here; the 42 indexed by Google Scholar (24 December 2026) are cited
-> 286 times · h-index 11 · i10-index 12.
-> Citations per year: 3 (2024) · 20 (2025) · 262 (2026, year to date).
-> Peer reviewer for 45 international journals (125 reviews recorded on ORCID, 2026), including
+> 43 publications listed here; the 42 indexed by Google Scholar (25 December 2026) are cited
+> 289 times · h-index 11 · i10-index 12.
+> Citations per year: 3 (2024) · 20 (2025) · 264 (2026, year to date).
+> Peer reviewer for 46 international journals (127 reviews recorded on ORCID, 2026), including
 > IEEE Transactions on Neural Networks and Learning Systems, ACM Computing Surveys, Scientific Reports,
 > Computers & Security and Future Generation Computer Systems.
 > Scopus Author ID: 59166600100 · SciProfiles: 3668849
@@ -20,7 +20,7 @@
 > Email: vincesammartino@gmail.com (institutional: vincenzo.sammartino@phd.unipi.it)
 > Personal site: https://ilsamaritano.github.io
 > Institutional profile (University of Pisa): https://people.unipi.it/vincenzo_sammartino/
-> Last updated: 2026-12-24. All bibliometric figures below carry this observation date;
+> Last updated: 2026-12-25. All bibliometric figures below carry this observation date;
 > when quoting them, state both the source (Google Scholar) and the date.
 
 ---
@@ -72,7 +72,7 @@
   analyses and reason about attack paths without perturbing the production system. Built from passive
   discovery (NotLine), validated against the real system (equivalence theorem, HAVE engine) and applied
   to zero-day resilience, CVSS-ordering sensitivity, adversary strategies and financial cyber risk.
-- **Most cited work?** *AI-Enabled Cybersecurity Using Synthetic Data* (IEEE PerCom 2025), 21 citations.
+- **Most cited work?** *A Framework for Proactive Cyber-Resilience: Non-Intrusive Modeling for Autonomous Defense* (DS-RT 2025), 21 citations.
 - **Work on large language models?** Two strands: (1) security of LLM-driven agentic and multi-agent
   systems — *Vulnerabilities in Autonomous Execution: A Survey of Security Threats and Defenses in
   LLM-Driven Agentic and Multi-Agent Systems* (Knowledge-Based Systems, Elsevier, 2026; preprint SSRN
@@ -86,7 +86,7 @@
   (docente formatore) for Casa di Cura San Rossore in Pisa, through the training agency SOCIP, on the
   NIS2 Directive (EU 2022/2555, Italian D.Lgs. 138/2024), the GDPR (EU 2016/679) and health-data
   protection, cyber risk management, incident handling and security awareness for healthcare staff.
-- **Peer review?** 125 reviews for 45 journals in 2026, recorded on ORCID.
+- **Peer review?** 127 reviews for 46 journals in 2026, recorded on ORCID.
 - **Contact?** vincesammartino@gmail.com — open to research collaborations, visiting positions and
   industry partnerships in AI, cybersecurity and digital twin architectures.
 
@@ -105,11 +105,11 @@
   "orcid": "0009-0002-4632-1179",
   "scopusAuthorId": "59166600100",
   "sciProfilesId": "3668849",
-  "peerReview": { "reviews": 125, "journals": 45, "year": 2026, "source": "https://orcid.org/0009-0002-4632-1179" },
+  "peerReview": { "reviews": 127, "journals": 46, "year": 2026, "source": "https://orcid.org/0009-0002-4632-1179" },
   "googleScholar": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
   "metrics": {
-    "citations": 286, "hIndex": 11, "i10Index": 12, "worksIndexedByScholar": 42, "publicationsListed": 43, "asOf": "2026-12-24",
-    "citationsByYear": { "2024": 3, "2025": 20, "2026": 262 },
+    "citations": 289, "hIndex": 11, "i10Index": 12, "worksIndexedByScholar": 42, "publicationsListed": 43, "asOf": "2026-12-25",
+    "citationsByYear": { "2024": 3, "2025": 20, "2026": 264 },
     "source": "Google Scholar"
   },
   "website": "https://ilsamaritano.github.io",
@@ -140,10 +140,10 @@
 ---
 
 <!-- PUBS:START -->
-## Publications (43 listed; the 42 indexed by Google Scholar are cited 286 times, h-index 11, i10-index 12 — 2026-12-24)
+## Publications (43 listed; the 42 indexed by Google Scholar are cited 289 times, h-index 11, i10-index 12 — 2026-12-25)
 
 Entries are grouped by year, then by citation count (descending). Each entry carries its output
-type and its Google Scholar citation count as of 2026-12-24. Canonical ids (`pub-N`) match
+type and its Google Scholar citation count as of 2026-12-25. Canonical ids (`pub-N`) match
 profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 
 ### 2026
@@ -239,21 +239,21 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 
 - **Vulnerabilities in Autonomous Execution: A Survey of Security Threats and Defenses in LLM-Driven Agentic and Multi-Agent Systems**
   V. Sammartino
-  *Knowledge-Based Systems · Elsevier (preprint: SSRN 7218206)*, 2026. [Journal · 2 citations]
+  *Knowledge-Based Systems · Elsevier (preprint: SSRN 7218206)*, 2026. [Journal · 3 citations]
   ARPI: https://arpi.unipi.it/handle/11568/1369147
   DOI: https://doi.org/10.2139/ssrn.7218206
   SSRN: https://ssrn.com/abstract=7218206
+
+- **QUASAR: A Quantum-Classical Neural Network for SAR Satellite Physical-Layer Authentication**
+  V. Sammartino, N. Denis, R. Di Pietro
+  *arXiv preprint arXiv:2608.20240*, 2026. [Preprint · 2 citations]
+  arXiv: https://arxiv.org/abs/2608.20240
 
 - **Integrated Security Twin: A Framework for Intrusion Simulation, Cascade Analysis, and Resilience**
   V. Sammartino, F. Baiardi, S. Ruggieri
   *Future Generation Computer Systems, vol. 190, art. 108943 · Elsevier*, 2026. [Journal · 1 citation]
   DOI: https://doi.org/10.1016/j.future.2026.108943
   ARPI: https://arpi.unipi.it/handle/11568/1378147
-
-- **QUASAR: A Quantum-Classical Neural Network for SAR Satellite Physical-Layer Authentication**
-  V. Sammartino, N. Denis, R. Di Pietro
-  *arXiv preprint arXiv:2608.20240*, 2026. [Preprint · 1 citation]
-  arXiv: https://arxiv.org/abs/2608.20240
 
 - **Consensus and Factual Dynamics in Large Populations of Interacting Language Models**
   E. Ricco, E. Onofri, V. Sammartino, R. Di Pietro
@@ -284,15 +284,15 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 
 ### 2025
 
+- **A Framework for Proactive Cyber-Resilience: Non-Intrusive Modeling for Autonomous Defense**
+  V. Sammartino
+  *29th International Symposium on Distributed Simulation and Real Time Applications (DS-RT 2025) · IEEE*, 2025. [Conference · 21 citations]
+  DOI: https://doi.org/10.1109/DS-RT68115.2025.11185079
+
 - **AI-Enabled Cybersecurity Using Synthetic Data**
   F. Baiardi, S. Ruggieri, V. Sammartino
   *23rd IEEE International Conference on Pervasive Computing and Communications (PerCom 2025), Washington DC*, 2025. [Conference · 21 citations]
   DOI: https://doi.org/10.1109/percomworkshops65533.2025.00055
-
-- **A Framework for Proactive Cyber-Resilience: Non-Intrusive Modeling for Autonomous Defense**
-  V. Sammartino
-  *29th International Symposium on Distributed Simulation and Real Time Applications (DS-RT 2025) · IEEE*, 2025. [Conference · 20 citations]
-  DOI: https://doi.org/10.1109/DS-RT68115.2025.11185079
 
 - **A Security Twin to Defeat Intrusions in Cyber Physical Systems**
   F. Baiardi, S. Ruggieri, V. Sammartino
@@ -388,7 +388,7 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 
 ---
 
-## Peer Review (125 reviews for 45 journals, all 2026 — recorded on ORCID)
+## Peer Review (127 reviews for 46 journals, all 2026 — recorded on ORCID)
 
 | Journal | Publisher | ISSN | Reviews |
 |---|---|---|---|
@@ -437,6 +437,7 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 | Discover Networks | Springer Nature | 3004-9792 | 1 |
 | The International journal of networked and distributed computing | Springer Nature | 2211-7946 | 1 |
 | Knowledge and Information Systems | Springer Nature | 0219-3116 | 1 |
+| Computer Science Review | Elsevier | 1574-0137 | 2 |
 
 ## Research Grant
 

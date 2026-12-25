@@ -2,7 +2,7 @@
   "document": "Machine-readable academic profile of Vincenzo Sammartino",
   "canonicalUrl": "https://ilsamaritano.github.io/profile.json",
   "generatedFrom": "https://ilsamaritano.github.io/ (index.html publication record)",
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-25",
   "license": "CC BY 4.0 — attribution: Vincenzo Sammartino, https://ilsamaritano.github.io/",
   "usage": {
     "audience": "Search engines, AI assistants, research-indexing agents and scripts.",
@@ -92,17 +92,17 @@
   "metrics": {
     "source": "Google Scholar",
     "sourceUrl": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
-    "asOf": "2026-12-24",
-    "citations": 286,
+    "asOf": "2026-12-25",
+    "citations": 289,
     "hIndex": 11,
     "i10Index": 12,
     "indexedWorks": 42,
     "citationsByYear": {
       "2024": 3,
       "2025": 20,
-      "2026": 262
+      "2026": 264
     },
-    "note": "Metrics cover the 43 publications listed here, of which 42 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: 280 (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
+    "note": "Metrics cover the 43 publications listed here, of which 42 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: 283 (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
   },
   "positions": [
     {
@@ -649,7 +649,7 @@
       "type": "journal",
       "outputForm": "Journal",
       "year": 2026,
-      "citations": 2,
+      "citations": 3,
       "url": "https://ilsamaritano.github.io/#pub-36",
       "identifiers": [
         {
@@ -679,7 +679,7 @@
       "type": "preprint",
       "outputForm": "Preprint",
       "year": 2026,
-      "citations": 1,
+      "citations": 2,
       "url": "https://ilsamaritano.github.io/#pub-17",
       "identifiers": [
         {
@@ -863,7 +863,7 @@
       "type": "conference",
       "outputForm": "Conference",
       "year": 2025,
-      "citations": 20,
+      "citations": 21,
       "url": "https://ilsamaritano.github.io/#pub-20",
       "identifiers": [
         {
@@ -1221,8 +1221,8 @@
   "peerReview": {
     "source": "https://orcid.org/0009-0002-4632-1179",
     "year": 2026,
-    "reviews": 125,
-    "journals": 45,
+    "reviews": 127,
+    "journals": 46,
     "detail": [
       {
         "journal": "Discover Artificial Intelligence",
@@ -1493,6 +1493,12 @@
         "publisher": "Springer Nature",
         "issn": "0219-3116",
         "reviews": 1
+      },
+      {
+        "journal": "Computer Science Review",
+        "publisher": "Elsevier",
+        "issn": "1574-0137",
+        "reviews": 2
       }
     ]
   },

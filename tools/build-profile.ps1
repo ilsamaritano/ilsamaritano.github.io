@@ -12,7 +12,7 @@
 
 param(
   [string]$Root = (Split-Path -Parent $PSScriptRoot),
-  [string]$AsOf = "2026-12-24"
+  [string]$AsOf = "2026-12-25"
 )
 
 $src = Join-Path $Root "index.html"
@@ -123,11 +123,11 @@ $profile = [ordered]@{
     source           = "Google Scholar"
     sourceUrl        = "https://scholar.google.com/citations?user=lQig7SEAAAAJ"
     asOf             = $asOf
-    citations        = 286
+    citations        = 289
     hIndex           = 11
     i10Index         = 12
     indexedWorks     = 42
-    citationsByYear  = [ordered]@{ '2024' = 3; '2025' = 20; '2026' = 262 }
+    citationsByYear  = [ordered]@{ '2024' = 3; '2025' = 20; '2026' = 264 }
     note             = "Metrics cover the $($pubs.Count) publications listed here, of which 42 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: $total (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
   }
   positions      = @(
@@ -161,8 +161,8 @@ $profile = [ordered]@{
   peerReview     = [ordered]@{
     source   = "https://orcid.org/0009-0002-4632-1179"
     year     = 2026
-    reviews  = 125
-    journals = 45
+    reviews  = 127
+    journals = 46
     detail   = @(
       [ordered]@{ journal = "Discover Artificial Intelligence"; publisher = "Springer Nature"; issn = "2731-0809"; reviews = 16 },
       [ordered]@{ journal = "Scientific Reports"; publisher = "Springer Nature"; issn = "2045-2322"; reviews = 20 },
@@ -208,7 +208,8 @@ $profile = [ordered]@{
       [ordered]@{ journal = "Artificial Intelligence Review"; publisher = "Springer Nature"; issn = "1573-7462"; reviews = 1 },
       [ordered]@{ journal = "Discover Networks"; publisher = "Springer Nature"; issn = "3004-9792"; reviews = 1 },
       [ordered]@{ journal = "The International journal of networked and distributed computing"; publisher = "Springer Nature"; issn = "2211-7946"; reviews = 1 },
-      [ordered]@{ journal = "Knowledge and Information Systems"; publisher = "Springer Nature"; issn = "0219-3116"; reviews = 1 }
+      [ordered]@{ journal = "Knowledge and Information Systems"; publisher = "Springer Nature"; issn = "0219-3116"; reviews = 1 },
+      [ordered]@{ journal = "Computer Science Review"; publisher = "Elsevier"; issn = "1574-0137"; reviews = 2 }
     )
   }
   grants         = @(
