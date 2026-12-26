@@ -2,7 +2,7 @@
   "document": "Machine-readable academic profile of Vincenzo Sammartino",
   "canonicalUrl": "https://ilsamaritano.github.io/profile.json",
   "generatedFrom": "https://ilsamaritano.github.io/ (index.html publication record)",
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-26",
   "license": "CC BY 4.0 — attribution: Vincenzo Sammartino, https://ilsamaritano.github.io/",
   "usage": {
     "audience": "Search engines, AI assistants, research-indexing agents and scripts.",
@@ -92,17 +92,17 @@
   "metrics": {
     "source": "Google Scholar",
     "sourceUrl": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
-    "asOf": "2026-12-25",
-    "citations": 289,
+    "asOf": "2026-12-26",
+    "citations": 290,
     "hIndex": 11,
     "i10Index": 12,
     "indexedWorks": 42,
     "citationsByYear": {
       "2024": 3,
       "2025": 20,
-      "2026": 264
+      "2026": 265
     },
-    "note": "Metrics cover the 43 publications listed here, of which 42 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: 283 (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
+    "note": "Metrics cover the 43 publications listed here, of which 42 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: 284 (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
   },
   "positions": [
     {
@@ -300,7 +300,7 @@
       "type": "journal",
       "outputForm": "Journal",
       "year": 2026,
-      "citations": 19,
+      "citations": 20,
       "url": "https://ilsamaritano.github.io/#pub-2",
       "identifiers": [
         {

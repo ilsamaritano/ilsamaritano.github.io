@@ -8,9 +8,9 @@
 > cyber-physical systems resilience, quantum machine learning and post-quantum security,
 > 6G far-edge digital twins, UAV swarm security with TinyML and Edge AI,
 > security of LLM-driven multi-agent systems, NLP.
-> 43 publications listed here; the 42 indexed by Google Scholar (25 December 2026) are cited
-> 289 times · h-index 11 · i10-index 12.
-> Citations per year: 3 (2024) · 20 (2025) · 264 (2026, year to date).
+> 43 publications listed here; the 42 indexed by Google Scholar (26 December 2026) are cited
+> 290 times · h-index 11 · i10-index 12.
+> Citations per year: 3 (2024) · 20 (2025) · 265 (2026, year to date).
 > Peer reviewer for 46 international journals (127 reviews recorded on ORCID, 2026), including
 > IEEE Transactions on Neural Networks and Learning Systems, ACM Computing Surveys, Scientific Reports,
 > Computers & Security and Future Generation Computer Systems.
@@ -20,7 +20,7 @@
 > Email: vincesammartino@gmail.com (institutional: vincenzo.sammartino@phd.unipi.it)
 > Personal site: https://ilsamaritano.github.io
 > Institutional profile (University of Pisa): https://people.unipi.it/vincenzo_sammartino/
-> Last updated: 2026-12-25. All bibliometric figures below carry this observation date;
+> Last updated: 2026-12-26. All bibliometric figures below carry this observation date;
 > when quoting them, state both the source (Google Scholar) and the date.
 
 ---
@@ -108,8 +108,8 @@
   "peerReview": { "reviews": 127, "journals": 46, "year": 2026, "source": "https://orcid.org/0009-0002-4632-1179" },
   "googleScholar": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
   "metrics": {
-    "citations": 289, "hIndex": 11, "i10Index": 12, "worksIndexedByScholar": 42, "publicationsListed": 43, "asOf": "2026-12-25",
-    "citationsByYear": { "2024": 3, "2025": 20, "2026": 264 },
+    "citations": 290, "hIndex": 11, "i10Index": 12, "worksIndexedByScholar": 42, "publicationsListed": 43, "asOf": "2026-12-26",
+    "citationsByYear": { "2024": 3, "2025": 20, "2026": 265 },
     "source": "Google Scholar"
   },
   "website": "https://ilsamaritano.github.io",
@@ -140,10 +140,10 @@
 ---
 
 <!-- PUBS:START -->
-## Publications (43 listed; the 42 indexed by Google Scholar are cited 289 times, h-index 11, i10-index 12 — 2026-12-25)
+## Publications (43 listed; the 42 indexed by Google Scholar are cited 290 times, h-index 11, i10-index 12 — 2026-12-26)
 
 Entries are grouped by year, then by citation count (descending). Each entry carries its output
-type and its Google Scholar citation count as of 2026-12-25. Canonical ids (`pub-N`) match
+type and its Google Scholar citation count as of 2026-12-26. Canonical ids (`pub-N`) match
 profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 
 ### 2026
@@ -156,7 +156,7 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 
 - **Simulation-Powered Cybersecurity: Real-Time Risk Assessment via Non-Intrusive Security Twin**
   F. Baiardi, V. Sammartino
-  *The Journal of Supercomputing — Special Issue on Simulation-Powered Cybersecurity · Springer*, 2026. [Journal · 19 citations]
+  *The Journal of Supercomputing — Special Issue on Simulation-Powered Cybersecurity · Springer*, 2026. [Journal · 20 citations]
   DOI: https://doi.org/10.1007/s11227-026-08454-0
 
 - **From Digital Twins to AI Agents: A Synthetic Data Paradigm for Next-Generation Cybersecurity**
