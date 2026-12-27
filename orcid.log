@@ -1,11 +1,13 @@
-ORCID 0009-0002-4632-1179 — 42 work groups, 46 review journals, 127 reviews
+new ISSN 1389-1286 → Computer Networks (Elsevier), listed as 1389-1286
+ORCID 0009-0002-4632-1179 — 42 work groups, 47 review journals, 129 reviews
 
-Peer review: site total 127 → ORCID total 127
-  (in sync)
+Peer review: site total 127 → ORCID total 129
+  0306-4573  2 → 3   Information Processing & Management
+  1389-1286  None → 1   Computer Networks
 
 Identifier links to add: 0
 
 ON THE SITE BUT NOT ON ORCID (5): pub-10, pub-14, pub-15, pub-35, pub-9
   (fine for preprints ORCID doesn't list; otherwise add them to ORCID)
 
-applied: nothing to do
+applied: new review journal: Computer Networks (1389-1286); llms.txt peer-review figures; readme.md peer-review figures; build-profile.ps1 peer-review table; index.html peer review → 129 reviews / 47 journals; sync date → 2026-12-27
