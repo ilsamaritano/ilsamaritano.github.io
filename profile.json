@@ -2,7 +2,7 @@
   "document": "Machine-readable academic profile of Vincenzo Sammartino",
   "canonicalUrl": "https://ilsamaritano.github.io/profile.json",
   "generatedFrom": "https://ilsamaritano.github.io/ (index.html publication record)",
-  "lastUpdated": "2026-12-27",
+  "lastUpdated": "2026-12-28",
   "license": "CC BY 4.0 — attribution: Vincenzo Sammartino, https://ilsamaritano.github.io/",
   "usage": {
     "audience": "Search engines, AI assistants, research-indexing agents and scripts.",
@@ -92,17 +92,17 @@
   "metrics": {
     "source": "Google Scholar",
     "sourceUrl": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
-    "asOf": "2026-12-27",
-    "citations": 290,
+    "asOf": "2026-12-28",
+    "citations": 292,
     "hIndex": 11,
     "i10Index": 12,
     "indexedWorks": 42,
     "citationsByYear": {
       "2024": 3,
       "2025": 20,
-      "2026": 265
+      "2026": 267
     },
-    "note": "Metrics cover the 43 publications listed here, of which 42 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: 284 (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
+    "note": "Metrics cover the 43 publications listed here, of which 42 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: 286 (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
   },
   "positions": [
     {
@@ -263,6 +263,27 @@
   ],
   "publications": [
     {
+      "id": "pub-2",
+      "title": "Simulation-Powered Cybersecurity: Real-Time Risk Assessment via Non-Intrusive Security Twin",
+      "authors": [
+        "F. Baiardi",
+        "V. Sammartino"
+      ],
+      "authorPosition": 2,
+      "venue": "The Journal of Supercomputing — Special Issue on Simulation-Powered Cybersecurity · Springer",
+      "type": "journal",
+      "outputForm": "Journal",
+      "year": 2026,
+      "citations": 21,
+      "url": "https://ilsamaritano.github.io/#pub-2",
+      "identifiers": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1007/s11227-026-08454-0"
+        }
+      ]
+    },
+    {
       "id": "pub-1",
       "title": "Anticipating Disasters through a Security Twin",
       "authors": [
@@ -285,27 +306,6 @@
         {
           "label": "Zenodo",
           "url": "https://zenodo.org/records/19019069"
-        }
-      ]
-    },
-    {
-      "id": "pub-2",
-      "title": "Simulation-Powered Cybersecurity: Real-Time Risk Assessment via Non-Intrusive Security Twin",
-      "authors": [
-        "F. Baiardi",
-        "V. Sammartino"
-      ],
-      "authorPosition": 2,
-      "venue": "The Journal of Supercomputing — Special Issue on Simulation-Powered Cybersecurity · Springer",
-      "type": "journal",
-      "outputForm": "Journal",
-      "year": 2026,
-      "citations": 20,
-      "url": "https://ilsamaritano.github.io/#pub-2",
-      "identifiers": [
-        {
-          "label": "DOI",
-          "url": "https://doi.org/10.1007/s11227-026-08454-0"
         }
       ]
     },
@@ -506,6 +506,27 @@
       ]
     },
     {
+      "id": "pub-11",
+      "title": "Model-Driven Security Analysis of SD-Access Fabrics Using Digital Twins: A Probabilistic Framework in Software-Defined Campus and Cyber-Physical Networks",
+      "authors": [
+        "V. Sammartino",
+        "M. Schneider"
+      ],
+      "authorPosition": 1,
+      "venue": "Future Generation Computer Systems · Elsevier",
+      "type": "journal",
+      "outputForm": "Journal",
+      "year": 2026,
+      "citations": 5,
+      "url": "https://ilsamaritano.github.io/#pub-11",
+      "identifiers": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1016/j.future.2026.108698"
+        }
+      ]
+    },
+    {
       "id": "pub-13",
       "title": "Feature Encoding in Quantum Machine Learning: A Survey and Practical Guidelines",
       "authors": [
@@ -522,27 +543,6 @@
         {
           "label": "arXiv",
           "url": "https://arxiv.org/abs/2606.05387"
-        }
-      ]
-    },
-    {
-      "id": "pub-11",
-      "title": "Model-Driven Security Analysis of SD-Access Fabrics Using Digital Twins: A Probabilistic Framework in Software-Defined Campus and Cyber-Physical Networks",
-      "authors": [
-        "V. Sammartino",
-        "M. Schneider"
-      ],
-      "authorPosition": 1,
-      "venue": "Future Generation Computer Systems · Elsevier",
-      "type": "journal",
-      "outputForm": "Journal",
-      "year": 2026,
-      "citations": 4,
-      "url": "https://ilsamaritano.github.io/#pub-11",
-      "identifiers": [
-        {
-          "label": "DOI",
-          "url": "https://doi.org/10.1016/j.future.2026.108698"
         }
       ]
     },
@@ -1221,7 +1221,7 @@
   "peerReview": {
     "source": "https://orcid.org/0009-0002-4632-1179",
     "year": 2026,
-    "reviews": 129,
+    "reviews": 130,
     "journals": 47,
     "detail": [
       {
@@ -1444,7 +1444,7 @@
         "journal": "Knowledge-Based Systems",
         "publisher": "Elsevier",
         "issn": "0950-7051",
-        "reviews": 4
+        "reviews": 5
       },
       {
         "journal": "Journal of Network and Systems Management",

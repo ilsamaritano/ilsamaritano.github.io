@@ -12,7 +12,7 @@
 
 param(
   [string]$Root = (Split-Path -Parent $PSScriptRoot),
-  [string]$AsOf = "2026-12-27"
+  [string]$AsOf = "2026-12-28"
 )
 
 $src = Join-Path $Root "index.html"
@@ -123,11 +123,11 @@ $profile = [ordered]@{
     source           = "Google Scholar"
     sourceUrl        = "https://scholar.google.com/citations?user=lQig7SEAAAAJ"
     asOf             = $asOf
-    citations        = 290
+    citations        = 292
     hIndex           = 11
     i10Index         = 12
     indexedWorks     = 42
-    citationsByYear  = [ordered]@{ '2024' = 3; '2025' = 20; '2026' = 265 }
+    citationsByYear  = [ordered]@{ '2024' = 3; '2025' = 20; '2026' = 267 }
     note             = "Metrics cover the $($pubs.Count) publications listed here, of which 42 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: $total (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
   }
   positions      = @(
@@ -161,7 +161,7 @@ $profile = [ordered]@{
   peerReview     = [ordered]@{
     source   = "https://orcid.org/0009-0002-4632-1179"
     year     = 2026
-    reviews  = 129
+    reviews  = 130
     journals = 47
     detail   = @(
       [ordered]@{ journal = "Discover Artificial Intelligence"; publisher = "Springer Nature"; issn = "2731-0809"; reviews = 16 },
@@ -200,7 +200,7 @@ $profile = [ordered]@{
       [ordered]@{ journal = "International Journal of Computational Intelligence Systems"; publisher = "Springer Nature"; issn = "1875-6883"; reviews = 1 },
       [ordered]@{ journal = "Computer Modeling in Engineering & Sciences"; publisher = "Tech Science Press"; issn = "1526-1492"; reviews = 1 },
       [ordered]@{ journal = "Discover Applied Sciences"; publisher = "Springer Nature"; issn = "3004-9261"; reviews = 1 },
-      [ordered]@{ journal = "Knowledge-Based Systems"; publisher = "Elsevier"; issn = "0950-7051"; reviews = 4 },
+      [ordered]@{ journal = "Knowledge-Based Systems"; publisher = "Elsevier"; issn = "0950-7051"; reviews = 5 },
       [ordered]@{ journal = "Journal of Network and Systems Management"; publisher = "Springer Nature"; issn = "1573-7705"; reviews = 2 },
       [ordered]@{ journal = "Information Processing & Management"; publisher = "Elsevier"; issn = "0306-4573"; reviews = 3 },
       [ordered]@{ journal = "Informatics in Medicine Unlocked"; publisher = "Elsevier"; issn = "2352-9148"; reviews = 1 },
