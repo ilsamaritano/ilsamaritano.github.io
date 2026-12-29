@@ -1,9 +1,7 @@
-Scholar 2026-12-28 — 292 citations · h-index 11 · i10-index 12 · 44 indexed works
+Scholar 2026-12-29 — 292 citations · h-index 11 · i10-index 12 · 44 indexed works
 indexed works: 44 Scholar records → 42 distinct works
 
-Per-publication citation changes: 2
-  pub-2     20 → 21  Simulation-Powered Cybersecurity: Real-Time Risk Assessment 
-  pub-11     4 → 5   Model-Driven Security Analysis of SD-Access Fabrics Using Di
+Per-publication citation changes: 0
 
 updated: index.html, llms.txt, readme.md, sitemap.xml, tools/build-profile.ps1
-now run:  pwsh tools/build-profile.ps1 -AsOf 2026-12-28 && python tools/build-llms-pubs.py && python tools/validate.py
+now run:  pwsh tools/build-profile.ps1 -AsOf 2026-12-29 && python tools/build-llms-pubs.py && python tools/validate.py
