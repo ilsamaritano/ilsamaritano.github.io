@@ -2,7 +2,7 @@
   "document": "Machine-readable academic profile of Vincenzo Sammartino",
   "canonicalUrl": "https://ilsamaritano.github.io/profile.json",
   "generatedFrom": "https://ilsamaritano.github.io/ (index.html publication record)",
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "license": "CC BY 4.0 — attribution: Vincenzo Sammartino, https://ilsamaritano.github.io/",
   "usage": {
     "audience": "Search engines, AI assistants, research-indexing agents and scripts.",
@@ -92,17 +92,17 @@
   "metrics": {
     "source": "Google Scholar",
     "sourceUrl": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
-    "asOf": "2026-12-31",
-    "citations": 292,
+    "asOf": "2027-01-01",
+    "citations": 297,
     "hIndex": 11,
     "i10Index": 12,
-    "indexedWorks": 42,
+    "indexedWorks": 43,
     "citationsByYear": {
       "2024": 3,
       "2025": 20,
-      "2026": 267
+      "2026": 272
     },
-    "note": "Metrics cover the 43 publications listed here, of which 42 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: 286 (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
+    "note": "Metrics cover the 43 publications listed here, of which 43 are indexed by Google Scholar. 2026 is year to date. Sum of per-publication citation counts in this file: 291 (Google Scholar's profile total may differ slightly because of merged or duplicate records)."
   },
   "positions": [
     {
@@ -296,7 +296,7 @@
       "type": "book",
       "outputForm": "Book Chapter",
       "year": 2026,
-      "citations": 20,
+      "citations": 21,
       "url": "https://ilsamaritano.github.io/#pub-1",
       "identifiers": [
         {
@@ -547,6 +547,32 @@
       ]
     },
     {
+      "id": "pub-38",
+      "title": "TWIN-IDS: Twin-driven IDS Placement for Cost-aware Detection",
+      "authors": [
+        "V. Sammartino",
+        "F. Baiardi",
+        "S. Ruggieri"
+      ],
+      "authorPosition": 1,
+      "venue": "30th International Symposium on Distributed Simulation and Real Time Applications (DS-RT 2026) · IEEE",
+      "type": "conference",
+      "outputForm": "Conference",
+      "year": 2026,
+      "citations": 4,
+      "url": "https://ilsamaritano.github.io/#pub-38",
+      "identifiers": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1109/DS-RT71368.2026.11726820"
+        },
+        {
+          "label": "ARPI",
+          "url": "https://arpi.unipi.it/handle/11568/1369148"
+        }
+      ]
+    },
+    {
       "id": "pub-10",
       "title": "SA-DTS: Semantic-Aware Digital Twin Synchronization over 6G Networks",
       "authors": [
@@ -583,32 +609,6 @@
         {
           "label": "arXiv",
           "url": "https://arxiv.org/abs/2606.03611"
-        }
-      ]
-    },
-    {
-      "id": "pub-38",
-      "title": "TWIN-IDS: Twin-driven IDS Placement for Cost-aware Detection",
-      "authors": [
-        "V. Sammartino",
-        "F. Baiardi",
-        "S. Ruggieri"
-      ],
-      "authorPosition": 1,
-      "venue": "30th International Symposium on Distributed Simulation and Real Time Applications (DS-RT 2026) · IEEE",
-      "type": "conference",
-      "outputForm": "Conference",
-      "year": 2026,
-      "citations": 3,
-      "url": "https://ilsamaritano.github.io/#pub-38",
-      "identifiers": [
-        {
-          "label": "DOI",
-          "url": "https://doi.org/10.1109/DS-RT71368.2026.11726820"
-        },
-        {
-          "label": "ARPI",
-          "url": "https://arpi.unipi.it/handle/11568/1369148"
         }
       ]
     },
@@ -885,7 +885,7 @@
       "type": "conference",
       "outputForm": "Conference",
       "year": 2025,
-      "citations": 19,
+      "citations": 20,
       "url": "https://ilsamaritano.github.io/#pub-21",
       "identifiers": [
         {
@@ -906,7 +906,7 @@
       "type": "conference",
       "outputForm": "Proceedings",
       "year": 2025,
-      "citations": 18,
+      "citations": 19,
       "url": "https://ilsamaritano.github.io/#pub-23",
       "identifiers": [
         {
@@ -928,7 +928,7 @@
       "type": "conference",
       "outputForm": "Conference",
       "year": 2025,
-      "citations": 16,
+      "citations": 17,
       "url": "https://ilsamaritano.github.io/#pub-22",
       "identifiers": [
         {

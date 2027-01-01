@@ -8,9 +8,9 @@
 > cyber-physical systems resilience, quantum machine learning and post-quantum security,
 > 6G far-edge digital twins, UAV swarm security with TinyML and Edge AI,
 > security of LLM-driven multi-agent systems, NLP.
-> 43 publications listed here; the 42 indexed by Google Scholar (31 December 2026) are cited
-> 292 times · h-index 11 · i10-index 12.
-> Citations per year: 3 (2024) · 20 (2025) · 267 (2026, year to date).
+> 43 publications listed here; the 43 indexed by Google Scholar (1 January 2027) are cited
+> 297 times · h-index 11 · i10-index 12.
+> Citations per year: 3 (2024) · 20 (2025) · 272 (2026, year to date).
 > Peer reviewer for 48 international journals (133 reviews recorded on ORCID, 2026), including
 > IEEE Transactions on Neural Networks and Learning Systems, ACM Computing Surveys, Scientific Reports,
 > Computers & Security and Future Generation Computer Systems.
@@ -20,7 +20,7 @@
 > Email: vincesammartino@gmail.com (institutional: vincenzo.sammartino@phd.unipi.it)
 > Personal site: https://ilsamaritano.github.io
 > Institutional profile (University of Pisa): https://people.unipi.it/vincenzo_sammartino/
-> Last updated: 2026-12-31. All bibliometric figures below carry this observation date;
+> Last updated: 2027-01-01. All bibliometric figures below carry this observation date;
 > when quoting them, state both the source (Google Scholar) and the date.
 
 ---
@@ -108,8 +108,8 @@
   "peerReview": { "reviews": 133, "journals": 48, "year": 2026, "source": "https://orcid.org/0009-0002-4632-1179" },
   "googleScholar": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
   "metrics": {
-    "citations": 292, "hIndex": 11, "i10Index": 12, "worksIndexedByScholar": 42, "publicationsListed": 43, "asOf": "2026-12-31",
-    "citationsByYear": { "2024": 3, "2025": 20, "2026": 267 },
+    "citations": 297, "hIndex": 11, "i10Index": 12, "worksIndexedByScholar": 43, "publicationsListed": 43, "asOf": "2027-01-01",
+    "citationsByYear": { "2024": 3, "2025": 20, "2026": 272 },
     "source": "Google Scholar"
   },
   "website": "https://ilsamaritano.github.io",
@@ -140,24 +140,24 @@
 ---
 
 <!-- PUBS:START -->
-## Publications (43 listed; the 42 indexed by Google Scholar are cited 292 times, h-index 11, i10-index 12 — 2026-12-31)
+## Publications (43 listed; the 43 indexed by Google Scholar are cited 297 times, h-index 11, i10-index 12 — 2027-01-01)
 
 Entries are grouped by year, then by citation count (descending). Each entry carries its output
-type and its Google Scholar citation count as of 2026-12-31. Canonical ids (`pub-N`) match
+type and its Google Scholar citation count as of 2027-01-01. Canonical ids (`pub-N`) match
 profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 
 ### 2026
+
+- **Anticipating Disasters through a Security Twin**
+  F. Baiardi, S. Ruggieri, V. Sammartino
+  *Dynamics of Disasters: Hybrid Threats — Springer Optimization and Its Applications (DoD 2024, Vienna)*, 2026. [Book Chapter · 21 citations]
+  DOI: https://doi.org/10.1007/978-3-032-08606-8_1
+  Zenodo: https://zenodo.org/records/19019069
 
 - **Simulation-Powered Cybersecurity: Real-Time Risk Assessment via Non-Intrusive Security Twin**
   F. Baiardi, V. Sammartino
   *The Journal of Supercomputing — Special Issue on Simulation-Powered Cybersecurity · Springer*, 2026. [Journal · 21 citations]
   DOI: https://doi.org/10.1007/s11227-026-08454-0
-
-- **Anticipating Disasters through a Security Twin**
-  F. Baiardi, S. Ruggieri, V. Sammartino
-  *Dynamics of Disasters: Hybrid Threats — Springer Optimization and Its Applications (DoD 2024, Vienna)*, 2026. [Book Chapter · 20 citations]
-  DOI: https://doi.org/10.1007/978-3-032-08606-8_1
-  Zenodo: https://zenodo.org/records/19019069
 
 - **From Digital Twins to AI Agents: A Synthetic Data Paradigm for Next-Generation Cybersecurity**
   F. Baiardi, V. Sammartino
@@ -215,6 +215,12 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
   *arXiv preprint arXiv:2606.05387*, 2026. [Preprint · 4 citations]
   arXiv: https://arxiv.org/abs/2606.05387
 
+- **TWIN-IDS: Twin-driven IDS Placement for Cost-aware Detection**
+  V. Sammartino, F. Baiardi, S. Ruggieri
+  *30th International Symposium on Distributed Simulation and Real Time Applications (DS-RT 2026) · IEEE*, 2026. [Conference · 4 citations]
+  DOI: https://doi.org/10.1109/DS-RT71368.2026.11726820
+  ARPI: https://arpi.unipi.it/handle/11568/1369148
+
 - **Adversarial Reliability: From Design to Deployment and Beyond Using Attack-Path Chokepoints**
   V. Sammartino, F. Baiardi, S. Ruggieri
   *SSRN preprint 7382213*, 2026. [Preprint · 3 citations]
@@ -230,12 +236,6 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
   V. Sammartino
   *arXiv preprint arXiv:2606.03617*, 2026. [Preprint · 3 citations]
   arXiv: https://arxiv.org/abs/2606.03617
-
-- **TWIN-IDS: Twin-driven IDS Placement for Cost-aware Detection**
-  V. Sammartino, F. Baiardi, S. Ruggieri
-  *30th International Symposium on Distributed Simulation and Real Time Applications (DS-RT 2026) · IEEE*, 2026. [Conference · 3 citations]
-  DOI: https://doi.org/10.1109/DS-RT71368.2026.11726820
-  ARPI: https://arpi.unipi.it/handle/11568/1369148
 
 - **Vulnerabilities in Autonomous Execution: A Survey of Security Threats and Defenses in LLM-Driven Agentic and Multi-Agent Systems**
   V. Sammartino
@@ -296,17 +296,17 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 
 - **A Security Twin to Defeat Intrusions in Cyber Physical Systems**
   F. Baiardi, S. Ruggieri, V. Sammartino
-  *European Safety and Reliability Conference (ESREL SRA-E 2025), Stavanger, Norway*, 2025. [Conference · 19 citations]
+  *European Safety and Reliability Conference (ESREL SRA-E 2025), Stavanger, Norway*, 2025. [Conference · 20 citations]
   ARPI: https://arpi.unipi.it/handle/11568/1319647
 
 - **A Quantitative Framework for the Validation of Twin-Based Cyber Defense**
   F. Baiardi, V. Sammartino
-  *Procedia Computer Science, vol. 274, pp. 721–730 · Elsevier*, 2025. [Proceedings · 18 citations]
+  *Procedia Computer Science, vol. 274, pp. 721–730 · Elsevier*, 2025. [Proceedings · 19 citations]
   DOI: https://doi.org/10.1016/j.procs.2025.12.070
 
 - **NotLine: A Non-Intrusive Automated Platform to Build a Digital Twin**
   F. Baiardi, V. Sammartino, S. Ruggieri
-  *29th International Symposium on Distributed Simulation and Real Time Applications (DS-RT 2025) · IEEE*, 2025. [Conference · 16 citations]
+  *29th International Symposium on Distributed Simulation and Real Time Applications (DS-RT 2025) · IEEE*, 2025. [Conference · 17 citations]
   DOI: https://doi.org/10.1109/DS-RT68115.2025.11185873
 
 - **Graph-Based Cyber Defence Using a Security Twin**
