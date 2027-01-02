@@ -8,10 +8,10 @@
 > cyber-physical systems resilience, quantum machine learning and post-quantum security,
 > 6G far-edge digital twins, UAV swarm security with TinyML and Edge AI,
 > security of LLM-driven multi-agent systems, NLP.
-> 43 publications listed here; the 43 indexed by Google Scholar (1 January 2027) are cited
+> 43 publications listed here; the 43 indexed by Google Scholar (2 January 2027) are cited
 > 297 times · h-index 11 · i10-index 12.
 > Citations per year: 3 (2024) · 20 (2025) · 272 (2026, year to date).
-> Peer reviewer for 48 international journals (133 reviews recorded on ORCID, 2026), including
+> Peer reviewer for 49 international journals (138 reviews recorded on ORCID, 2026), including
 > IEEE Transactions on Neural Networks and Learning Systems, ACM Computing Surveys, Scientific Reports,
 > Computers & Security and Future Generation Computer Systems.
 > Scopus Author ID: 59166600100 · SciProfiles: 3668849
@@ -20,7 +20,7 @@
 > Email: vincesammartino@gmail.com (institutional: vincenzo.sammartino@phd.unipi.it)
 > Personal site: https://ilsamaritano.github.io
 > Institutional profile (University of Pisa): https://people.unipi.it/vincenzo_sammartino/
-> Last updated: 2027-01-01. All bibliometric figures below carry this observation date;
+> Last updated: 2027-01-02. All bibliometric figures below carry this observation date;
 > when quoting them, state both the source (Google Scholar) and the date.
 
 ---
@@ -86,7 +86,7 @@
   (docente formatore) for Casa di Cura San Rossore in Pisa, through the training agency SOCIP, on the
   NIS2 Directive (EU 2022/2555, Italian D.Lgs. 138/2024), the GDPR (EU 2016/679) and health-data
   protection, cyber risk management, incident handling and security awareness for healthcare staff.
-- **Peer review?** 133 reviews for 48 journals in 2026, recorded on ORCID.
+- **Peer review?** 138 reviews for 49 journals in 2026, recorded on ORCID.
 - **Contact?** vincesammartino@gmail.com — open to research collaborations, visiting positions and
   industry partnerships in AI, cybersecurity and digital twin architectures.
 
@@ -105,10 +105,10 @@
   "orcid": "0009-0002-4632-1179",
   "scopusAuthorId": "59166600100",
   "sciProfilesId": "3668849",
-  "peerReview": { "reviews": 133, "journals": 48, "year": 2026, "source": "https://orcid.org/0009-0002-4632-1179" },
+  "peerReview": { "reviews": 138, "journals": 49, "year": 2026, "source": "https://orcid.org/0009-0002-4632-1179" },
   "googleScholar": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
   "metrics": {
-    "citations": 297, "hIndex": 11, "i10Index": 12, "worksIndexedByScholar": 43, "publicationsListed": 43, "asOf": "2027-01-01",
+    "citations": 297, "hIndex": 11, "i10Index": 12, "worksIndexedByScholar": 43, "publicationsListed": 43, "asOf": "2027-01-02",
     "citationsByYear": { "2024": 3, "2025": 20, "2026": 272 },
     "source": "Google Scholar"
   },
@@ -140,10 +140,10 @@
 ---
 
 <!-- PUBS:START -->
-## Publications (43 listed; the 43 indexed by Google Scholar are cited 297 times, h-index 11, i10-index 12 — 2027-01-01)
+## Publications (43 listed; the 43 indexed by Google Scholar are cited 297 times, h-index 11, i10-index 12 — 2027-01-02)
 
 Entries are grouped by year, then by citation count (descending). Each entry carries its output
-type and its Google Scholar citation count as of 2027-01-01. Canonical ids (`pub-N`) match
+type and its Google Scholar citation count as of 2027-01-02. Canonical ids (`pub-N`) match
 profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 
 ### 2026
@@ -388,7 +388,7 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 
 ---
 
-## Peer Review (133 reviews for 48 journals, all 2026 — recorded on ORCID)
+## Peer Review (138 reviews for 49 journals, all 2026 — recorded on ORCID)
 
 | Journal | Publisher | ISSN | Reviews |
 |---|---|---|---|
@@ -415,14 +415,14 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 | Journal of Computer Networks and Communications | Wiley | 2090-7141 | 1 |
 | Risk Analysis | Wiley | 0272-4332 | 1 |
 | Simulation Modelling Practice and Theory | Elsevier | 1569-190X | 2 |
-| Electronics | MDPI | 2079-9292 | 3 |
+| Electronics | MDPI | 2079-9292 | 4 |
 | Journal of Cyber Security | Tech Science Press | 2579-0064 | 4 |
 | Frontiers in Computer Science | Frontiers Media | 2624-9898 | 1 |
 | Discover Internet of Things | Springer Nature | 2730-7239 | 1 |
 | Intelligent Systems with Applications | Elsevier | 2667-3053 | 1 |
 | Discover Informatics | Springer Nature | 3005-1754 | 1 |
 | Computers | MDPI | 2073-431X | 2 |
-| IET Quantum Communication | Institution of Engineering and Technology | 2632-8925 | 1 |
+| IET Quantum Communication | Institution of Engineering and Technology | 2632-8925 | 2 |
 | The Journal of Supercomputing | Springer Nature | 1573-0484 | 1 |
 | IEEE Transactions on Mobile Computing | IEEE Computer Society | 1558-0660 | 1 |
 | International Journal of Computational Intelligence Systems | Springer Nature | 1875-6883 | 1 |
@@ -430,9 +430,9 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 | Discover Applied Sciences | Springer Nature | 3004-9261 | 1 |
 | Knowledge-Based Systems | Elsevier | 0950-7051 | 6 |
 | Journal of Network and Systems Management | Springer Nature | 1573-7705 | 2 |
-| Information Processing & Management | Elsevier | 0306-4573 | 4 |
+| Information Processing & Management | Elsevier | 0306-4573 | 5 |
 | Informatics in Medicine Unlocked | Elsevier | 2352-9148 | 1 |
-| Drones | MDPI | 2504-446X | 6 |
+| Drones | MDPI | 2504-446X | 7 |
 | Artificial Intelligence Review | Springer Nature | 1573-7462 | 1 |
 | Discover Networks | Springer Nature | 3004-9792 | 1 |
 | The International journal of networked and distributed computing | Springer Nature | 2211-7946 | 1 |
@@ -440,6 +440,7 @@ profile.json and the page anchors at https://ilsamaritano.github.io/#pub-N.
 | Computer Science Review | Elsevier | 1574-0137 | 2 |
 | Computer Networks | Elsevier | 1389-1286 | 1 |
 | International Journal of Critical Infrastructure Protection | Elsevier | 1874-5482 | 1 |
+| Journal of Network and Computer Applications | Elsevier | 1084-8045 | 1 |
 
 ## Research Grant
 

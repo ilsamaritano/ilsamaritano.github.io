@@ -1,11 +1,16 @@
-ORCID 0009-0002-4632-1179 — 42 work groups, 48 review journals, 133 reviews
+new ISSN 1084-8045 → Journal of Network and Computer Applications (Elsevier), listed as 1084-8045
+ORCID 0009-0002-4632-1179 — 42 work groups, 49 review journals, 138 reviews
 
-Peer review: site total 133 → ORCID total 133
-  (in sync)
+Peer review: site total 133 → ORCID total 138
+  0306-4573  4 → 5   Information Processing & Management
+  1084-8045  None → 1   Journal of Network and Computer Applications
+  2079-9292  3 → 4   Electronics
+  2504-446X  6 → 7   Drones
+  2632-8925  1 → 2   IET Quantum Communication
 
 Identifier links to add: 0
 
 ON THE SITE BUT NOT ON ORCID (5): pub-10, pub-14, pub-15, pub-35, pub-9
   (fine for preprints ORCID doesn't list; otherwise add them to ORCID)
 
-applied: nothing to do
+applied: new review journal: Journal of Network and Computer Applications (1084-8045); llms.txt peer-review figures; readme.md peer-review figures; build-profile.ps1 peer-review table; index.html peer review → 138 reviews / 49 journals; sync date → 2027-01-02

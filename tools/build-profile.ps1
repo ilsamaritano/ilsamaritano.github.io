@@ -12,7 +12,7 @@
 
 param(
   [string]$Root = (Split-Path -Parent $PSScriptRoot),
-  [string]$AsOf = "2027-01-01"
+  [string]$AsOf = "2027-01-02"
 )
 
 $src = Join-Path $Root "index.html"
@@ -161,8 +161,8 @@ $profile = [ordered]@{
   peerReview     = [ordered]@{
     source   = "https://orcid.org/0009-0002-4632-1179"
     year     = 2026
-    reviews  = 133
-    journals = 48
+    reviews  = 138
+    journals = 49
     detail   = @(
       [ordered]@{ journal = "Discover Artificial Intelligence"; publisher = "Springer Nature"; issn = "2731-0809"; reviews = 16 },
       [ordered]@{ journal = "Scientific Reports"; publisher = "Springer Nature"; issn = "2045-2322"; reviews = 20 },
@@ -187,14 +187,14 @@ $profile = [ordered]@{
       [ordered]@{ journal = "Journal of Computer Networks and Communications"; publisher = "Wiley"; issn = "2090-7141"; reviews = 1 },
       [ordered]@{ journal = "Risk Analysis"; publisher = "Wiley"; issn = "0272-4332"; reviews = 1 },
       [ordered]@{ journal = "Simulation Modelling Practice and Theory"; publisher = "Elsevier"; issn = "1569-190X"; reviews = 2 },
-      [ordered]@{ journal = "Electronics"; publisher = "MDPI"; issn = "2079-9292"; reviews = 3 },
+      [ordered]@{ journal = "Electronics"; publisher = "MDPI"; issn = "2079-9292"; reviews = 4 },
       [ordered]@{ journal = "Journal of Cyber Security"; publisher = "Tech Science Press"; issn = "2579-0064"; reviews = 4 },
       [ordered]@{ journal = "Frontiers in Computer Science"; publisher = "Frontiers Media"; issn = "2624-9898"; reviews = 1 },
       [ordered]@{ journal = "Discover Internet of Things"; publisher = "Springer Nature"; issn = "2730-7239"; reviews = 1 },
       [ordered]@{ journal = "Intelligent Systems with Applications"; publisher = "Elsevier"; issn = "2667-3053"; reviews = 1 },
       [ordered]@{ journal = "Discover Informatics"; publisher = "Springer Nature"; issn = "3005-1754"; reviews = 1 },
       [ordered]@{ journal = "Computers"; publisher = "MDPI"; issn = "2073-431X"; reviews = 2 },
-      [ordered]@{ journal = "IET Quantum Communication"; publisher = "Institution of Engineering and Technology"; issn = "2632-8925"; reviews = 1 },
+      [ordered]@{ journal = "IET Quantum Communication"; publisher = "Institution of Engineering and Technology"; issn = "2632-8925"; reviews = 2 },
       [ordered]@{ journal = "The Journal of Supercomputing"; publisher = "Springer Nature"; issn = "1573-0484"; reviews = 1 },
       [ordered]@{ journal = "IEEE Transactions on Mobile Computing"; publisher = "IEEE Computer Society"; issn = "1558-0660"; reviews = 1 },
       [ordered]@{ journal = "International Journal of Computational Intelligence Systems"; publisher = "Springer Nature"; issn = "1875-6883"; reviews = 1 },
@@ -202,16 +202,17 @@ $profile = [ordered]@{
       [ordered]@{ journal = "Discover Applied Sciences"; publisher = "Springer Nature"; issn = "3004-9261"; reviews = 1 },
       [ordered]@{ journal = "Knowledge-Based Systems"; publisher = "Elsevier"; issn = "0950-7051"; reviews = 6 },
       [ordered]@{ journal = "Journal of Network and Systems Management"; publisher = "Springer Nature"; issn = "1573-7705"; reviews = 2 },
-      [ordered]@{ journal = "Information Processing & Management"; publisher = "Elsevier"; issn = "0306-4573"; reviews = 4 },
+      [ordered]@{ journal = "Information Processing & Management"; publisher = "Elsevier"; issn = "0306-4573"; reviews = 5 },
       [ordered]@{ journal = "Informatics in Medicine Unlocked"; publisher = "Elsevier"; issn = "2352-9148"; reviews = 1 },
-      [ordered]@{ journal = "Drones"; publisher = "MDPI"; issn = "2504-446X"; reviews = 6 },
+      [ordered]@{ journal = "Drones"; publisher = "MDPI"; issn = "2504-446X"; reviews = 7 },
       [ordered]@{ journal = "Artificial Intelligence Review"; publisher = "Springer Nature"; issn = "1573-7462"; reviews = 1 },
       [ordered]@{ journal = "Discover Networks"; publisher = "Springer Nature"; issn = "3004-9792"; reviews = 1 },
       [ordered]@{ journal = "The International journal of networked and distributed computing"; publisher = "Springer Nature"; issn = "2211-7946"; reviews = 1 },
       [ordered]@{ journal = "Knowledge and Information Systems"; publisher = "Springer Nature"; issn = "0219-3116"; reviews = 1 },
       [ordered]@{ journal = "Computer Science Review"; publisher = "Elsevier"; issn = "1574-0137"; reviews = 2 },
       [ordered]@{ journal = "Computer Networks"; publisher = "Elsevier"; issn = "1389-1286"; reviews = 1 },
-      [ordered]@{ journal = "International Journal of Critical Infrastructure Protection"; publisher = "Elsevier"; issn = "1874-5482"; reviews = 1 }
+      [ordered]@{ journal = "International Journal of Critical Infrastructure Protection"; publisher = "Elsevier"; issn = "1874-5482"; reviews = 1 },
+      [ordered]@{ journal = "Journal of Network and Computer Applications"; publisher = "Elsevier"; issn = "1084-8045"; reviews = 1 }
     )
   }
   grants         = @(

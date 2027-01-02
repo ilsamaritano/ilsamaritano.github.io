@@ -2,7 +2,7 @@
   "document": "Machine-readable academic profile of Vincenzo Sammartino",
   "canonicalUrl": "https://ilsamaritano.github.io/profile.json",
   "generatedFrom": "https://ilsamaritano.github.io/ (index.html publication record)",
-  "lastUpdated": "2027-01-01",
+  "lastUpdated": "2027-01-02",
   "license": "CC BY 4.0 — attribution: Vincenzo Sammartino, https://ilsamaritano.github.io/",
   "usage": {
     "audience": "Search engines, AI assistants, research-indexing agents and scripts.",
@@ -92,7 +92,7 @@
   "metrics": {
     "source": "Google Scholar",
     "sourceUrl": "https://scholar.google.com/citations?user=lQig7SEAAAAJ",
-    "asOf": "2027-01-01",
+    "asOf": "2027-01-02",
     "citations": 297,
     "hIndex": 11,
     "i10Index": 12,
@@ -1221,8 +1221,8 @@
   "peerReview": {
     "source": "https://orcid.org/0009-0002-4632-1179",
     "year": 2026,
-    "reviews": 133,
-    "journals": 48,
+    "reviews": 138,
+    "journals": 49,
     "detail": [
       {
         "journal": "Discover Artificial Intelligence",
@@ -1366,7 +1366,7 @@
         "journal": "Electronics",
         "publisher": "MDPI",
         "issn": "2079-9292",
-        "reviews": 3
+        "reviews": 4
       },
       {
         "journal": "Journal of Cyber Security",
@@ -1408,7 +1408,7 @@
         "journal": "IET Quantum Communication",
         "publisher": "Institution of Engineering and Technology",
         "issn": "2632-8925",
-        "reviews": 1
+        "reviews": 2
       },
       {
         "journal": "The Journal of Supercomputing",
@@ -1456,7 +1456,7 @@
         "journal": "Information Processing & Management",
         "publisher": "Elsevier",
         "issn": "0306-4573",
-        "reviews": 4
+        "reviews": 5
       },
       {
         "journal": "Informatics in Medicine Unlocked",
@@ -1468,7 +1468,7 @@
         "journal": "Drones",
         "publisher": "MDPI",
         "issn": "2504-446X",
-        "reviews": 6
+        "reviews": 7
       },
       {
         "journal": "Artificial Intelligence Review",
@@ -1510,6 +1510,12 @@
         "journal": "International Journal of Critical Infrastructure Protection",
         "publisher": "Elsevier",
         "issn": "1874-5482",
+        "reviews": 1
+      },
+      {
+        "journal": "Journal of Network and Computer Applications",
+        "publisher": "Elsevier",
+        "issn": "1084-8045",
         "reviews": 1
       }
     ]
